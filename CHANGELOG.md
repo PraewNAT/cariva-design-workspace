@@ -2,6 +2,10 @@
 
 ---
 
+### 2026-11-29 — Current Figma workflow entry point
+
+ปรับ `rules/figma-workflow.md` ให้เชื่อม workflow/skills ของ React + shadcn ปัจจุบัน แทนคำสั่ง MUI และลิงก์ที่ไม่มีจริง พร้อมระบุการตรวจ binding จริงและขอบเขต sync/เอกสาร ตรวจ local links ผ่าน ไม่มีการเปลี่ยน UI หรือ tokens
+
 ### 2026-11-28 — Full-clone DS updates (local tooling)
 
 Added explicit Core/Mira path profiles, per-clone baseline initialization, read-only update preview and reviewed-SHA patch application. Clean-tree/index checks stop conflicting updates; Product paths and client registries are outside scope. Added clone/pruning/conflict documentation and temporary-repository regression tests. The tool does not automatically fetch, initialize this checkout, commit, push or synchronize Figma.
