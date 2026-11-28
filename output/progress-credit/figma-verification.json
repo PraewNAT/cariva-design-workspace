@@ -1,0 +1,240 @@
+{
+  "docId": "4721:88932",
+  "width": 1440,
+  "height": 3197,
+  "blocks": 7,
+  "ownOverflow": [],
+  "linkedSpecimens": 61,
+  "sets": [
+    {
+      "id": "7089:1151",
+      "props": {
+        "progressVisible#7052:2": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "valueVisible#7067:0": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "value#7067:4": {
+          "type": "TEXT",
+          "defaultValue": "1,250"
+        },
+        "size": {
+          "type": "VARIANT",
+          "defaultValue": "medium",
+          "variantOptions": [
+            "medium",
+            "small"
+          ]
+        },
+        "status": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "low",
+            "depleted",
+            "loading"
+          ]
+        },
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7089:1152",
+          "name": "size=medium, status=default, state=default",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1158",
+          "name": "size=medium, status=low, state=default",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1164",
+          "name": "size=medium, status=depleted, state=default",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1170",
+          "name": "size=medium, status=default, state=hover",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1176",
+          "name": "size=medium, status=low, state=hover",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1182",
+          "name": "size=medium, status=depleted, state=hover",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1188",
+          "name": "size=medium, status=loading, state=default",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1194",
+          "name": "size=medium, status=loading, state=hover",
+          "width": 160,
+          "height": 32
+        },
+        {
+          "id": "7089:1200",
+          "name": "size=small, status=default, state=default",
+          "width": 132,
+          "height": 24
+        },
+        {
+          "id": "7089:1206",
+          "name": "size=small, status=default, state=hover",
+          "width": 132,
+          "height": 24
+        },
+        {
+          "id": "7089:1212",
+          "name": "size=small, status=low, state=default",
+          "width": 132,
+          "height": 24
+        },
+        {
+          "id": "7089:1218",
+          "name": "size=small, status=low, state=hover",
+          "width": 132,
+          "height": 24
+        },
+        {
+          "id": "7089:1224",
+          "name": "size=small, status=depleted, state=default",
+          "width": 132,
+          "height": 24
+        },
+        {
+          "id": "7089:1230",
+          "name": "size=small, status=depleted, state=hover",
+          "width": 132,
+          "height": 24
+        },
+        {
+          "id": "7089:1236",
+          "name": "size=small, status=loading, state=default",
+          "width": 132,
+          "height": 24
+        },
+        {
+          "id": "7089:1242",
+          "name": "size=small, status=loading, state=hover",
+          "width": 132,
+          "height": 24
+        }
+      ]
+    },
+    {
+      "id": "7094:365",
+      "props": {
+        "progressVisible#7113:0": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Show icon#7121:9": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "variant": {
+          "type": "VARIANT",
+          "defaultValue": "remaining",
+          "variantOptions": [
+            "remaining",
+            "used"
+          ]
+        },
+        "status": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "low",
+            "depleted",
+            "depleted2",
+            "depleted 2"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7089:1461",
+          "name": "variant=remaining, status=default",
+          "width": 187,
+          "height": 32
+        },
+        {
+          "id": "7096:369",
+          "name": "variant=used, status=default",
+          "width": 192,
+          "height": 32
+        },
+        {
+          "id": "7089:1498",
+          "name": "variant=remaining, status=low",
+          "width": 176,
+          "height": 32
+        },
+        {
+          "id": "7096:377",
+          "name": "variant=used, status=low",
+          "width": 192,
+          "height": 32
+        },
+        {
+          "id": "7089:1529",
+          "name": "variant=remaining, status=depleted",
+          "width": 170,
+          "height": 32
+        },
+        {
+          "id": "7121:1630",
+          "name": "variant=remaining, status=depleted2",
+          "width": 162,
+          "height": 32
+        },
+        {
+          "id": "7096:385",
+          "name": "variant=used, status=depleted",
+          "width": 192,
+          "height": 32
+        },
+        {
+          "id": "7121:1639",
+          "name": "variant=used, status=depleted2",
+          "width": 192,
+          "height": 32
+        },
+        {
+          "id": "7109:239",
+          "name": "variant=remaining, status=depleted 2",
+          "width": 160,
+          "height": 32
+        }
+      ]
+    }
+  ],
+  "mainContractsUnchanged": true
+}

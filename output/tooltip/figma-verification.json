@@ -1,0 +1,914 @@
+{
+  "baseline": [
+    {
+      "id": "4167:398",
+      "name": "crv-tooltip-standard",
+      "props": {
+        "placement": {
+          "type": "VARIANT",
+          "defaultValue": "none",
+          "variantOptions": [
+            "top",
+            "bottom",
+            "left",
+            "none",
+            "right"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4167:399",
+          "name": "placement=top",
+          "width": 73,
+          "height": 30
+        },
+        {
+          "id": "4167:403",
+          "name": "placement=bottom",
+          "width": 73,
+          "height": 30.000001907348633
+        },
+        {
+          "id": "4167:407",
+          "name": "placement=right",
+          "width": 79,
+          "height": 24
+        },
+        {
+          "id": "4167:411",
+          "name": "placement=left",
+          "width": 79,
+          "height": 24
+        },
+        {
+          "id": "4167:415",
+          "name": "placement=none",
+          "width": 73,
+          "height": 24
+        }
+      ]
+    },
+    {
+      "id": "4167:3485",
+      "name": "crv-tooltip-with-action",
+      "props": {
+        "step#4521:139": {
+          "type": "TEXT",
+          "defaultValue": "1/7"
+        },
+        "content#4521:148": {
+          "type": "TEXT",
+          "defaultValue": "Welcome to the app guide. You may skip for now and return here later."
+        },
+        "placement": {
+          "type": "VARIANT",
+          "defaultValue": "bottom-start",
+          "variantOptions": [
+            "bottom-start",
+            "bottom",
+            "bottom-end",
+            "top",
+            "top-end",
+            "top-start",
+            "left",
+            "right"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4167:3486",
+          "name": "placement=bottom-start",
+          "width": 240,
+          "height": 168
+        },
+        {
+          "id": "4167:3497",
+          "name": "placement=bottom",
+          "width": 240,
+          "height": 168
+        },
+        {
+          "id": "4521:113322",
+          "name": "placement=left",
+          "width": 240,
+          "height": 168
+        },
+        {
+          "id": "4521:113372",
+          "name": "placement=right",
+          "width": 240,
+          "height": 168
+        },
+        {
+          "id": "4167:3508",
+          "name": "placement=bottom-end",
+          "width": 240,
+          "height": 168
+        },
+        {
+          "id": "4167:3519",
+          "name": "placement=top",
+          "width": 240,
+          "height": 168
+        },
+        {
+          "id": "4167:3530",
+          "name": "placement=top-end",
+          "width": 240,
+          "height": 168
+        },
+        {
+          "id": "4167:3541",
+          "name": "placement=top-start",
+          "width": 240,
+          "height": 168
+        }
+      ]
+    },
+    {
+      "id": "7118:777",
+      "name": "mira-tooltip-credit",
+      "props": {
+        "balance#7118:81": {
+          "type": "TEXT",
+          "defaultValue": "1,250"
+        },
+        "validUntil#7118:91": {
+          "type": "TEXT",
+          "defaultValue": "30/11/2026"
+        },
+        "costHintVisible#7118:101": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "status": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "depleted",
+            "low"
+          ]
+        },
+        "placement": {
+          "type": "VARIANT",
+          "defaultValue": "top",
+          "variantOptions": [
+            "top",
+            "top-end",
+            "none"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7114:507",
+          "name": "status=default, placement=top",
+          "width": 200,
+          "height": 66
+        },
+        {
+          "id": "7122:556",
+          "name": "status=low, placement=top",
+          "width": 200,
+          "height": 88
+        },
+        {
+          "id": "7122:483",
+          "name": "status=depleted, placement=top",
+          "width": 200,
+          "height": 88
+        },
+        {
+          "id": "7116:34771",
+          "name": "status=default, placement=top-end",
+          "width": 208,
+          "height": 66
+        },
+        {
+          "id": "7122:542",
+          "name": "status=low, placement=top-end",
+          "width": 208,
+          "height": 88
+        },
+        {
+          "id": "7122:497",
+          "name": "status=depleted, placement=top-end",
+          "width": 208,
+          "height": 88
+        },
+        {
+          "id": "7116:34782",
+          "name": "status=default, placement=none",
+          "width": 208,
+          "height": 60
+        },
+        {
+          "id": "7122:528",
+          "name": "status=low, placement=none",
+          "width": 208,
+          "height": 82
+        },
+        {
+          "id": "7122:511",
+          "name": "status=depleted, placement=none",
+          "width": 208,
+          "height": 82
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "sources": [
+      {
+        "id": "4167:398",
+        "props": {
+          "placement": {
+            "type": "VARIANT",
+            "defaultValue": "none",
+            "variantOptions": [
+              "top",
+              "bottom",
+              "left",
+              "none",
+              "right"
+            ]
+          }
+        },
+        "variants": [
+          {
+            "id": "4167:399",
+            "width": 73,
+            "height": 30
+          },
+          {
+            "id": "4167:403",
+            "width": 73,
+            "height": 30.000001907348633
+          },
+          {
+            "id": "4167:407",
+            "width": 79,
+            "height": 24
+          },
+          {
+            "id": "4167:411",
+            "width": 79,
+            "height": 24
+          },
+          {
+            "id": "4167:415",
+            "width": 73,
+            "height": 24
+          }
+        ]
+      },
+      {
+        "id": "4167:3485",
+        "props": {
+          "step#4521:139": {
+            "type": "TEXT",
+            "defaultValue": "1/7"
+          },
+          "content#4521:148": {
+            "type": "TEXT",
+            "defaultValue": "Welcome to the app guide. You may skip for now and return here later."
+          },
+          "placement": {
+            "type": "VARIANT",
+            "defaultValue": "bottom-start",
+            "variantOptions": [
+              "bottom-start",
+              "bottom",
+              "bottom-end",
+              "top",
+              "top-end",
+              "top-start",
+              "left",
+              "right"
+            ]
+          }
+        },
+        "variants": [
+          {
+            "id": "4167:3486",
+            "width": 240,
+            "height": 168
+          },
+          {
+            "id": "4167:3497",
+            "width": 240,
+            "height": 168
+          },
+          {
+            "id": "4521:113322",
+            "width": 240,
+            "height": 168
+          },
+          {
+            "id": "4521:113372",
+            "width": 240,
+            "height": 168
+          },
+          {
+            "id": "4167:3508",
+            "width": 240,
+            "height": 168
+          },
+          {
+            "id": "4167:3519",
+            "width": 240,
+            "height": 168
+          },
+          {
+            "id": "4167:3530",
+            "width": 240,
+            "height": 168
+          },
+          {
+            "id": "4167:3541",
+            "width": 240,
+            "height": 168
+          }
+        ]
+      },
+      {
+        "id": "7118:777",
+        "props": {
+          "balance#7118:81": {
+            "type": "TEXT",
+            "defaultValue": "1,250"
+          },
+          "validUntil#7118:91": {
+            "type": "TEXT",
+            "defaultValue": "30/11/2026"
+          },
+          "costHintVisible#7118:101": {
+            "type": "BOOLEAN",
+            "defaultValue": true
+          },
+          "status": {
+            "type": "VARIANT",
+            "defaultValue": "default",
+            "variantOptions": [
+              "default",
+              "depleted",
+              "low"
+            ]
+          },
+          "placement": {
+            "type": "VARIANT",
+            "defaultValue": "top",
+            "variantOptions": [
+              "top",
+              "top-end",
+              "none"
+            ]
+          }
+        },
+        "variants": [
+          {
+            "id": "7114:507",
+            "width": 200,
+            "height": 66
+          },
+          {
+            "id": "7122:556",
+            "width": 200,
+            "height": 88
+          },
+          {
+            "id": "7122:483",
+            "width": 200,
+            "height": 88
+          },
+          {
+            "id": "7116:34771",
+            "width": 208,
+            "height": 66
+          },
+          {
+            "id": "7122:542",
+            "width": 208,
+            "height": 88
+          },
+          {
+            "id": "7122:497",
+            "width": 208,
+            "height": 88
+          },
+          {
+            "id": "7116:34782",
+            "width": 208,
+            "height": 60
+          },
+          {
+            "id": "7122:528",
+            "width": 208,
+            "height": 82
+          },
+          {
+            "id": "7122:511",
+            "width": 208,
+            "height": 82
+          }
+        ]
+      }
+    ],
+    "docs": [
+      {
+        "id": "4716:60403",
+        "height": 1682,
+        "width": 1440,
+        "below12": [],
+        "overflow": [],
+        "instances": [
+          {
+            "id": "7292:174",
+            "mainComponent": {
+              "id": "4537:130548"
+            }
+          },
+          {
+            "id": "7292:182",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:183",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:184",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:185",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7293:36",
+            "mainComponent": {
+              "id": "4167:399"
+            }
+          },
+          {
+            "id": "7293:40",
+            "mainComponent": {
+              "id": "4167:403"
+            }
+          },
+          {
+            "id": "7293:44",
+            "mainComponent": {
+              "id": "4167:407"
+            }
+          },
+          {
+            "id": "7293:48",
+            "mainComponent": {
+              "id": "4167:411"
+            }
+          },
+          {
+            "id": "7293:52",
+            "mainComponent": {
+              "id": "4167:415"
+            }
+          },
+          {
+            "id": "7292:194",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:195",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:196",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:197",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7293:56",
+            "mainComponent": {
+              "id": "4167:3486"
+            }
+          },
+          {
+            "id": "I7293:56;4167:4525",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:56;4167:4525;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:56;4167:4591",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:56;4167:4591;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7293:85",
+            "mainComponent": {
+              "id": "4167:3497"
+            }
+          },
+          {
+            "id": "I7293:85;4167:4504",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:85;4167:4504;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:85;4167:4570",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:85;4167:4570;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7293:112",
+            "mainComponent": {
+              "id": "4521:113322"
+            }
+          },
+          {
+            "id": "I7293:112;4521:113329",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:112;4521:113329;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:112;4521:113330",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:112;4521:113330;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7293:139",
+            "mainComponent": {
+              "id": "4521:113372"
+            }
+          },
+          {
+            "id": "I7293:139;4521:113379",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:139;4521:113379;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:139;4521:113380",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:139;4521:113380;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7293:167",
+            "mainComponent": {
+              "id": "4167:3508"
+            }
+          },
+          {
+            "id": "I7293:167;4167:4511",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:167;4167:4511;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:167;4167:4577",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:167;4167:4577;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7293:194",
+            "mainComponent": {
+              "id": "4167:3519"
+            }
+          },
+          {
+            "id": "I7293:194;4167:4518",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:194;4167:4518;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:194;4167:4584",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:194;4167:4584;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7293:221",
+            "mainComponent": {
+              "id": "4167:3530"
+            }
+          },
+          {
+            "id": "I7293:221;4167:4497",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:221;4167:4497;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:221;4167:4563",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:221;4167:4563;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7293:248",
+            "mainComponent": {
+              "id": "4167:3541"
+            }
+          },
+          {
+            "id": "I7293:248;4167:4490",
+            "mainComponent": {
+              "id": "3730:4669"
+            }
+          },
+          {
+            "id": "I7293:248;4167:4490;3730:4670",
+            "mainComponent": {
+              "id": "3646:19818"
+            }
+          },
+          {
+            "id": "I7293:248;4167:4556",
+            "mainComponent": {
+              "id": "3646:27989"
+            }
+          },
+          {
+            "id": "I7293:248;4167:4556;4459:82803",
+            "mainComponent": {
+              "id": "3646:20030"
+            }
+          },
+          {
+            "id": "7292:205",
+            "mainComponent": {
+              "id": "4537:130422"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7292:35",
+        "height": 1269,
+        "width": 1440,
+        "below12": [],
+        "overflow": [],
+        "instances": [
+          {
+            "id": "7292:214",
+            "mainComponent": {
+              "id": "4537:130548"
+            }
+          },
+          {
+            "id": "7292:222",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:223",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:224",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7292:225",
+            "mainComponent": {
+              "id": "4537:130675"
+            }
+          },
+          {
+            "id": "7293:276",
+            "mainComponent": {
+              "id": "7114:507"
+            }
+          },
+          {
+            "id": "7293:287",
+            "mainComponent": {
+              "id": "7122:556"
+            }
+          },
+          {
+            "id": "I7293:287;7122:561",
+            "mainComponent": {
+              "id": "3646:7532"
+            }
+          },
+          {
+            "id": "7293:303",
+            "mainComponent": {
+              "id": "7122:483"
+            }
+          },
+          {
+            "id": "I7293:303;7122:488",
+            "mainComponent": {
+              "id": "3646:7532"
+            }
+          },
+          {
+            "id": "7293:320",
+            "mainComponent": {
+              "id": "7116:34771"
+            }
+          },
+          {
+            "id": "7293:331",
+            "mainComponent": {
+              "id": "7122:542"
+            }
+          },
+          {
+            "id": "I7293:331;7122:547",
+            "mainComponent": {
+              "id": "3646:7532"
+            }
+          },
+          {
+            "id": "7293:347",
+            "mainComponent": {
+              "id": "7122:497"
+            }
+          },
+          {
+            "id": "I7293:347;7122:502",
+            "mainComponent": {
+              "id": "3646:7532"
+            }
+          },
+          {
+            "id": "7293:364",
+            "mainComponent": {
+              "id": "7116:34782"
+            }
+          },
+          {
+            "id": "7293:374",
+            "mainComponent": {
+              "id": "7122:528"
+            }
+          },
+          {
+            "id": "I7293:374;7122:533",
+            "mainComponent": {
+              "id": "3646:7532"
+            }
+          },
+          {
+            "id": "7293:389",
+            "mainComponent": {
+              "id": "7122:511"
+            }
+          },
+          {
+            "id": "I7293:389;7122:516",
+            "mainComponent": {
+              "id": "3646:7532"
+            }
+          },
+          {
+            "id": "7292:233",
+            "mainComponent": {
+              "id": "4537:130422"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "id": "4167:398",
+      "props": true,
+      "geometry": true
+    },
+    {
+      "id": "4167:3485",
+      "props": true,
+      "geometry": true
+    },
+    {
+      "id": "7118:777",
+      "props": true,
+      "geometry": true
+    }
+  ]
+}

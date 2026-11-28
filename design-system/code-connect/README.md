@@ -19,7 +19,7 @@
    - `npm run code-connect:publish` ส่งขึ้น Figma (ต้องได้รับอนุญาตก่อน)
 4. ตรวจใน Dev Mode หรือใช้ `get_code_connect_map` ว่า node ใหม่แสดง component และ import ถูกต้อง
 
-ต้องมี `FIGMA_ACCESS_TOKEN` ใน `.env.local` (ผู้ใช้เป็นคนใส่เอง script `scripts/code-connect.sh` จะโหลดให้) ค่าตั้งอยู่ที่ `figma.config.json` ที่ root โดย `importPaths` ต้องมี `ui/*`, `app/*` และ `products/mock-mira/components/*` เพราะ `*` จับคู่เฉพาะชื่อไฟล์
+ต้องมี `FIGMA_ACCESS_TOKEN` ใน `.env.local` (ผู้ใช้เป็นคนใส่เอง script `scripts/code-connect.sh` จะโหลดให้) ค่าตั้งอยู่ที่ `figma.config.json` ที่ root โดย `importPaths` ต้องมี `ui/*`, `app/*` และ `design-systems/mira/components/*` เพราะ `*` จับคู่เฉพาะชื่อไฟล์
 
 ### เมื่อ publish แล้วบาง node ถูกข้าม
 
@@ -36,7 +36,7 @@
 
 ## ไฟล์ MIRA Component Library (`37MSJL69dK206ouPp4F1xW`)
 
-`mira-library.figma.tsx` เชื่อม set ต่อไปนี้กับโค้ดใน `products/mock-mira/components/`
+`mira-library.figma.tsx` เชื่อม set ต่อไปนี้กับโค้ดใน `design-systems/mira/components/`
 
 - `mira-recorder` → `MiraRecorder` (`state` 4 ค่า)
 - `crv-card` → `WorkflowCard` (prop ใน Figma ชื่อ `Badge`, `Title`, `Subtitle`, `Icon`, `color`)

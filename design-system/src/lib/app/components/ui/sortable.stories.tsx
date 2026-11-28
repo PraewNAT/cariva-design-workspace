@@ -48,7 +48,7 @@ function Demo({ layout }: { layout: "list" | "grid" }) {
 }
 
 const meta = {
-  title: "Core/Components/Sortable",
+  id: "core-components-sortable", title: "Design Systems/Core/Components/Sortable",
   tags: ["autodocs"],
   parameters: { layout: "padded" },
   component: Sortable,

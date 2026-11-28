@@ -13,7 +13,7 @@ import {
   DialogTrigger,
 } from "./dialog";
 const meta = {
-  title: "Core/Components/Dialog",
+  id: "core-components-dialog", title: "Design Systems/Core/Components/Dialog",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

@@ -4,7 +4,7 @@ import { mergeConfig } from "vite";
 import type { StorybookConfig } from "@storybook/react-vite";
 
 const config: StorybookConfig = {
-  stories: ["../src/**/*.mdx", "../src/**/*.stories.@(ts|tsx)", "../../products/**/*.stories.@(ts|tsx)"],
+  stories: ["../src/**/*.mdx", "../src/**/*.stories.@(ts|tsx)", "../../products/**/*.stories.@(ts|tsx)", "../../products/**/*.mdx"],
   addons: [
     "@storybook/addon-vitest",
     "@storybook/addon-a11y",

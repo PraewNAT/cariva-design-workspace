@@ -7,7 +7,7 @@ import { DatePicker } from "./date-time-pickers";
 import { Button } from "../ui/button";
 import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "../ui/dialog";
 const month=new Date(2024,8,1);
-const meta={title:"Core/Components/Date & Time/Date Picker",component:DatePicker,tags:["autodocs"],decorators:[(Story)=><div className="p-4"><Story/></div>],parameters:{controls:{disable:true},docs:{description:{component:"DatePicker Single/Range/Birth ใช้ Calendar และ Popover เดิม แสดง DD/MM/YYYY, Birth ไม่เลือกอนาคต. ดู DATE-TIME-FIGMA.md"}}}} satisfies Meta;
+const meta={id: "core-components-date-time-date-picker", title: "Design Systems/Core/Components/Date & Time/Date Picker",component:DatePicker,tags:["autodocs"],decorators:[(Story)=><div className="p-4"><Story/></div>],parameters:{controls:{disable:true},docs:{description:{component:"DatePicker Single/Range/Birth ใช้ Calendar และ Popover เดิม แสดง DD/MM/YYYY, Birth ไม่เลือกอนาคต. ดู DATE-TIME-FIGMA.md"}}}} satisfies Meta;
 export default meta;type Story=StoryObj;
 function Single(){const [value,setValue]=useState<Date>();return <><DatePicker label="วันที่" value={value} onValueChange={setValue} defaultMonth={month}/>{value&&<p role="status">{format(value,"dd/MM/yyyy")}</p>}</>;}
 export const Default:Story={render:()=> <Single/>,play:async({canvas,canvasElement,userEvent})=>{await userEvent.click(canvas.getByRole("button",{name:"วันที่"}));const body=within(canvasElement.ownerDocument.body);await userEvent.click(await body.findByRole("button",{name:"12/09/2024"}));await expect(canvas.getByRole("status")).toHaveTextContent("12/09/2024");await waitFor(()=>expect(body.queryByRole("grid")).not.toBeInTheDocument());await expect(canvas.getByRole("button",{name:"วันที่"})).toHaveFocus();}};

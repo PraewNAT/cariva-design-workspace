@@ -56,7 +56,8 @@ Whenever a task designs or changes a screen, page or flow in code (a new prototy
 - When a screen or state changes or is removed, update or remove its frames, stories and fixtures in the same task.
 - This does not remove the "continue in the existing work item or split into a new one" question above.
 - A work item the user has recorded as `claude-artifact` has no local board; say so and ask whether they also want a local Canvas.
-- Before delivery run `npm run canvas:check` (in `design-system/`) and open the board. The check covers catalog entries, flow pages, titles, step order and overlaps; it cannot tell whether a state is missing.
+- **Still images (user decided 2026-11-28, because live screens made the board stutter):** after the screens are done, run `npm run canvas:snapshots -- <board name>` (in `design-system/`, Storybook running). It photographs every frame into `workspace/canvas/snapshots/<board>/` (WebP at 1x, plus `manifest.json` with button positions for line starts); the board shows these images and falls back to the live screen only for a frame without one. Unchanged screens keep their file, so commit the folder with the screens. Double-click a frame to try it in Preview; the frame's **จอจริง** button swaps one frame to the live screen.
+- Before delivery run `npm run canvas:check` (in `design-system/`) and open the board. It fails when images are missing or older than the prototype `src` folder or the board (changes in shared DS components are not detected; re-run the snapshots after those too). The check covers catalog entries, flow pages, titles, step order and overlaps; it cannot tell whether a state is missing.
 
 ## Storybook: Canvas / Preview / Full page
 
@@ -132,3 +133,7 @@ A standalone prototype must have a sidebar for choosing a prototype by Product f
 - The Storybook preview of a screen shows UI only, so it can be compared with Figma, but there must also be a story for the shell/work selection; the normal local host has the shell enabled
 
 The user insisted that this skill be read before creating every new project/prototype (27 November 2026), including when work is assigned from Figma without naming the skill
+
+## Product and Design System identity — 2026-11-28
+
+Resolve Product and selected Design System separately from `workspace/catalog.json`; prototype records reference `productId`. Mira is a DS extending Core; HosXP is a Product using it. Named DS source/theme belongs in `design-system/src/lib/design-systems/<ds-id>/`, Storybook `Design Systems/<DS>/Foundations|Components`; Product screens/flows belong in `Products/<Product>/Prototypes|Canvas|Claude Artifacts` with an Overview showing the DS relation. Keep mock status and stable IDs. Read `rules/workspace-structure.md` for boundaries; do not create a Product merely because a DS exists. Reuse an existing DS selection; ask only when absent or ambiguous.

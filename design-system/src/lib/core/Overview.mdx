@@ -1,0 +1,23 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import catalog from '../../../../workspace/catalog.json';
+
+<Meta title="Design Systems/Core/Overview" />
+
+# Core Design System
+
+**ประเภท: Design System** · สถานะ **Draft**
+
+พื้นฐานและ component ที่ใช้ร่วมกันหลาย Design System เช่น Button, Input และ Dialog
+
+## Design Systems ที่ต่อยอด Core
+
+<table>
+  <thead><tr><th>Design System</th><th>สถานะ</th></tr></thead>
+  <tbody>
+{catalog.designSystems.filter(ds => ds.extends.includes('core')).map(ds => <tr key={ds.id}><td>{ds.name}</td><td>{ds.status}</td></tr>)}
+  </tbody>
+</table>
+
+Core ไม่ import component จาก Mira หรือหน้าจอ Product ส่วน Mira และ Product ใช้ Core ได้
+
+Source ของ primitive ปัจจุบันยังอยู่ที่ `design-system/src/lib/app/components/` และ foundations ที่ `design-system/src/lib/core/design-system/`; การจัดกลุ่ม Storybook ไม่ได้เปลี่ยน API หรือ token ของ Core

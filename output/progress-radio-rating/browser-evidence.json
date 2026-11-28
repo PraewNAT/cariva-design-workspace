@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-26",
+  "method": "CUA native keyboard and browser DOM computed styles",
+  "nativeKeyboard": {
+    "rating": "ArrowRight 4 -> 4.5; correct radio checked",
+    "radio": "ArrowUp Home -> Recent, disabled option skipped",
+    "radioFocus": "2px inset rgb(37,99,235)"
+  },
+  "geometry": {
+    "progressTrack": "4px, page and Dialog",
+    "circularSvg": [
+      "24px",
+      "40px",
+      "56px"
+    ],
+    "circularMotion": "spin on indeterminate, none on determinate",
+    "linearIndeterminate": "cds-progress-travel, width30%",
+    "radio": "16px circle,10px dot; disabled background and ring rgb(241,245,249)",
+    "rating": "18/24/30px slots; default row120px on page/Dialog; original star masks rendered",
+    "font": "IBM Plex Sans Thai UI"
+  },
+  "mobile320": {
+    "rating": {
+      "bodyWidth": 320,
+      "scrollWidth": 320,
+      "textSizes": [
+        "14px",
+        "12px"
+      ]
+    },
+    "radio": {
+      "bodyWidth": 320,
+      "scrollWidth": 320,
+      "textSizes": [
+        "14px"
+      ]
+    },
+    "progress": {
+      "bodyWidth": 320,
+      "scrollWidth": 320,
+      "textSizes": [
+        "14px"
+      ],
+      "track": "4px"
+    }
+  },
+  "crossSurface": {
+    "progress": "4px linear,40px circular; widths respond to container",
+    "radio": "16px/dot10px, white fill, primary1px ring; focus2px as intentional state",
+    "rating": "14/20 label,12px score,120px default row, UI font same"
+  },
+  "limits": [
+    "OS reduced-motion preference not exercised",
+    "physical touch/screen readers unverified",
+    "known source non-text contrast and small/half rating targets"
+  ]
+}

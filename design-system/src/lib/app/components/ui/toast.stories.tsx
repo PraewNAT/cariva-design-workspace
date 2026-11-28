@@ -3,7 +3,7 @@ import { expect, within } from "storybook/test";
 import { Button } from "./button";
 import { toast, ToastCard, Toaster } from "./toast";
 const meta = {
-  title: "Core/Components/Toast",
+  id: "core-components-toast", title: "Design Systems/Core/Components/Toast",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

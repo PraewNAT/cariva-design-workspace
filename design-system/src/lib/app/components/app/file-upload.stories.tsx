@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { FileUpload, FileUploadItem, type UploadEntry } from './file-upload';
 import { Button } from '../ui/button';
 import { Dialog, DialogContent, DialogTrigger, DialogTitle, DialogDescription } from '../ui/dialog';
-const meta = { title: 'Core/Components/File Upload', component: FileUpload, tags: ['autodocs'], parameters: { docs: { description: { component: 'Figma File Upload: local selection and validation, icon/image dropzone, controlled upload status. Transport belongs to the Product; examples never send files.' } } }, decorators: [(Story) => <div className="p-6"><Story /></div>] } satisfies Meta<typeof FileUpload>;
+const meta = { id: "core-components-file-upload", title: "Design Systems/Core/Components/File Upload", component: FileUpload, tags: ['autodocs'], parameters: { docs: { description: { component: 'Figma File Upload: local selection and validation, icon/image dropzone, controlled upload status. Transport belongs to the Product; examples never send files.' } } }, decorators: [(Story) => <div className="p-6"><Story /></div>] } satisfies Meta<typeof FileUpload>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 export const LocalFile: Story = { args: { onFilesSelected: fn() }, play: async ({ canvas, userEvent, args }) => {

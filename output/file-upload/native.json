@@ -1,0 +1,25 @@
+{
+  "focused": true,
+  "keyboardSelected": "เลือก 1 ไฟล์: keyboard.pdf",
+  "keyboardRemoval": true,
+  "hover": "rgb(203, 213, 225)",
+  "zones": [
+    {
+      "width": 320,
+      "height": 160,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "radius": "12px",
+      "padding": "16px"
+    },
+    {
+      "width": 320,
+      "height": 160,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "radius": "12px",
+      "padding": "16px"
+    }
+  ],
+  "focusReturned": true
+}

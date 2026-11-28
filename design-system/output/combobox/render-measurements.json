@@ -1,0 +1,221 @@
+{
+  "states": [
+    {
+      "size": "default",
+      "width": 344,
+      "height": 40,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": null,
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 20,
+      "visibleGlyphs": [
+        {
+          "width": 9.296875,
+          "height": 5.484375,
+          "naturalWidth": 9
+        }
+      ]
+    },
+    {
+      "size": "default",
+      "width": 344,
+      "height": 40,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": null,
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 20,
+      "visibleGlyphs": [
+        {
+          "width": 9.296875,
+          "height": 5.484375,
+          "naturalWidth": 9
+        }
+      ]
+    },
+    {
+      "size": "default",
+      "width": 344,
+      "height": 40,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": "true",
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 20,
+      "visibleGlyphs": [
+        {
+          "width": 9.296875,
+          "height": 5.484375,
+          "naturalWidth": 9
+        }
+      ]
+    },
+    {
+      "size": "default",
+      "width": 344,
+      "height": 40,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": "true",
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 20,
+      "visibleGlyphs": [
+        {
+          "width": 9.296875,
+          "height": 5.484375,
+          "naturalWidth": 9
+        }
+      ]
+    },
+    {
+      "size": "default",
+      "width": 344,
+      "height": 40,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": true,
+      "invalid": null,
+      "labelColor": "rgb(148, 163, 184)",
+      "labelOpacity": "1",
+      "iconBox": 20,
+      "visibleGlyphs": [
+        {
+          "width": 20,
+          "height": 20,
+          "naturalWidth": 20
+        }
+      ]
+    },
+    {
+      "size": "lg",
+      "width": 344,
+      "height": 48,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": null,
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 24,
+      "visibleGlyphs": [
+        {
+          "width": 24,
+          "height": 24,
+          "naturalWidth": 24
+        }
+      ]
+    },
+    {
+      "size": "lg",
+      "width": 344,
+      "height": 48,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": null,
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 24,
+      "visibleGlyphs": [
+        {
+          "width": 24,
+          "height": 24,
+          "naturalWidth": 24
+        }
+      ]
+    },
+    {
+      "size": "lg",
+      "width": 344,
+      "height": 48,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": "true",
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 24,
+      "visibleGlyphs": [
+        {
+          "width": 24,
+          "height": 24,
+          "naturalWidth": 24
+        }
+      ]
+    },
+    {
+      "size": "lg",
+      "width": 344,
+      "height": 48,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": false,
+      "invalid": "true",
+      "labelColor": "rgb(15, 23, 42)",
+      "labelOpacity": "1",
+      "iconBox": 24,
+      "visibleGlyphs": [
+        {
+          "width": 24,
+          "height": 24,
+          "naturalWidth": 24
+        }
+      ]
+    },
+    {
+      "size": "lg",
+      "width": 344,
+      "height": 48,
+      "inputFont": "16px",
+      "inputLine": "24px",
+      "containerLine": "24px",
+      "disabled": true,
+      "invalid": null,
+      "labelColor": "rgb(148, 163, 184)",
+      "labelOpacity": "1",
+      "iconBox": 24,
+      "visibleGlyphs": [
+        {
+          "width": 24,
+          "height": 24,
+          "naturalWidth": 24
+        }
+      ]
+    }
+  ],
+  "hover": {
+    "active": true,
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(203, 213, 225) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px"
+  },
+  "popup": {
+    "width": 344,
+    "anchorWidth": 344,
+    "offset": 4
+  },
+  "mobile": {
+    "viewport": 320,
+    "scrollWidth": 320,
+    "optionFonts": [
+      "14px",
+      "14px"
+    ]
+  }
+}

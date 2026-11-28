@@ -1,0 +1,311 @@
+<title>Cariva DS Sync Flow</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column, one overview diagram, then scenario tables and a gap list. */
+:root {
+  --bg: #f6f8fb; --surface: #ffffff; --fg: #0f172a; --muted: #55657d; --line: #d6dde8;
+  --accent: #1789fa;
+  --ok: #15803d; --ok-bg: #e7f6ec;
+  --part: #b45309; --part-bg: #fdf1dc;
+  --gap: #4b5869; --gap-bg: #eef1f5;
+  --font-body: "IBM Plex Sans Thai", "Noto Sans Thai", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0d1420; --surface: #151e2d; --fg: #e6ecf5; --muted: #9aa8bd; --line: #2a374b;
+  --accent: #4aa8ff;
+  --ok: #4ade80; --ok-bg: #12301f; --part: #fbbf24; --part-bg: #3a2a0b; --gap: #94a3b8; --gap-bg: #1e2838;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0d1420; --surface: #151e2d; --fg: #e6ecf5; --muted: #9aa8bd; --line: #2a374b;
+  --accent: #4aa8ff;
+  --ok: #4ade80; --ok-bg: #12301f; --part: #fbbf24; --part-bg: #3a2a0b; --gap: #94a3b8; --gap-bg: #1e2838;
+  color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 40px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; line-height: 1.3; }
+h1 { font-size: 30px; font-weight: 700; }
+h2 { font-size: 21px; font-weight: 600; }
+h3 { font-size: 17px; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+.muted { color: var(--muted); }
+code, .cmd { font-family: var(--font-mono); font-size: 13.5px; }
+header { display: grid; gap: 12px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+section { display: grid; gap: 16px; min-width: 0; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--muted); }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 500; white-space: nowrap; }
+.chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.ok { color: var(--ok); background: var(--ok-bg); }
+.part { color: var(--part); background: var(--part-bg); }
+.gap { color: var(--gap); background: var(--gap-bg); }
+
+.counts { display: flex; flex-wrap: wrap; gap: 12px; }
+.count { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; display: grid; gap: 2px; min-width: 140px; }
+.count b { font-size: 24px; font-variant-numeric: tabular-nums; }
+
+figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 12px; }
+.scroll { overflow-x: auto; }
+svg.flow { display: block; width: 100%; min-width: 760px; height: auto; color: var(--fg); font-family: var(--font-body); }
+svg .n-ok { fill: var(--ok-bg); stroke: var(--ok); }
+svg .n-part { fill: var(--part-bg); stroke: var(--part); }
+svg .n-gap { fill: var(--gap-bg); stroke: var(--gap); stroke-dasharray: 5 4; }
+svg .n-you { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+svg .n-trig { fill: var(--surface); stroke: var(--line); }
+svg .t { fill: currentColor; font-size: 13px; }
+svg .t-s { fill: var(--muted); font-size: 12px; }
+svg .t-b { fill: currentColor; font-size: 13px; font-weight: 600; }
+svg .t-cmd { fill: var(--accent); font-size: 12px; font-family: var(--font-mono); }
+svg .edge { stroke: var(--muted); stroke-width: 1.4; fill: none; }
+svg .lbl { fill: var(--muted); font-size: 12px; }
+figcaption { font-size: 13.5px; color: var(--muted); max-width: 80ch; }
+
+.scenario { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: grid; gap: 14px; min-width: 0; }
+.scenario-head { display: grid; gap: 8px; }
+.say { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; font-size: 14px; }
+.say .cmd { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 3px 9px; color: var(--accent); }
+.tag-proposed { font-size: 12px; color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-top: 1px solid var(--line); }
+th { font-size: 12px; letter-spacing: .04em; color: var(--muted); font-weight: 600; border-top: 0; }
+td.n { width: 28px; color: var(--muted); font-variant-numeric: tabular-nums; }
+td.s { width: 96px; }
+td .note { display: block; color: var(--muted); font-size: 13px; }
+
+.gaps { display: grid; gap: 10px; counter-reset: g; padding: 0; margin: 0; list-style: none; }
+.gaps li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 4px; counter-increment: g; }
+.gaps li h3::before { content: counter(g) ". "; color: var(--muted); }
+.gaps .fix { font-size: 13.5px; color: var(--muted); }
+.decisions { display: grid; gap: 8px; padding-left: 20px; margin: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 560px) { td.s { width: auto; } h1 { font-size: 25px; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Cariva Design System · Figma ↔ Code</div>
+    <h1>Cariva DS Sync Flow</h1>
+    <p>เป้าหมายคือ <strong>คุณบอกแค่ว่าให้ยึดฝั่งไหน แล้ว AI ไล่อัปเดตที่เหลือให้ทั้งหมด</strong> หน้านี้แสดงว่าแต่ละกรณีต้องพิมพ์อะไร AI จะทำอะไรต่อ และขั้นไหนพร้อมแล้ว ขั้นไหนยังขาด</p>
+    <p class="muted">สถานะ ณ 24 พ.ย. 2026 หลังทำตัวตรวจ drift นำร่อง (Button, Input, Dropdown) และปรับ small input เป็น 40px / 16px</p>
+    <div class="legend" aria-label="ความหมายของสี">
+      <span class="chip ok">มีแล้ว</span>
+      <span class="chip part">บางส่วน</span>
+      <span class="chip gap">ยังไม่มี</span>
+    </div>
+  </header>
+
+  <section aria-labelledby="overview">
+    <h2 id="overview">ภาพรวม flow</h2>
+    <figure>
+      <div class="scroll">
+        <svg class="flow" viewBox="0 0 960 392" role="img" aria-label="flow: การเปลี่ยนแปลงในฝั่ง Figma หรือโค้ด นำไปสู่คำสั่งของคุณ จากนั้น AI อ่านทั้งสองฝั่ง เทียบ ให้คุณยืนยัน แก้ฝั่งปลายทางห้าที่ ตรวจซ้ำ และบันทึก baseline">
+          <defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" fill="currentColor" opacity=".55"/>
+            </marker>
+          </defs>
+
+          <!-- Triggers -->
+          <text class="t-s" x="20" y="116">สิ่งที่เกิดขึ้น</text>
+          <rect class="n-trig" x="20" y="130" width="156" height="40" rx="8"/>
+          <text class="t" x="98" y="155" text-anchor="middle">แก้ใน Figma</text>
+          <rect class="n-trig" x="20" y="190" width="156" height="40" rx="8"/>
+          <text class="t" x="98" y="215" text-anchor="middle">แก้ในโค้ด</text>
+          <rect class="n-trig" x="20" y="250" width="156" height="40" rx="8"/>
+          <text class="t" x="98" y="275" text-anchor="middle">ไม่รู้ว่าอะไรเปลี่ยน</text>
+
+          <path class="edge" d="M176,150 L200,190" marker-end="url(#arr)"/>
+          <path class="edge" d="M176,210 L200,210" marker-end="url(#arr)"/>
+          <path class="edge" d="M176,270 L200,230" marker-end="url(#arr)"/>
+
+          <!-- You -->
+          <rect class="n-you" x="202" y="160" width="176" height="100" rx="10"/>
+          <text class="t-b" x="290" y="184" text-anchor="middle">คุณสั่ง (เลือกต้นฉบับ)</text>
+          <text class="t-cmd" x="290" y="207" text-anchor="middle">sync Button จาก figma</text>
+          <text class="t-cmd" x="290" y="226" text-anchor="middle">sync Button จาก code</text>
+          <text class="t-cmd" x="290" y="245" text-anchor="middle">เช็ค drift ทั้งหมด</text>
+
+          <path class="edge" d="M378,210 L392,210 L392,51 L410,51" marker-end="url(#arr)"/>
+
+          <!-- AI pipeline -->
+          <text class="t-s" x="410" y="18">AI ทำต่อเอง</text>
+          <rect class="n-part" x="410" y="30" width="200" height="42" rx="8"/>
+          <text class="t" x="510" y="51" text-anchor="middle">① อ่านค่าทั้ง Figma และ Storybook</text>
+          <text class="t-s" x="510" y="66" text-anchor="middle">ตั้งค่าแล้ว 3 จาก 48 ตัว</text>
+
+          <rect class="n-part" x="410" y="88" width="200" height="42" rx="8"/>
+          <text class="t" x="510" y="109" text-anchor="middle">② เทียบ + ดูว่าใครเปลี่ยนล่าสุด</text>
+          <text class="t-s" x="510" y="124" text-anchor="middle">เทียบได้ · ประวัติยังไม่ได้</text>
+
+          <rect class="n-ok" x="410" y="146" width="200" height="42" rx="8"/>
+          <text class="t" x="510" y="167" text-anchor="middle">③ คุณยืนยันจุดที่จะแก้</text>
+          <text class="t-s" x="510" y="182" text-anchor="middle">เฉพาะจุดที่ต่างหรือขัดกัน</text>
+
+          <rect class="n-part" x="410" y="204" width="200" height="42" rx="8"/>
+          <text class="t" x="510" y="225" text-anchor="middle">④ แก้ทุกฝั่งปลายทาง</text>
+          <text class="t-s" x="510" y="240" text-anchor="middle">ยังทำตามขั้นแบบทำมือ</text>
+
+          <rect class="n-ok" x="410" y="262" width="200" height="42" rx="8"/>
+          <text class="t" x="510" y="283" text-anchor="middle">⑤ ตรวจซ้ำให้ตรงจริง</text>
+          <text class="t-s" x="510" y="298" text-anchor="middle">วัดใหม่ + test</text>
+
+          <rect class="n-gap" x="410" y="320" width="200" height="42" rx="8"/>
+          <text class="t" x="510" y="341" text-anchor="middle">⑥ บันทึก baseline + ถาม commit</text>
+          <text class="t-s" x="510" y="356" text-anchor="middle">baseline ยังไม่มี</text>
+
+          <path class="edge" d="M510,72 L510,88" marker-end="url(#arr)"/>
+          <path class="edge" d="M510,130 L510,146" marker-end="url(#arr)"/>
+          <path class="edge" d="M510,188 L510,204" marker-end="url(#arr)"/>
+          <path class="edge" d="M510,246 L510,262" marker-end="url(#arr)"/>
+          <path class="edge" d="M510,304 L510,320" marker-end="url(#arr)"/>
+
+          <!-- Destinations -->
+          <text class="t-s" x="690" y="118">ฝั่งปลายทางที่ต้องตามให้ครบ</text>
+          <rect class="n-part" x="690" y="130" width="250" height="36" rx="8"/>
+          <text class="t" x="706" y="153">โค้ด + test (ตามรูปแบบของ dev)</text>
+          <rect class="n-part" x="690" y="176" width="250" height="36" rx="8"/>
+          <text class="t" x="706" y="199">Figma component</text>
+          <rect class="n-part" x="690" y="222" width="250" height="36" rx="8"/>
+          <text class="t" x="706" y="245">Docs: DESIGN.md · rules · .ai.md</text>
+          <rect class="n-gap" x="690" y="268" width="250" height="36" rx="8"/>
+          <text class="t" x="706" y="291">Code Connect (.figma.tsx)</text>
+          <rect class="n-ok" x="690" y="314" width="250" height="36" rx="8"/>
+          <text class="t" x="706" y="337">Dev export + changelog</text>
+
+          <path class="edge" d="M610,225 C650,225 650,148 690,148" marker-end="url(#arr)"/>
+          <path class="edge" d="M610,225 C650,225 650,194 690,194" marker-end="url(#arr)"/>
+          <path class="edge" d="M610,225 C650,225 650,240 690,240" marker-end="url(#arr)"/>
+          <path class="edge" d="M610,225 C650,225 650,286 690,286" marker-end="url(#arr)"/>
+          <path class="edge" d="M610,225 C650,225 650,332 690,332" marker-end="url(#arr)"/>
+          <text class="lbl" x="628" y="218">แก้</text>
+        </svg>
+      </div>
+      <figcaption>คุณมีหน้าที่ 2 จุดเท่านั้น คือบอกว่ายึดฝั่งไหน (กรอบสีฟ้า) และยืนยันจุดที่ต่าง (③) ที่เหลือเป็นงานของ AI ขั้นที่ยังเป็นสีเหลืองหรือเส้นประคือสิ่งที่ flow ยังขาดอยู่</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="cases">
+    <h2 id="cases">แต่ละกรณี: คุณพิมพ์อะไร แล้ว AI ทำอะไร</h2>
+    <p class="muted">คำสั่งในกรอบเป็นรูปแบบที่เสนอ ยังไม่ได้ทำเป็น skill วันนี้พิมพ์เป็นภาษาธรรมดาได้เลย แต่ AI อาจทำขั้นตอนไม่ครบหรือไม่เรียงเหมือนกันทุกครั้ง ช่องว่างข้อ 1 ด้านล่างคือการแก้เรื่องนี้</p>
+
+    <article class="scenario" aria-labelledby="c1">
+      <div class="scenario-head">
+        <h3 id="c1">กรณี A · แก้ component ใน Figma แล้ว อยากให้โค้ดตาม</h3>
+        <div class="say"><span>คุณพิมพ์</span><span class="cmd">sync CrvButton จาก figma</span><span class="tag-proposed">(คำสั่งที่เสนอ)</span></div>
+      </div>
+      <div class="scroll"><table>
+        <thead><tr><th>#</th><th>AI ทำอะไร</th><th>สถานะ</th></tr></thead>
+        <tbody>
+          <tr><td class="n">1</td><td>หา Figma node ของ component จาก Code Connect<span class="note">ผูกไว้ 46 จาก 48 ตัว ยังขาด CrvCheckboxCard และ CrvDateTimePicker</span></td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">2</td><td>ดึงค่าจาก Figma ผ่าน Desktop Bridge (ขนาด, padding, สี, ตัวอักษร, variable ที่ผูกไว้)</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">3</td><td>วัด component ที่ render จริงใน Storybook ทุก variant<span class="note">ต้องมี config ต่อ component ตอนนี้มีแค่ Button, Input, Dropdown</span></td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">4</td><td>เทียบแล้วสรุปจุดต่างเป็นกลุ่ม (<code>sync/report.md</code>)</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">5</td><td>เช็คว่าโค้ดถูกแก้หลัง Figma ด้วยไหม ถ้าแก้ทั้งสองฝั่งจะแจ้งว่าขัดกันก่อนเขียนทับ<span class="note">ต้องใช้ Figma version history (token หมดอายุ) และไฟล์ baseline ซึ่งยังไม่มี</span></td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">6</td><td>ถามคุณเฉพาะจุดที่ต้องตัดสิน เช่น Figma ขัดกันเอง หรือเป็นเรื่องระดับ theme</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">7</td><td>แก้โค้ด ทั้ง theme และ component<span class="note">ยังเขียนตามโครงสร้างเดิมใน repo ยังไม่ได้เรียนรูปแบบของ dev</span></td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">8</td><td>อัปเดต test ให้ตรงกับค่าใหม่</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">9</td><td>อัปเดต Code Connect เมื่อ variant หรือ prop ใน Figma เปลี่ยน<span class="note">ตอนนี้ล้าหลังอยู่ราว 8 ตัว เช่น Button ยังไม่มี elevated/neutral</span></td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">10</td><td>อัปเดต DESIGN.md, rules/components และ .ai.md<span class="note">ทำได้ แต่ต้องค้นเองทีละไฟล์ ยังไม่มีรายการไฟล์ต่อ component</span></td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">11</td><td>Rebuild dev export และเขียน changelog</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">12</td><td>วัดซ้ำเพื่อยืนยันว่าตรงจริง แล้วรายงานสิ่งที่ยังตรวจไม่ได้</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">13</td><td>บันทึก baseline (commit, Figma version, ค่าที่ตรวจผ่าน)</td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">14</td><td>ถาม commit / push / เปิด PR</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="scenario" aria-labelledby="c2">
+      <div class="scenario-head">
+        <h3 id="c2">กรณี B · แก้ในโค้ดแล้ว อยากให้ Figma ตาม</h3>
+        <div class="say"><span>คุณพิมพ์</span><span class="cmd">sync CrvInput จาก code</span><span class="tag-proposed">(คำสั่งที่เสนอ)</span></div>
+      </div>
+      <div class="scroll"><table>
+        <thead><tr><th>#</th><th>AI ทำอะไร</th><th>สถานะ</th></tr></thead>
+        <tbody>
+          <tr><td class="n">1</td><td>วัด Storybook และดึงค่า Figma แล้วเทียบ (ใช้ขั้น 1–4 เดียวกับกรณี A)</td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">2</td><td>แก้ Figma component ผ่าน Bridge เช่น เปลี่ยน text style, ผูก variable, ปรับ padding<span class="note">ทำได้จริงแล้ว (รอบ small input) แต่ยังไม่มีขั้นตอนมาตรฐาน เช่นการเช็ค instance ที่ override ไว้ หรือ variant ที่ชื่อ layer ต่างกัน</span></td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">3</td><td>Screenshot ทั้ง component set มาตรวจด้วยตา</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">4</td><td>อัปเดตหน้า documentation ใน Figma (ตาราง spec และ Do/Don't)</td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">5</td><td>อัปเดต docs ใน repo, ดึง Figma ใหม่ แล้วตรวจซ้ำ</td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">6</td><td>บันทึก baseline</td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="scenario" aria-labelledby="c3">
+      <div class="scenario-head">
+        <h3 id="c3">กรณี C · จำไม่ได้ว่าแก้อะไรไปบ้าง</h3>
+        <div class="say"><span>คุณพิมพ์</span><span class="cmd">เช็ค drift ทั้งหมด</span><span class="tag-proposed">(คำสั่งที่เสนอ)</span></div>
+      </div>
+      <div class="scroll"><table>
+        <thead><tr><th>#</th><th>AI ทำอะไร</th><th>สถานะ</th></tr></thead>
+        <tbody>
+          <tr><td class="n">1</td><td>วัดทุก component แล้วทำตารางเดียว: ตรงกัน / ต่างกัน / มีฝั่งเดียว / ยังตรวจไม่ได้<span class="note">ต้องตั้งค่าอีก 45 ตัวก่อน</span></td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">2</td><td>บอกว่าฝั่งไหนเปลี่ยนหลังจาก sync ครั้งล่าสุด เพื่อเสนอว่าควรยึดฝั่งไหน</td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">3</td><td>รันเองตามรอบ เช่นทุกสัปดาห์หรือทุก PR (CI) โดยไม่ต้องเปิด Figma Desktop<span class="note">ต้องใช้ Figma REST token และสคริปต์ที่ดึงค่าจาก API</span></td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="scenario" aria-labelledby="c4">
+      <div class="scenario-head">
+        <h3 id="c4">กรณี D · แก้ token ใน Figma (สี ฟอนต์ spacing)</h3>
+        <div class="say"><span>คุณพิมพ์</span><span class="cmd">sync tokens จาก figma</span><span class="tag-proposed">(คำสั่งที่เสนอ)</span></div>
+      </div>
+      <div class="scroll"><table>
+        <thead><tr><th>#</th><th>AI ทำอะไร</th><th>สถานะ</th></tr></thead>
+        <tbody>
+          <tr><td class="n">1</td><td>อ่าน variable collection จริงแล้วอัปเดต <code>tokens.json</code> (ห้ามเดาค่า)</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">2</td><td>Generate token ในโค้ด (<code>npm run tokens:generate</code>)</td><td class="s"><span class="chip ok">มีแล้ว</span></td></tr>
+          <tr><td class="n">3</td><td>หาว่า component ไหนใช้ token ที่เปลี่ยน แล้วตรวจ drift เฉพาะตัวนั้น</td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">4</td><td>อัปเดต DESIGN.md, dev export และ changelog</td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="scenario" aria-labelledby="c5">
+      <div class="scenario-head">
+        <h3 id="c5">กรณี E · component ใหม่ (เริ่มจากโค้ด)</h3>
+        <div class="say"><span>คุณพิมพ์</span><span class="cmd">สร้าง component CrvChip จาก code</span><span class="tag-proposed">(คำสั่งที่เสนอ)</span></div>
+      </div>
+      <div class="scroll"><table>
+        <thead><tr><th>#</th><th>AI ทำอะไร</th><th>สถานะ</th></tr></thead>
+        <tbody>
+          <tr><td class="n">1</td><td>เช็คว่ามี component คล้ายกันอยู่แล้วหรือยัง (component-reuse-check)</td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">2</td><td>เขียนโค้ด, story และ test ตามรูปแบบของ dev</td><td class="s"><span class="chip part">บางส่วน</span></td></tr>
+          <tr><td class="n">3</td><td>สร้าง component set ใน Figma DS (variant, property, variable)<span class="note">skill code-to-figma ที่มีอยู่ทำระดับหน้าจอ ยังไม่ครอบคลุมการสร้าง component ในไฟล์ DS</span></td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">4</td><td>ผูก Code Connect และเพิ่มลง <code>sync/components.json</code> โดยตั้ง <code>source: code</code></td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+          <tr><td class="n">5</td><td>ทำ docs, ตรวจ drift รอบแรก แล้วบันทึก baseline</td><td class="s"><span class="chip gap">ยังไม่มี</span></td></tr>
+        </tbody>
+      </table></div>
+    </article>
+  </section>
+
+  <section aria-labelledby="gaps">
+    <h2 id="gaps">สิ่งที่ flow ยังขาด เรียงตามความสำคัญ</h2>
+    <ol class="gaps">
+      <li><h3>ยังไม่มีคำสั่งเดียวที่ทำครบทุกขั้น</h3><p>ตอนนี้ทุกขั้นทำได้ แต่ต้องสั่งทีละอย่าง ควรทำเป็น skill <code>sync</code> ที่รับ "ชื่อ component + ต้นฉบับ" แล้วเดินตาม checklist ของกรณี A/B ให้ครบทุกครั้ง</p><p class="fix">แก้ด้วย: เขียน skill หลังจากเรียนรูปแบบโค้ดของ dev แล้ว (เป้าหมายข้อ 2–3 ของคุณ)</p></li>
+      <li><h3>ตัวตรวจ drift ตั้งค่าไว้แค่ 3 จาก 48 ตัว</h3><p>component ที่ยังไม่ได้ตั้งค่าจะยังตรวจไม่ได้เลย</p><p class="fix">แก้ด้วย: เพิ่ม config ทีละกลุ่ม (ปุ่ม, ฟอร์ม, overlay ...) พร้อมกับการปรับ component ให้เข้าที่ (เป้าหมายข้อ 1)</p></li>
+      <li><h3>ยังไม่รู้รูปแบบโค้ดของ dev</h3><p>ขั้น "แก้โค้ด" ยังใช้โครงสร้างเดิมใน repo ถ้าโครงสร้างของ dev ต่างจากนี้ ทุกการ sync จะต้องแปลงซ้ำ</p><p class="fix">แก้ด้วย: ส่งไฟล์ตัวอย่างของ dev มา ผมจะสรุปเป็นกฎ แล้วปรับโค้ดให้เป็นโครงสร้างเดียวกัน (เป้าหมายข้อ 2–3)</p></li>
+      <li><h3>ยังไม่มี baseline และบอกไม่ได้ว่าใครเปลี่ยนล่าสุด</h3><p>ถ้ามีการแก้ทั้งสองฝั่ง AI จะยังจับไม่ได้ว่าขัดกัน อาจเขียนทับงานอีกฝั่ง</p><p class="fix">แก้ด้วย: สร้าง Figma token ใหม่ (สิทธิ์ file_versions:read) และเพิ่ม <code>sync-baseline.json</code></p></li>
+      <li><h3>Code Connect ไม่ถูกอัปเดตตาม</h3><p>dev ที่เปิด Dev Mode จะเห็นตัวอย่างโค้ดที่ผิด เช่นไม่มี variant elevated</p><p class="fix">แก้ด้วย: เพิ่มขั้นตรวจ prop/variant ของ Figma กับ <code>.figma.tsx</code> ใน skill sync</p></li>
+      <li><h3>ฝั่ง Figma ยังไม่มีขั้นตอนมาตรฐาน</h3><p>การแก้ component ใน Figma, หน้า documentation และการสร้าง component ใหม่จากโค้ด ยังทำแบบเฉพาะหน้า</p><p class="fix">แก้ด้วย: เขียนขั้นตอนแก้ Figma ที่ปลอดภัย (เช็ค override และชื่อ layer) ไว้ใน skill เดียวกัน</p></li>
+      <li><h3>ตัวตรวจยังไม่ครอบคลุมบาง state</h3><p>ยังไม่เทียบ hover, pressed, focus, shadow, icon และ behavior</p><p class="fix">แก้ด้วย: เพิ่มทีหลังเมื่อ component หลักตรงกันแล้ว</p></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="open">
+    <h2 id="open">เรื่องที่รอคุณตัดสิน</h2>
+    <ol class="decisions">
+      <li><strong>Font family:</strong> Figma ใช้ IBM Plex Sans Thai แต่โค้ดใช้ Aktiv Grotesk Thai ซึ่งกระทบทุก component</li>
+      <li><strong>CrvTextArea small:</strong> ตัวอักษรเป็น 16px แล้ว ช่อง 4 บรรทัดจึงสูง 112px แต่ Figma ยัง 96px จะลดเหลือ 3 บรรทัด หรือปรับ Figma</li>
+      <li><strong>สี label ตอน error/disabled:</strong> Dropdown เปลี่ยนเป็นแดงหรือเทา แต่ Input ยังเป็นสีดำ จะให้ใช้แบบไหน</li>
+      <li><strong>CrvButton medium:</strong> Figma สูง 40px ใช้ label 16/24 แต่โค้ดยังสูง 36px ใช้ 14/20 รอให้แก้โค้ดตาม Figma</li>
+    </ol>
+  </section>
+</div>

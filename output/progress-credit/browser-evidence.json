@@ -1,0 +1,31 @@
+{
+  "compact": {
+    "default": "160x32",
+    "small": "132x24",
+    "tracks": "64/48x4",
+    "font": "IBM Plex Sans Thai 12px/16px",
+    "hover": "rgb(241,245,249)",
+    "loading": "aria-busy=true, Skeleton pulse, unknown progress with hidden fill"
+  },
+  "detailed": {
+    "height": 32,
+    "width": "content-driven because label minimum12px",
+    "lowText": "rgb(180,83,9), contrast5.02:1 on white",
+    "primaryTrack": "rgb(238,249,255)",
+    "warningTrack": "rgb(255,251,235)"
+  },
+  "pageDialog": {
+    "compact": "160x32, samefont12, capsule andtracktoken"
+  },
+  "mobile320": {
+    "bodyWidth": 320,
+    "scrollWidth": 320,
+    "allVisibleLabels": "12px",
+    "coinNaturalWidth": 16
+  },
+  "unverified": [
+    "Physical OS reduced-motion setting",
+    "screen reader/device combinations",
+    "Product billing/API integration"
+  ]
+}

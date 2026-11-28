@@ -1,0 +1,152 @@
+{
+  "geometry": {
+    "radius": "24px",
+    "dialog": {
+      "x": 0,
+      "y": 191,
+      "width": 375,
+      "height": 621,
+      "top": 191,
+      "right": 375,
+      "bottom": 812,
+      "left": 0
+    },
+    "header": {
+      "x": 0,
+      "y": 191,
+      "width": 375,
+      "height": 204,
+      "top": 191,
+      "right": 375,
+      "bottom": 395,
+      "left": 0
+    },
+    "gradient": {
+      "x": 0,
+      "y": 191,
+      "width": 375,
+      "height": 204,
+      "top": 191,
+      "right": 375,
+      "bottom": 395,
+      "left": 0
+    },
+    "close": {
+      "x": 319,
+      "y": 215,
+      "width": 32,
+      "height": 32,
+      "top": 215,
+      "right": 351,
+      "bottom": 247,
+      "left": 319
+    },
+    "closeIcon": {
+      "x": 327,
+      "y": 223,
+      "width": 16,
+      "height": 16,
+      "top": 223,
+      "right": 343,
+      "bottom": 239,
+      "left": 327
+    },
+    "input": {
+      "x": 24,
+      "y": 311,
+      "width": 327,
+      "height": 48,
+      "top": 311,
+      "right": 351,
+      "bottom": 359,
+      "left": 24
+    },
+    "minFont": 12,
+    "overflow": false
+  },
+  "filterCount": 6,
+  "radioFocused": "radio",
+  "checked": 1,
+  "confirmFocused": true,
+  "closeFocused": true,
+  "trapActive": {
+    "tag": "INPUT",
+    "role": null,
+    "slot": "input"
+  },
+  "trapReturnedToSearch": true,
+  "focusReturned": true,
+  "bodyScroll": {
+    "scrollTop": 660,
+    "scrollHeight": 980,
+    "clientHeight": 320
+  },
+  "shortViewport": {
+    "dialog": {
+      "x": 0,
+      "y": 24,
+      "width": 375,
+      "height": 456,
+      "top": 24,
+      "right": 375,
+      "bottom": 480,
+      "left": 0
+    },
+    "body": {
+      "x": 0,
+      "y": 228,
+      "width": 375,
+      "height": 155,
+      "top": 228,
+      "right": 375,
+      "bottom": 383,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 383,
+      "width": 375,
+      "height": 97,
+      "top": 383,
+      "right": 375,
+      "bottom": 480,
+      "left": 0
+    }
+  },
+  "narrowViewport": {
+    "dialog": {
+      "x": 0,
+      "y": 24,
+      "width": 320,
+      "height": 544,
+      "top": 24,
+      "right": 320,
+      "bottom": 568,
+      "left": 0
+    },
+    "overflow": false,
+    "footer": {
+      "x": 0,
+      "y": 471,
+      "width": 320,
+      "height": 97,
+      "top": 471,
+      "right": 320,
+      "bottom": 568,
+      "left": 0
+    }
+  },
+  "desktop": {
+    "dialog": {
+      "x": 0,
+      "y": 231,
+      "width": 1280,
+      "height": 569,
+      "top": 231,
+      "right": 1280,
+      "bottom": 800,
+      "left": 0
+    },
+    "radius": "24px"
+  }
+}

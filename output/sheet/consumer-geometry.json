@@ -1,0 +1,256 @@
+[
+  {
+    "name": "bottom-default",
+    "dialog": {
+      "x": 0,
+      "y": 539,
+      "w": 375,
+      "h": 273,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "24px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "header": {
+      "x": 0,
+      "y": 539,
+      "w": 375,
+      "h": 72,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "0px",
+      "padding": "24px 24px 16px",
+      "gap": "12px 8px"
+    },
+    "title": {
+      "x": 64,
+      "y": 565,
+      "w": 247,
+      "h": 28,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "20px",
+      "line": "28px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "input": null
+  },
+  {
+    "name": "bottom-search",
+    "dialog": {
+      "x": 0,
+      "y": 515,
+      "w": 375,
+      "h": 297,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "24px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "header": {
+      "x": 0,
+      "y": 515,
+      "w": 375,
+      "h": 152,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "0px",
+      "padding": "24px 24px 16px",
+      "gap": "12px 8px"
+    },
+    "title": {
+      "x": 56,
+      "y": 541,
+      "w": 255,
+      "h": 28,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "20px",
+      "line": "28px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "input": {
+      "x": 24,
+      "y": 583,
+      "w": 327,
+      "h": 48,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "9999px",
+      "padding": "12px 16px",
+      "gap": "normal"
+    }
+  },
+  {
+    "name": "top",
+    "dialog": {
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 187,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 98,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "24px",
+      "gap": "6px"
+    },
+    "title": {
+      "x": 24,
+      "y": 24,
+      "w": 327,
+      "h": 24,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "input": null
+  },
+  {
+    "name": "right",
+    "dialog": {
+      "x": 93.75,
+      "y": 0,
+      "w": 281.25,
+      "h": 812,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "header": {
+      "x": 94.75,
+      "y": 0,
+      "w": 280.25,
+      "h": 98,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "24px",
+      "gap": "6px"
+    },
+    "title": {
+      "x": 118.75,
+      "y": 24,
+      "w": 232.25,
+      "h": 24,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "input": null
+  },
+  {
+    "name": "left",
+    "dialog": {
+      "x": 0,
+      "y": 0,
+      "w": 281.25,
+      "h": 812,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 280.25,
+      "h": 98,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "24px",
+      "gap": "6px"
+    },
+    "title": {
+      "x": 24,
+      "y": 24,
+      "w": 232.25,
+      "h": 24,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "input": null
+  },
+  {
+    "name": "mobile-sidebar",
+    "dialog": {
+      "x": 0,
+      "y": 0,
+      "w": 281.25,
+      "h": 812,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "header": {
+      "x": -1,
+      "y": -1,
+      "w": 48,
+      "h": 48,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "14px",
+      "line": "20px",
+      "radius": "0px",
+      "padding": "24px",
+      "gap": "6px"
+    },
+    "title": {
+      "x": 23,
+      "y": 23,
+      "w": 0,
+      "h": 24,
+      "font": "\"IBM Plex Sans Thai\", sans-serif",
+      "size": "16px",
+      "line": "24px",
+      "radius": "0px",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "input": null
+  },
+  {
+    "sidebarFocusReturned": true
+  }
+]

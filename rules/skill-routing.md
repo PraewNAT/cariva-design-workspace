@@ -5,10 +5,11 @@ One task uses one workflow per concern. The latest plan is `DESIGN-SYSTEM-PLAN.m
 | Workflow step | Skill | Boundary |
 |---|---|---|
 | New Product / prototype (S1–S5, flow 08) | create-project | React/shadcn + Storybook Canvas / Preview / full-page; no automatic deploy/push/versioning |
-| Find what exists, plan cases (C1, U2) | component-reuse-check | includes case planning: confirmed / proposed / unresolved; no invented business rules |
+| Find what exists, plan cases (C1, U2) | component-reuse-check | includes case planning: state/journey coverage, DS and responsive/accessibility review; confirmed / proposed / unresolved tables; no invented business rules |
 | Write a component (U3, C4, F3) | shadcn + unslop | use actual package and Core; unslop is automatic and our tokens, fonts and geometry win over its recipes |
 | Motion and feel (U3) | emil-design-eng | only when the task involves animation or polish |
 | Component docs (U4) | document | code contract + approved visuals; creates and updates |
+| Code versus approved visual target (U5 when a target exists, F4–F5) | design-qa (external OpenAI skill) | Evidence-backed visual comparison; see [integration](design-qa-integration.md); no automatic sync or fix permission |
 | Code quality, rendered consistency, accessibility (U5, F4) | component-audit | no duplicate discovery or Figma parity claims |
 | Check or fix a Figma component or screen (F1–F2, D5, flows 07, 09, 11) | audit | token binding, naming, screen QA before handoff and map/fix; Figma only; verify actual bindings before findings; fix within existing authorization |
 | Selected screen code → Figma (D1–D6, flow 05) | code-to-figma → figma:figma-generate-design | Part C; also used for one-frame-per-state prototype output; no mandatory Figma copy of all board cases |
@@ -30,7 +31,7 @@ The repo's skill set was cut from 24 to 14 so each workflow step has one owner. 
 - Copies of everything removed or merged are in `.skill-backups/2026-11-27-minimal/` and `.skill-backups/2026-11-27-dedupe/` (untracked).
 - UI polish: use unslop for any UI work, emil-design-eng for motion, impeccable for critique/audit/polish of an existing interface on request, ui-ux-pro-max for style/palette/font/chart lookups (reference only). impeccable lives in `.claude/skills/impeccable` (v3.5.0; the plugin version may differ) and ui-ux-pro-max in `.agents/skills` with a link from `.claude/skills`. Our Figma tokens and `design-system/rules/agent-rules.md` win over every skill.
 
-Board Maintenance, Apply Playground Changes, Catalog Maintenance and Design–Code Parity & Sync are planned, not implemented by this consolidation. Do not rename existing audits to imply these capabilities exist.
+Board Maintenance, Apply Playground Changes, Catalog Maintenance and automatic Design–Code Parity & Sync are planned, not implemented by this consolidation. Do not rename existing audits to imply these capabilities exist.
 
 ## Consolidation record — 2026-11-24
 
@@ -67,3 +68,7 @@ Dependencies supplement the owner above, not a second audit pipeline. Verify ins
 | Requested UI critique | Use installed Impeccable when applicable under AGENTS.md; it does not replace binding evidence. |
 
 workflow-map.md owns order and gates; ui-workflow.md expands UI steps; this file owns skill selection. Route legacy names to their merged owners, not archived copies. Installation is not proof of access or successful execution.
+
+## Selected case-review practices — 2026-11-28
+
+Selected gstack review ideas are integrated into component-reuse-check at U2/F2 via its `references/case-coverage-review.md`. This remains the one owner for case discovery; gstack is not installed or auto-invoked. Keep one inventory, proposed responses and separate certainty/implementation/QA coverage. No generic design scoring or reopening approved Figma choices.

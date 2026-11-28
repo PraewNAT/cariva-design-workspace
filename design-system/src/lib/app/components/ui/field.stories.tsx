@@ -9,7 +9,7 @@ import {
 } from "./field";
 import { Input } from "./input";
 const meta = {
-  title: "Core/Components/Input/Field",
+  id: "core-components-input-field", title: "Design Systems/Core/Components/Input/Field",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

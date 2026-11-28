@@ -10,7 +10,7 @@
 
 ```text
 cariva-design-workspace/
-├── design-system/                # Core และ Product DS: component, token, เอกสาร, Storybook
+├── design-system/                # Core และ named DS (เช่น Mira): component, token, เอกสาร, Storybook
 ├── products/<product-id>/
 │   └── prototypes/<prototype-id>/ # หน้าจอ, กรณีทดสอบ, ข้อมูลจำลอง และแอป prototype
 ├── workspace/
@@ -74,3 +74,11 @@ Figma: [ลิงก์ ถ้ามี หรือให้ออกแบบ�
 - [เรื่องที่รอทีม DS ตัดสิน](design-system/docs/DS-TEAM-DECISIONS.md)
 
 การจัด workspace นี้ไม่ได้เริ่มนับเลขเวอร์ชัน release
+
+## Product ใช้ Design System ไหน
+
+Storybook แยก **Design Systems / Core**, **Design Systems / Mira** และ **Products / Mock HosXP**. หน้า Product Overview ระบุ **Mira → Core**. ทะเบียนกลางอยู่ที่ [workspace/catalog.json](workspace/catalog.json); ชื่อ Product ไม่ต้องตรงกับชื่อ DS และหลาย Product ใช้ DS เดียวกันได้. งาน HosXP ปัจจุบันยังเป็น Mock.
+
+## Clone ไปทำงานใหม่ และรับเฉพาะ DS updates
+
+Clone ทั้ง workspace แล้วลบ Product ที่ไม่ใช้ได้ พร้อมรับ DS patch จากต้นทางโดยไม่ merge Product กลับมา ดู [คู่มือ clone และ DS updates](docs/CLONE-AND-DS-UPDATES.md). เริ่มด้วย `node scripts/ds-upstream.mjs init upstream/main core,mira` ใน clone ที่สะอาด **ก่อนปรับแต่ง/ลบไฟล์**; `check` แสดงรายการก่อน `apply <SHA>`. ไม่มีการ commit/push/ติดตั้ง dependency อัตโนมัติ

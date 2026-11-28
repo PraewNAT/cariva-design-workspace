@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Foundations } from "./Foundations";
 const meta = {
-  title: "Core/Foundations",
+  id: "core-foundations", title: "Design Systems/Core/Foundations",
   component: Foundations,
   tags: ["autodocs"],
   parameters: { layout: "fullscreen" },

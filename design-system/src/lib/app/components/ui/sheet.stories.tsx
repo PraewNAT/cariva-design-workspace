@@ -10,7 +10,7 @@ import { RadioGroup, RadioGroupItem } from "./radio-group";
 import { Sheet, SheetBody, SheetClose, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "./sheet";
 
 const meta = {
-  title: "Core/Components/Sheet", tags: ["autodocs"],
+  id: "core-components-sheet", title: "Design Systems/Core/Components/Sheet", tags: ["autodocs"],
   decorators: [(Story) => <div className="max-w-xl p-6"><Story /></div>],
   parameters: { controls: { disable: true }, docs: { description: { component: 'Sheet เดิม พร้อม Bottom Sheet ตาม Figma: Header default/search, icon และ showTopColor เฉพาะ side="bottom"; body เลื่อนแยก footer ได้ ใช้ input และคีย์บอร์ดของอุปกรณ์จริง ดู docs/components/SHEET-FIGMA.md สำหรับขอบเขตและข้อจำกัด' } } },
   component: Sheet,

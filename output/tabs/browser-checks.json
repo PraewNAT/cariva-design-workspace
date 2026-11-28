@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-26",
+  "browser": "in-app browser",
+  "font": "IBM Plex Sans Thai",
+  "standard": {"large": {"height":48,"fontSize":14,"lineHeight":20,"iconBox":24},"small":{"height":32,"fontSize":12,"lineHeight":16,"iconBox":16}},
+  "pills": {"defaultItemHeight":36,"lineItemHeight":48,"intrinsicLabelWidth":90.9453125},
+  "pageDialog": {"standard":{"height":48,"padding":"12px 16px","radius":"0px","fontSize":14,"lineHeight":20},"folder":{"height":56,"padding":"16px 24px","radius":"16px 16px 0px 0px","fontSize":14,"lineHeight":20},"matched":true},
+  "mobile": {"viewport":320,"bodyScrollWidth":320,"scrollerWidths":[240,240,240],"contentWidths":[240,241,542],"minimumMeasuredLabelFontSize":12},
+  "nativeKeyboard": ["Right focused disabled tab; Enter retained first selected tab", "Right then Enter activated third panel", "Dialog Right then Enter activated detail panel", "Escape closed Dialog and returned focus to opener"],
+  "visual": ["Original SVG icon paths rendered after correcting opaque PNG exports", "Folder curve and shadow rendered", "Thai labels truncated locally without page overflow"],
+  "limits": ["No claim of exhaustive screen reader or all-Product verification", "Inactive hover not separately measured with native pointer", "Primary text contrast remains below AA"]
+}

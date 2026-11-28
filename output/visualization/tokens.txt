@@ -1,0 +1,5 @@
+
+> new-cariva-ds@0.0.0 tokens:check
+> node scripts/generate-tokens.js --check && node scripts/generate-shadcn-theme.js --check
+
+✅ tokens.ts colors and generatedPalette.ts match tokens.json

@@ -1,0 +1,105 @@
+[
+  {
+    "i": 0,
+    "lines": [
+      "    <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-start overflow-clip p-[var(--spacing\\/sm,8px)] relative rounded-[var(--radius\\/8,8px)] size-full\" data-node-id=\"812:34676\" data-name=\"Homepage\">",
+      "                    <div className=\"[word-break:break-word] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] not-italic relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/prose\\/small\\/font-size,12px)] w-full whitespace-pre-wrap\" data-node-id=\"I812:34676;826:44789\">",
+      "                <p className=\"font-[family-name:var(--font-family\\/display,'Malila:Medium')] leading-[var(--typography\\/display\\/small\\/line-height,48px)] relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/display\\/small\\/font-size,36px)] text-center\" data-node-id=\"I812:34676;826:40865\">",
+      "                  Ready to record",
+      "                <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-center justify-self-stretch p-[var(--spacing\\/sm,8px)] relative rounded-[var(--radius\\/8,8px)] self-start shrink-0\" data-node-id=\"I812:34676;826:40868\" data-name=\"Chief Complaint Container\">",
+      "                <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-center justify-self-stretch p-[var(--spacing\\/sm,8px)] relative rounded-[var(--radius\\/8,8px)] self-start shrink-0\" data-node-id=\"I812:34676;826:40871\" data-name=\"History of Present Illness Container\">",
+      "                <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-center justify-self-stretch p-[var(--spacing\\/sm,8px)] relative rounded-[var(--radius\\/8,8px)] self-start shrink-0\" data-node-id=\"I812:34676;826:40874\" data-name=\"Body Examination Container\">"
+    ]
+  },
+  {
+    "i": 1,
+    "lines": [
+      "    <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] overflow-clip relative rounded-[var(--radius\\/8,8px)] size-full\" data-node-id=\"613:16455\" data-name=\"Screen Medium\">",
+      "      <div className=\"absolute bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] h-[800px] items-start left-0 overflow-clip p-[var(--spacing\\/sm,8px)] rounded-[var(--radius\\/8,8px)] top-0 w-[1280px]\" data-node-id=\"613:16456\" data-name=\"Homepage\">",
+      "                      <div className=\"[word-break:break-word] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] not-italic relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/prose\\/small\\/font-size,12px)] w-full whitespace-pre-wrap\" data-node-id=\"I613:16456;826:44789\">",
+      "                  <p className=\"font-[family-name:var(--font-family\\/display,'Malila:Medium')] leading-[var(--typography\\/display\\/small\\/line-height,48px)] relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/display\\/small\\/font-size,36px)] text-center\" data-node-id=\"I613:16456;826:40865\">",
+      "                    Ready to record",
+      "                  <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-center justify-self-stretch p-[var(--spacing\\/sm,8px)] relative rounded-[var(--radius\\/8,8px)] self-start shrink-0\" data-node-id=\"I613:16456;826:40868\" data-name=\"Chief Complaint Container\">",
+      "                  <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-center justify-self-stretch p-[var(--spacing\\/sm,8px)] relative rounded-[var(--radius\\/8,8px)] self-start shrink-0\" data-node-id=\"I613:16456;826:40871\" data-name=\"History of Present Illness Container\">",
+      "                  <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] items-center justify-self-stretch p-[var(--spacing\\/sm,8px)] relative rounded-[var(--radius\\/8,8px)] self-start shrink-0\" data-node-id=\"I613:16456;826:40874\" data-name=\"Body Examination Container\">"
+    ]
+  },
+  {
+    "i": 2,
+    "lines": [
+      "    <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] overflow-clip relative rounded-[var(--radius\\/8,8px)] size-full\" data-node-id=\"515:29109\" data-name=\"Screen Medium\">",
+      "      <div className=\"absolute bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] h-[800px] items-start left-0 overflow-clip p-[var(--spacing\\/sm,8px)] rounded-[var(--radius\\/8,8px)] top-0 w-[1280px]\" data-node-id=\"760:25173\" data-name=\"generatingNote\">",
+      "                      <div className=\"[word-break:break-word] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] not-italic relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/prose\\/small\\/font-size,12px)] w-full whitespace-pre-wrap\" data-node-id=\"I760:25173;826:47932\">",
+      "                  <p className=\"font-[family-name:var(--font-family\\/display,'Malila:Medium')] leading-[var(--typography\\/display\\/small\\/line-height,48px)] relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/display\\/small\\/font-size,36px)] text-center\" data-node-id=\"I760:25173;664:14117\">",
+      "                    Generating your note"
+    ]
+  },
+  {
+    "i": 3,
+    "lines": [
+      "    <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] overflow-clip relative rounded-[var(--radius\\/8,8px)] size-full\" data-node-id=\"515:29643\" data-name=\"Screen Medium\">",
+      "      <div className=\"absolute bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] h-[800px] items-start left-0 overflow-clip p-[var(--spacing\\/sm,8px)] rounded-[var(--radius\\/8,8px)] top-0 w-[1280px]\" data-node-id=\"619:25146\" data-name=\"resultSuccess\">",
+      "                      <div className=\"[word-break:break-word] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] not-italic relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/prose\\/small\\/font-size,12px)] w-full whitespace-pre-wrap\" data-node-id=\"I619:25146;826:48165\">",
+      "                <div className=\"content-stretch flex items-start justify-center max-w-[820px] px-[var(--spacing\\/3xl,32px)] py-[var(--spacing\\/lg,16px)] relative shrink-0 w-full\" data-node-id=\"I619:25146;612:9284\" data-name=\"CC (Chief Complaint)\">",
+      "                  <a className=\"[word-break:break-word] block cursor-pointer flex-[1_0_0] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] max-w-[800px] min-w-px not-italic relative text-[0px] text-[color:var(--text\\/high-emp,#212121)]\" href=\"mailto:admin@example.com\" data-node-id=\"I619:25146;612:9285\" target=\"_blank\">",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">CC (Chief Complaint):</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] text-[14px]\">แน่นหน้าอก 2 ชั่วโมงก่อนมาโรงพยาบาล</p>",
+      "                <div className=\"content-stretch flex items-start justify-center max-w-[820px] px-[var(--spacing\\/3xl,32px)] py-[var(--spacing\\/lg,16px)] relative shrink-0\" data-node-id=\"I619:25146;612:9288\" data-name=\"HPI (History of Present Illness)\">",
+      "                  <a className=\"[word-break:break-word] block cursor-pointer flex-[1_0_0] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] max-w-[800px] min-w-px not-italic relative self-stretch text-[0px] text-[color:var(--text\\/high-emp,#212121)]\" href=\"mailto:admin@example.com\" data-node-id=\"I619:25146;612:9289\" target=\"_blank\">",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">HPI (History of Present Illness):</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">A 58-year-old male with underlying HT, DM type 2 and DLP, on regular medication (amlodipine 10 mg OD, metformin 1000 mg BID, atorvastatin 40 mg HS).</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">2 hours PTA, while climbing stairs, patient developed sudden onset of chest tightness at the retrosternal area, pain score 7/10, radiating to the left arm and jaw, lasting approximately 20 minutes. Associated with diaphoresis and mild dyspnea. Symptoms partially relieved with rest.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Denies palpitation, syncope, fever, cough.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Similar episodes occurred twice in the past 2 weeks upon exertion, each lasting less than 5 minutes, resolved spontaneously, not previously evaluated.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Smoking: 20 pack-years, still smoking. Alcohol: occasional.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Family history: father had MI at age 60.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] text-[14px]\">Drug allergy: NKDA.</p>",
+      "                <div className=\"content-stretch flex items-start justify-center max-w-[820px] px-[var(--spacing\\/3xl,32px)] py-[var(--spacing\\/lg,16px)] relative shrink-0 w-full\" data-node-id=\"I619:25146;612:9292\" data-name=\"Body Examination\">",
+      "                  <a className=\"[word-break:break-word] block flex-[1_0_0] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] max-w-[800px] min-w-px not-italic relative text-[0px] text-[color:var(--text\\/high-emp,#212121)]\" href=\"mailto:admin@example.com\" data-node-id=\"I619:25146;612:9293\" target=\"_blank\">",
+      "                    <p className=\"cursor-pointer font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px] whitespace-pre-wrap\">Physical Examination:</p>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">V/S: BT 36.8°C, PR 102/min, RR 22/min, BP 156/94 mmHg, SpO₂ 96% RA</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">GA: A Thai male, alert, diaphoretic, mild distress</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">HEENT: Not pale, anicteric sclerae</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Neck: No JVD, no carotid bruit</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Heart: Regular rhythm, normal S1S2, no murmur, no S3/S4</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Lungs: Fine crepitation at both lower lung fields, no wheezing</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Abdomen: Soft, not tender, no guarding</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">{`Extremities: No pitting edema, peripheral pulses 2+ all extremities, capillary refill < 2 sec- `}</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Neuro: Grossly intact</span>"
+    ]
+  },
+  {
+    "i": 4,
+    "lines": [
+      "    <div className=\"bg-[var(--color.bg.subtle,#f1f5f9)] overflow-clip relative rounded-[var(--radius\\/8,8px)] size-full\" data-node-id=\"629:30690\" data-name=\"Screen Medium\">",
+      "      <div className=\"absolute bg-[var(--color.bg.subtle,#f1f5f9)] content-stretch flex flex-col gap-[var(--spacing\\/sm,8px)] h-[800px] items-start left-0 overflow-clip p-[var(--spacing\\/sm,8px)] rounded-[var(--radius\\/8,8px)] top-0 w-[1280px]\" data-node-id=\"629:30691\" data-name=\"resultSuccess\">",
+      "                      <div className=\"[word-break:break-word] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] not-italic relative shrink-0 text-[color:var(--color.content.primary,#0f172a)] text-[length:var(--typography\\/prose\\/small\\/font-size,12px)] w-full whitespace-pre-wrap\" data-node-id=\"I629:30691;826:48165\">",
+      "                <div className=\"content-stretch flex items-start justify-center max-w-[820px] px-[var(--spacing\\/3xl,32px)] py-[var(--spacing\\/lg,16px)] relative shrink-0 w-full\" data-node-id=\"I629:30691;612:9284\" data-name=\"CC (Chief Complaint)\">",
+      "                  <a className=\"[word-break:break-word] block cursor-pointer flex-[1_0_0] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] max-w-[800px] min-w-px not-italic relative text-[0px] text-[color:var(--text\\/high-emp,#212121)]\" href=\"mailto:admin@example.com\" data-node-id=\"I629:30691;612:9285\" target=\"_blank\">",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">CC (Chief Complaint):</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] text-[14px]\">แน่นหน้าอก 2 ชั่วโมงก่อนมาโรงพยาบาล</p>",
+      "                <div className=\"content-stretch flex items-start justify-center max-w-[820px] px-[var(--spacing\\/3xl,32px)] py-[var(--spacing\\/lg,16px)] relative shrink-0\" data-node-id=\"I629:30691;612:9288\" data-name=\"HPI (History of Present Illness)\">",
+      "                  <a className=\"[word-break:break-word] block cursor-pointer flex-[1_0_0] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] max-w-[800px] min-w-px not-italic relative self-stretch text-[0px] text-[color:var(--text\\/high-emp,#212121)]\" href=\"mailto:admin@example.com\" data-node-id=\"I629:30691;612:9289\" target=\"_blank\">",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">HPI (History of Present Illness):</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">A 58-year-old male with underlying HT, DM type 2 and DLP, on regular medication (amlodipine 10 mg OD, metformin 1000 mg BID, atorvastatin 40 mg HS).</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">2 hours PTA, while climbing stairs, patient developed sudden onset of chest tightness at the retrosternal area, pain score 7/10, radiating to the left arm and jaw, lasting approximately 20 minutes. Associated with diaphoresis and mild dyspnea. Symptoms partially relieved with rest.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Denies palpitation, syncope, fever, cough.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Similar episodes occurred twice in the past 2 weeks upon exertion, each lasting less than 5 minutes, resolved spontaneously, not previously evaluated.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Smoking: 20 pack-years, still smoking. Alcohol: occasional.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px]\">Family history: father had MI at age 60.</p>",
+      "                    <p className=\"font-['Google_Sans:Regular'] leading-[22px] text-[14px]\">Drug allergy: NKDA.</p>",
+      "                <div className=\"content-stretch flex items-start justify-center max-w-[820px] px-[var(--spacing\\/3xl,32px)] py-[var(--spacing\\/lg,16px)] relative shrink-0 w-full\" data-node-id=\"I629:30691;612:9292\" data-name=\"Body Examination\">",
+      "                  <a className=\"[word-break:break-word] block flex-[1_0_0] font-[family-name:var(--font-family\\/prose,'Google_Sans:Regular')] leading-[0] max-w-[800px] min-w-px not-italic relative text-[0px] text-[color:var(--text\\/high-emp,#212121)]\" href=\"mailto:admin@example.com\" data-node-id=\"I629:30691;612:9293\" target=\"_blank\">",
+      "                    <p className=\"cursor-pointer font-['Google_Sans:Regular'] leading-[22px] mb-0 text-[14px] whitespace-pre-wrap\">Physical Examination:</p>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">V/S: BT 36.8°C, PR 102/min, RR 22/min, BP 156/94 mmHg, SpO₂ 96% RA</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">GA: A Thai male, alert, diaphoretic, mild distress</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">HEENT: Not pale, anicteric sclerae</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Neck: No JVD, no carotid bruit</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Heart: Regular rhythm, normal S1S2, no murmur, no S3/S4</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Lungs: Fine crepitation at both lower lung fields, no wheezing</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Abdomen: Soft, not tender, no guarding</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">{`Extremities: No pitting edema, peripheral pulses 2+ all extremities, capillary refill < 2 sec- `}</span>",
+      "                        <span className=\"[word-break:break-word] cursor-pointer font-['Google_Sans:Regular'] leading-[22px] not-italic text-[14px] text-[color:var(--text\\/high-emp,#212121)]\">Neuro: Grossly intact</span>"
+    ]
+  }
+]

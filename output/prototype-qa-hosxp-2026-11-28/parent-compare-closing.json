@@ -1,0 +1,35 @@
+{
+  "matched": 3,
+  "domText": 3,
+  "figmaText": 3,
+  "offX": 0,
+  "offY": -2,
+  "counts": {
+    "error": 3
+  },
+  "defects": [
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Taking you back to HOSxP, Please wait...\" · Subtitle",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Close\" · label",
+      "expected": "x1227 y16",
+      "actual": "x1196 y6",
+      "note": "Δ -31, -10"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"Close\" → \"Closing your session..\"",
+      "expected": "408px",
+      "actual": "402px",
+      "note": "Δ -6"
+    }
+  ]
+}

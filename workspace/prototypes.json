@@ -9,7 +9,8 @@
       "port": 5174,
       "prototypeMode": "workspace-canvas",
       "canvasPath": "products/mock-hosxp/canvas/mock-hosxp-home",
-      "storybookCanvasTitle": "Products/Mock HosXP/Canvas/Home"
+      "storybookCanvasTitle": "Products/Mock HosXP/Canvas/Home",
+      "productId": "mock-hosxp"
     }
   ]
 }

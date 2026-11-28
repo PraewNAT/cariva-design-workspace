@@ -1,0 +1,456 @@
+
+> new-cariva-ds@0.0.0 build-storybook
+> storybook build
+
+
+┌  Building storybook v10.6.8
+│
+◇  Cleaning outputDir: storybook-static
+│
+◇  Loading presets
+│
+◇  Building manager..
+│
+●  Building open services..
+│
+●  Building preview..
+│  Vite vite v8.3.8 building client environment for production...
+transforming...
+│
+●  Copying static files: ../sync/canvas at storybook-static/canvas
+✓ 7838 modules transformed.
+rendering chunks...
+computing gzip size...
+│  Vite
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-700-normal-CIKhqm8k.woff
+│  4.82 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-400-normal-n-X-g5Z4.woff
+│  4.84 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-500-normal-DcylQI4B.woff
+│  4.85 kB
+│  storybook-static/assets/ibm-plex-sans-thai-looped-latin-ext-400-normal-D2_1kxe7.woff
+│  4.86 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-600-normal-iH120vlL.woff
+│  4.87 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-500-normal-n470B0cW.woff2
+│  6.24 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-600-normal-BXI6PlF4.woff2
+│  6.27 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-700-normal-BKYUUsrV.woff2
+│  6.28 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-ext-400-normal-DBkYO1u-.woff2
+│  6.35 kB
+│  storybook-static/assets/ibm-plex-sans-thai-looped-latin-ext-400-normal-DTKOYwi_.woff2
+│  6.37 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-500-normal-BoHUoq0p.woff
+│  10.35 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-400-normal-DKc8V4lk.woff
+│  10.41 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-600-normal-BOwfviun.woff
+│  10.48 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-700-normal-Bo0ALcDh.woff
+│  10.50 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-500-normal-BrMc1XKn.woff2
+│  11.71 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-400-normal-Bt1rR4gi.woff2
+│  11.80 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-600-normal-DvfsyWAn.woff2
+│  11.80 kB
+│  storybook-static/assets/ibm-plex-sans-thai-looped-thai-400-normal-DsN5duVm.woff
+│  11.85 kB
+│  storybook-static/assets/ibm-plex-sans-thai-thai-700-normal-0moayseG.woff2
+│  11.94 kB
+│  storybook-static/assets/ibm-plex-sans-thai-looped-thai-400-normal-CAqL3w-J.woff2
+│  13.65 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-400-normal-YXrLwNa7.woff
+│  16.22 kB
+│  storybook-static/assets/ibm-plex-sans-thai-looped-latin-400-normal-CQ5mzAwe.woff
+│  16.24 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-700-normal-SmVfMUPf.woff
+│  16.45 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-500-normal-h5t7erDE.woff
+│  17.34 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-600-normal-P_JjY83V.woff
+│  17.55 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-400-normal-CwmoKdEh.woff2
+│  17.73 kB
+│  storybook-static/assets/ibm-plex-sans-thai-looped-latin-400-normal-Dy-mY0VS.woff2
+│  17.80 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-700-normal-Ct-BCS9V.woff2
+│  18.01 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-500-normal-DQcnnbdd.woff2
+│  18.52 kB
+│  storybook-static/assets/ibm-plex-sans-thai-latin-600-normal-BR-dhaTH.woff2
+│  18.99 kB
+│  storybook-static/iframe.html
+│  21.32 kB │ gzip:   5.84 kB
+│  storybook-static/assets/portrait-C3LVdU5t.png
+│  318.27 kB
+│  storybook-static/assets/iframe-CIItb-Lb.css
+│  170.33 kB │ gzip:  35.14 kB
+│  storybook-static/assets/iframe-Djinm6JW.js
+│  0.04 kB │ gzip:   0.06 kB
+│  storybook-static/assets/owner-CBSm4io0.js
+│  0.15 kB │ gzip:   0.14 kB
+│  storybook-static/assets/clamp-CUct0CKo.js
+│  0.17 kB │ gzip:   0.15 kB
+│  storybook-static/assets/addEventListener-BJb-suh6.js
+│  0.18 kB │ gzip:   0.15 kB
+│  storybook-static/assets/stringifyLocale-Br1ZfqEo.js
+│  0.19 kB │ gzip:   0.17 kB
+│  storybook-static/assets/isElementDisabled-CGMyyGEG.js
+│  0.20 kB │ gzip:   0.17 kB
+│  storybook-static/assets/inertValue-DiMc44QI.js
+│  0.21 kB │ gzip:   0.18 kB
+│  storybook-static/assets/useRender-Or2C9FPU.js
+│  0.22 kB │ gzip:   0.18 kB
+│  storybook-static/assets/serializeValue-DLFDcTkw.js
+│  0.22 kB │ gzip:   0.18 kB
+│  storybook-static/assets/getFiniteAnimations-BQr8ojON.js
+│  0.22 kB │ gzip:   0.18 kB
+│  storybook-static/assets/Tick02Icon-DKlRJvtj.js
+│  0.23 kB │ gzip:   0.20 kB
+│  storybook-static/assets/chunk-242VQQM5-DgLL3Sdg.js
+│  0.24 kB │ gzip:   0.20 kB
+│  storybook-static/assets/FieldItemContext-B0cgb-Iu.js
+│  0.24 kB │ gzip:   0.19 kB
+│  storybook-static/assets/useOnMount-B5zf-7l7.js
+│  0.26 kB │ gzip:   0.20 kB
+│  storybook-static/assets/CSPContext-DUC5YaBa.js
+│  0.27 kB │ gzip:   0.21 kB
+│  storybook-static/assets/ArrowDown01Icon-4DHE7TVo.js
+│  0.27 kB │ gzip:   0.22 kB
+│  storybook-static/assets/ArrowRight01Icon-Cl7PjUJd.js
+│  0.27 kB │ gzip:   0.22 kB
+│  storybook-static/assets/ArrowLeft01Icon-BVlh1CSD.js
+│  0.27 kB │ gzip:   0.23 kB
+│  storybook-static/assets/engine-ZPE7uVV0.js
+│  0.29 kB │ gzip:   0.24 kB
+│  storybook-static/assets/formatter-L2YTDE3Q-HGfh58rE.js
+│  0.30 kB │ gzip:   0.23 kB
+│  storybook-static/assets/getHighlightReason-_6_81TGa.js
+│  0.30 kB │ gzip:   0.21 kB
+│  storybook-static/assets/visuallyHidden-BfdkD8UV.js
+│  0.30 kB │ gzip:   0.24 kB
+│  storybook-static/assets/chunk-QQBDHPVZ-DGKYZDIn.js
+│  0.32 kB │ gzip:   0.19 kB
+│  storybook-static/assets/stateAttributesMapping-COq3cnrv.js
+│  0.32 kB │ gzip:   0.22 kB
+│  storybook-static/assets/ToolbarRootContext-xfFdwigg.js
+│  0.33 kB │ gzip:   0.24 kB
+│  storybook-static/assets/useControlled-BhjZCh3j.js
+│  0.35 kB │ gzip:   0.26 kB
+│  storybook-static/assets/Cancel01Icon-Dw_WHPAA.js
+│  0.36 kB │ gzip:   0.22 kB
+│  storybook-static/assets/useValueAsRef-DgnESu0U.js
+│  0.36 kB │ gzip:   0.24 kB
+│  storybook-static/assets/resolveAriaLabelledBy-CT6sJc_2.js
+│  0.37 kB │ gzip:   0.24 kB
+│  storybook-static/assets/useValueChanged-D_y8-WPp.js
+│  0.38 kB │ gzip:   0.26 kB
+│  storybook-static/assets/skeleton-Gu3Yt7Ck.js
+│  0.41 kB │ gzip:   0.29 kB
+│  storybook-static/assets/Separator-BeJyuLSr.js
+│  0.42 kB │ gzip:   0.30 kB
+│  storybook-static/assets/jsx-runtime-MKhVqBIO.js
+│  0.43 kB │ gzip:   0.30 kB
+│  storybook-static/assets/valueToPercent-B0vuZSsv.js
+│  0.45 kB │ gzip:   0.29 kB
+│  storybook-static/assets/clsx-DSXoiAHx.js
+│  0.46 kB │ gzip:   0.29 kB
+│  storybook-static/assets/useStableCallback-V2SqdNgu.js
+│  0.50 kB │ gzip:   0.32 kB
+│  storybook-static/assets/CompositeItem-CqYxgMXz.js
+│  0.51 kB │ gzip:   0.33 kB
+│  storybook-static/assets/useAnchoredPopupScrollLock-YYI0SErC.js
+│  0.51 kB │ gzip:   0.34 kB
+│  storybook-static/assets/spinner-BfQeBMhO.js
+│  0.57 kB │ gzip:   0.38 kB
+│  storybook-static/assets/react-DITjJg24.js
+│  0.58 kB │ gzip:   0.34 kB
+│  storybook-static/assets/useTimeout-B97Y_3an.js
+│  0.59 kB │ gzip:   0.33 kB
+│  storybook-static/assets/scrollEdges-DjiuOs7C.js
+│  0.60 kB │ gzip:   0.39 kB
+│  storybook-static/assets/WorkspaceCanvas.stories-CONSHkVy.js
+│  0.61 kB │ gzip:   0.40 kB
+│  storybook-static/assets/safeReact-CLroqU9A.js
+│  0.62 kB │ gzip:   0.40 kB
+│  storybook-static/assets/useId-BaO3WDKc.js
+│  0.62 kB │ gzip:   0.37 kB
+│  storybook-static/assets/label-Djepm3Xe.js
+│  0.63 kB │ gzip:   0.39 kB
+│  storybook-static/assets/separator-Bb_kKKIy.js
+│  0.66 kB │ gzip:   0.40 kB
+│  storybook-static/assets/useCompositeItem-C5kazsHr.js
+│  0.71 kB │ gzip:   0.45 kB
+│  storybook-static/assets/useAriaLabelledBy-Bcl9jFmV.js
+│  0.71 kB │ gzip:   0.45 kB
+│  storybook-static/assets/dist-C2AALbSD.js
+│  0.75 kB │ gzip:   0.45 kB
+│  storybook-static/assets/shim-B_gx5lGm.js
+│  0.85 kB │ gzip:   0.46 kB
+│  storybook-static/assets/useTransitionStatus-YYMOVb8c.js
+│  0.86 kB │ gzip:   0.44 kB
+│  storybook-static/assets/with-selector-EmLPkKT3.js
+│  0.94 kB │ gzip:   0.53 kB
+│  storybook-static/assets/Loading03Icon-yA1y4iwh.js
+│  0.96 kB │ gzip:   0.29 kB
+│  storybook-static/assets/useCompositeListItem-BpGM4kC_.js
+│  0.99 kB │ gzip:   0.52 kB
+│  storybook-static/assets/HugeiconsIcon-Wl4yIxsS.js
+│  0.99 kB │ gzip:   0.59 kB
+│  storybook-static/assets/shadowDom-eZvSB5UU.js
+│  1.03 kB │ gzip:   0.54 kB
+│  storybook-static/assets/slider.stories-D3llUJGA.js
+│  1.14 kB │ gzip:   0.68 kB
+│  storybook-static/assets/reason-parts-8V9c4FE9.js
+│  1.15 kB │ gzip:   0.63 kB
+│  storybook-static/assets/progress.stories-Dtt8unIX.js
+│  1.19 kB │ gzip:   0.70 kB
+│  storybook-static/assets/rolldown-runtime-sJBDdmOt.js
+│  1.20 kB │ gzip:   0.67 kB
+│  storybook-static/assets/useAnimationFrame-MmwuU7OB.js
+│  1.22 kB │ gzip:   0.57 kB
+│  storybook-static/assets/spinner.stories-cbWRolhq.js
+│  1.34 kB │ gzip:   0.75 kB
+│  storybook-static/assets/DocsRenderer-JROSPFPF-C1NGx2iI.js
+│  1.37 kB │ gzip:   0.72 kB
+│  storybook-static/assets/textarea-ChmEjFTH.js
+│  1.38 kB │ gzip:   0.67 kB
+│  storybook-static/assets/switch.stories--ehgC92Q.js
+│  1.41 kB │ gzip:   0.84 kB
+│  storybook-static/assets/useTriggerSwitchTransition-vzqh29pb.js
+│  1.42 kB │ gzip:   0.74 kB
+│  storybook-static/assets/label.stories-HQvShxwb.js
+│  1.44 kB │ gzip:   0.78 kB
+│  storybook-static/assets/separator.stories-CkUy3sTg.js
+│  1.44 kB │ gzip:   0.74 kB
+│  storybook-static/assets/checkbox.stories-BxR958vD.js
+│  1.47 kB │ gzip:   0.85 kB
+│  storybook-static/assets/toggle.stories-Crza4no6.js
+│  1.53 kB │ gzip:   0.84 kB
+│  storybook-static/assets/skeleton.stories-Da_sDToG.js
+│  1.56 kB │ gzip:   0.77 kB
+│  storybook-static/assets/calendar.stories-CDLN_Asv.js
+│  1.57 kB │ gzip:   0.86 kB
+│  storybook-static/assets/empty-Bs4GKdFU.js
+│  1.60 kB │ gzip:   0.66 kB
+│  storybook-static/assets/input-group.stories-DWdpWjcD.js
+│  1.60 kB │ gzip:   0.78 kB
+│  storybook-static/assets/scroll-area.stories-Bc3G3h36.js
+│  1.61 kB │ gzip:   0.83 kB
+│  storybook-static/assets/empty.stories-POKpWsxa.js
+│  1.62 kB │ gzip:   0.76 kB
+│  storybook-static/assets/alert.stories-DDOUV0ls.js
+│  1.64 kB │ gzip:   0.77 kB
+│  storybook-static/assets/toggle-group.stories-DAEq1xVd.js
+│  1.65 kB │ gzip:   0.80 kB
+│  storybook-static/assets/chunk-IMSF75WX-CjLAjAi6.js
+│  1.67 kB │ gzip:   0.90 kB
+│  storybook-static/assets/alert-C9uLeBCJ.js
+│  1.67 kB │ gzip:   0.73 kB
+│  storybook-static/assets/useOpenChangeComplete-W4JZMIAq.js
+│  1.68 kB │ gzip:   0.91 kB
+│  storybook-static/assets/input-otp.stories-d0EBTQCu.js
+│  1.70 kB │ gzip:   0.92 kB
+│  storybook-static/assets/preload-helper-Dt5pTa-y.js
+│  1.74 kB │ gzip:   0.90 kB
+│  storybook-static/assets/tooltip.stories-CX9jUe2_.js
+│  1.74 kB │ gzip:   0.83 kB
+│  storybook-static/assets/card.stories-DIsiM3pT.js
+│  1.86 kB │ gzip:   0.81 kB
+│  storybook-static/assets/toast.stories-BtVfjfMR.js
+│  1.87 kB │ gzip:   0.96 kB
+│  storybook-static/assets/radio-group.stories-D15guzzK.js
+│  1.88 kB │ gzip:   0.93 kB
+│  storybook-static/assets/table-C-JPC9hI.js
+│  1.98 kB │ gzip:   0.67 kB
+│  storybook-static/assets/pagination.stories-HPV5XOJk.js
+│  2.05 kB │ gzip:   0.83 kB
+│  storybook-static/assets/card-kvU5cJOZ.js
+│  2.06 kB │ gzip:   0.79 kB
+│  storybook-static/assets/composite-C1J6trM-.js
+│  2.33 kB │ gzip:   0.88 kB
+│  storybook-static/assets/sheet.stories-BLWufsmP.js
+│  2.34 kB │ gzip:   1.10 kB
+│  storybook-static/assets/table.stories-0cUrhGPo.js
+│  2.34 kB │ gzip:   0.89 kB
+│  storybook-static/assets/floating-ui.utils.dom-CDq6hLSS.js
+│  2.40 kB │ gzip:   1.11 kB
+│  storybook-static/assets/tabs.stories-YvS7RQiE.js
+│  2.41 kB │ gzip:   1.00 kB
+│  storybook-static/assets/popover.stories-hachfg4o.js
+│  2.53 kB │ gzip:   1.15 kB
+│  storybook-static/assets/pagination-ETLQ7cl2.js
+│  2.54 kB │ gzip:   0.92 kB
+│  storybook-static/assets/dropdown-menu.stories-84Yu1MaY.js
+│  2.67 kB │ gzip:   1.16 kB
+│  storybook-static/assets/input.stories-BFboO5ig.js
+│  2.68 kB │ gzip:   1.11 kB
+│  storybook-static/assets/breadcrumb-CaMofSgs.js
+│  2.70 kB │ gzip:   1.02 kB
+│  storybook-static/assets/select.stories-BMsfLbM5.js
+│  2.76 kB │ gzip:   1.18 kB
+│  storybook-static/assets/ButtonSource-ZZO3g2-c.js
+│  2.80 kB │ gzip:   1.28 kB
+│  storybook-static/assets/useButton-CARf-Gpn.js
+│  2.87 kB │ gzip:   1.32 kB
+│  storybook-static/assets/badge-U5NUylGB.js
+│  2.88 kB │ gzip:   1.06 kB
+│  storybook-static/assets/CompositeList-CJu2_XNr.js
+│  2.92 kB │ gzip:   1.36 kB
+│  storybook-static/assets/toggle-C8JwOQh0.js
+│  2.96 kB │ gzip:   1.43 kB
+│  storybook-static/assets/useRegisterFieldControl-Bbumo5vy.js
+│  3.12 kB │ gzip:   1.42 kB
+│  storybook-static/assets/dialog.stories-NEeSXdNj.js
+│  3.12 kB │ gzip:   1.23 kB
+│  storybook-static/assets/progress-DdHxBEkh.js
+│  3.37 kB │ gzip:   1.48 kB
+│  storybook-static/assets/chunk-DRQKCCAG-BesIColZ.js
+│  3.37 kB │ gzip:   1.40 kB
+│  storybook-static/assets/input-CeOV2AJK.js
+│  3.76 kB │ gzip:   1.79 kB
+│  storybook-static/assets/dialog-CtIJw66q.js
+│  3.80 kB │ gzip:   1.35 kB
+│  storybook-static/assets/react-dom-B2lTHb2f.js
+│  3.89 kB │ gzip:   1.41 kB
+│  storybook-static/assets/patterns-aSJc_q2v.js
+│  3.91 kB │ gzip:   1.62 kB
+│  storybook-static/assets/sheet-BxtHnPM_.js
+│  4.00 kB │ gzip:   1.33 kB
+│  storybook-static/assets/textarea.stories-B923LpSc.js
+│  4.19 kB │ gzip:   1.56 kB
+│  storybook-static/assets/toggle-group-2hp320Q-.js
+│  4.22 kB │ gzip:   1.62 kB
+│  storybook-static/assets/ItemIndicator-BpCFbFEj.js
+│  4.37 kB │ gzip:   1.88 kB
+│  storybook-static/assets/useRenderElement-EA8AFRRp.js
+│  4.41 kB │ gzip:   1.87 kB
+│  storybook-static/assets/CompositeRoot-CO6Ci7mR.js
+│  4.46 kB │ gzip:   1.99 kB
+│  storybook-static/assets/field-C7eZkm19.js
+│  4.74 kB │ gzip:   1.62 kB
+│  storybook-static/assets/input-group-Cspje0YQ.js
+│  4.79 kB │ gzip:   1.60 kB
+│  storybook-static/assets/breadcrumb.stories-Caoi8edI.js
+│  4.98 kB │ gzip:   1.74 kB
+│  storybook-static/assets/chunk-7PIQR4A3-DUuI6D6u.js
+│  5.14 kB │ gzip:   1.93 kB
+│  storybook-static/assets/switch-CHxQQBTK.js
+│  5.24 kB │ gzip:   2.37 kB
+│  storybook-static/assets/icons-BJB3H2VO.js
+│  5.25 kB │ gzip:   1.89 kB
+│  storybook-static/assets/button-BCp2ix6l.js
+│  5.64 kB │ gzip:   1.58 kB
+│  storybook-static/assets/accordion.stories-BkgZ76fR.js
+│  5.91 kB │ gzip:   2.15 kB
+│  storybook-static/assets/patterns.stories-CRAqyCKb.js
+│  6.04 kB │ gzip:   1.61 kB
+│  storybook-static/assets/avatar-bpHTmTrf.js
+│  6.89 kB │ gzip:   2.42 kB
+│  storybook-static/assets/button-D3jrL2JQ.js
+│  6.96 kB │ gzip:   1.84 kB
+│  storybook-static/assets/checkbox-B7rJPJ1r.js
+│  7.24 kB │ gzip:   3.31 kB
+│  storybook-static/assets/react-DlPsW1c0.js
+│  7.87 kB │ gzip:   3.00 kB
+│  storybook-static/assets/radio-group-B7znOVk4.js
+│  8.53 kB │ gzip:   3.65 kB
+│  storybook-static/assets/composite-PEtlCJJg.js
+│  8.57 kB │ gzip:   3.58 kB
+│  storybook-static/assets/field.stories-CmDW_QAc.js
+│  8.97 kB │ gzip:   2.65 kB
+│  storybook-static/assets/getPseudoElementBounds-CvixyXKs.js
+│  9.00 kB │ gzip:   3.86 kB
+│  storybook-static/assets/TrendChart.stories-CGMLu2VE.js
+│  9.32 kB │ gzip:   3.75 kB
+│  storybook-static/assets/DialogTrigger-BGYG4we7.js
+│  9.73 kB │ gzip:   3.72 kB
+│  storybook-static/assets/button.stories-C_Y6KH-0.js
+│  10.49 kB │ gzip:   3.03 kB
+│  storybook-static/assets/ReactStore-D1eoK1wY.js
+│  10.54 kB │ gzip:   4.29 kB
+│  storybook-static/assets/tabs-Bc1rPbAT.js
+│  11.33 kB │ gzip:   4.23 kB
+│  storybook-static/assets/input-otp-BGETPYBh.js
+│  11.69 kB │ gzip:   4.57 kB
+│  storybook-static/assets/sidebar.stories-C4kbcaW6.js
+│  11.84 kB │ gzip:   3.83 kB
+│  storybook-static/assets/popover-CAmNJ3Uq.js
+│  12.88 kB │ gzip:   4.90 kB
+│  storybook-static/assets/accordion-DDF-UTgi.js
+│  12.97 kB │ gzip:   5.01 kB
+│  storybook-static/assets/badge.stories-B1gIWA_s.js
+│  13.15 kB │ gzip:   3.65 kB
+│  storybook-static/assets/scroll-area-C2LY4dZA.js
+│  13.91 kB │ gzip:   5.43 kB
+│  storybook-static/assets/FloatingRootStore-CX1E57DC.js
+│  15.53 kB │ gzip:   5.72 kB
+│  storybook-static/assets/useScrollLock-Dk9GNkpE.js
+│  16.53 kB │ gzip:   6.38 kB
+│  storybook-static/assets/slider-jqZHhTh_.js
+│  19.49 kB │ gzip:   8.05 kB
+│  storybook-static/assets/combobox.stories-CUNRYuU1.js
+│  20.69 kB │ gzip:   5.05 kB
+│  storybook-static/assets/CoreCatalog.stories-C6QiWuSk.js
+│  22.63 kB │ gzip:   6.24 kB
+│  storybook-static/assets/chunk-W22LQPXL-CZO_RRrx.js
+│  22.67 kB │ gzip:   7.54 kB
+│  storybook-static/assets/avatar.stories-DHtrMyqi.js
+│  27.55 kB │ gzip:   6.09 kB
+│  storybook-static/vite-inject-mocker-entry.js
+│  27.75 kB │ gzip:   9.66 kB
+│  storybook-static/assets/toast-lbocDUvm.js
+│  28.55 kB │ gzip:   9.70 kB
+│  storybook-static/assets/matchers-JIUQ3HVY-DLBmcvP1.js
+│  28.75 kB │ gzip:   9.66 kB
+│  storybook-static/assets/Color-6AOWCN3U-BtFFGd-c.js
+│  30.38 kB │ gzip:  11.47 kB
+│  storybook-static/assets/WithTooltip-CDUNV5IS-DHGaLVs8.js
+│  32.72 kB │ gzip:  11.46 kB
+│  storybook-static/assets/dropdown-menu-De3Tye3Z.js
+│  33.63 kB │ gzip:  11.57 kB
+│  storybook-static/assets/select-CDcPnFc2.js
+│  34.39 kB │ gzip:  12.08 kB
+│  storybook-static/assets/combobox-CORPLmiZ.js
+│  51.70 kB │ gzip:  17.42 kB
+│  storybook-static/assets/theming-fmO-JcNN.js
+│  55.34 kB │ gzip:  21.32 kB
+│  storybook-static/assets/syntaxhighlighter-4REYKNEV-CVhNnx0R.js
+│  75.83 kB │ gzip:  27.22 kB
+│  storybook-static/assets/chart.stories-CCJc3ovj.js
+│  78.24 kB │ gzip:  20.52 kB
+│  storybook-static/assets/calendar-xcHSpflM.js
+│  80.76 kB │ gzip:  23.75 kB
+│  storybook-static/assets/react-18-DmHYWQSu.js
+│  207.57 kB │ gzip:  65.17 kB
+│  storybook-static/assets/Foundations.stories-DF8l1DNn.js
+│  217.03 kB │ gzip:  24.80 kB
+│  storybook-static/assets/CoreSource-Bo45nmXC.js
+│  298.64 kB │ gzip:  56.57 kB
+│  storybook-static/assets/chart-DGaTitrn.js
+│  388.17 kB │ gzip: 115.64 kB
+│  storybook-static/assets/axe-DwQWa0aR.js
+│  660.96 kB │ gzip: 188.40 kB
+│  storybook-static/assets/blocks-DgdgCZtZ.js
+│  749.96 kB │ gzip: 237.18 kB
+│  storybook-static/assets/iframe-CsD_RcjS.js
+│  1,229.25 kB │ gzip: 357.21 kB
+
+│
+▲  Vite [plugin builtin:vite-reporter]
+│  (!) Some chunks are larger than 500 kB after minification. Consider:
+│  - Using dynamic import() to code-split the application
+│  - Use build.rolldownOptions.output.codeSplitting to improve chunking:
+│  ]8;;https://rolldown.rs/reference/OutputOptions.codeSplittinghttps://rolldown.rs/reference/OutputOptions.codeSplitting]8;;
+│  - Adjust chunk size limit for this warning via
+│  build.chunkSizeWarningLimit.
+│  Vite ✓ built in 4.43s
+│
+◇  Output directory: /Users/natthaphorna/Cariva
+│  DS/shadcn/storybook-static
+│
+└  Storybook build completed successfully
+

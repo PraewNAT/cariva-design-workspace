@@ -1,0 +1,23 @@
+{
+  "hover": {
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(203, 213, 225) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "hover": true,
+    "height": 40
+  },
+  "opened": {
+    "width": 344,
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(37, 99, 235) 0px 0px 0px 2px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+    "visibleIcons": [
+      {
+        "url": "data:image/svg+xml,%3csvg%20preserveAspectRatio='none'%20overflow='visible'%20style='display:%20block;'%20width='9.3125'%20height='5.4875'%20viewBox='0%200%209.3125%205.4875'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20id='Vector'%20d='M4.06875%200.24375L0.24375%204.06875C-0.08125%204.39375%20-0.08125%204.91875%200.24375%205.24375C0.56875%205.56875%201.09375%205.56875%201.41875%205.24375L4.66042%202.01042L7.89375%205.24375C8.21875%205.56875%208.74375%205.56875%209.06875%205.24375C9.39375%204.91875%209.39375%204.39375%209.06875%204.06875L5.24375%200.24375C4.92708%20-0.08125%204.39375%20-0.08125%204.06875%200.24375Z'%20fill='%23334155'/%3e%3c/svg%3e",
+        "width": 9.296875,
+        "height": 5.484375
+      }
+    ]
+  },
+  "popup": {
+    "width": 344,
+    "top": 104,
+    "padding": "0px"
+  }
+}

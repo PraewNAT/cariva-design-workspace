@@ -9,7 +9,7 @@ import { Checkbox } from "./checkbox";
 import { Label } from "./label";
 
 const meta = {
-  title: "Core/Components/Checkbox",
+  id: "core-components-checkbox", title: "Design Systems/Core/Components/Checkbox",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

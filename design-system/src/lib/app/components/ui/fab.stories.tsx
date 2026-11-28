@@ -7,7 +7,7 @@ import { Fab } from "./fab";
 const icon = <HugeiconsIcon icon={Add01Icon} strokeWidth={2} />;
 
 const meta = {
-  title: "Core/Components/Fab",
+  id: "core-components-fab", title: "Design Systems/Core/Components/Fab",
   tags: ["autodocs"],
   component: Fab,
   decorators: [

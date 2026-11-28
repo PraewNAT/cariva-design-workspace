@@ -1,0 +1,5 @@
+
+> new-cariva-ds@0.0.0 storybook:coverage
+> node scripts/check-story-coverage.js
+
+40/40 Core modules have dedicated story files. This checks file coverage, not every state or successful rendering.

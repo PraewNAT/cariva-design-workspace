@@ -1,0 +1,142 @@
+[
+  {
+    "check": "placeholder CC",
+    "source": {
+      "i": 90,
+      "type": "TEXT",
+      "name": "Chief Complaint Title",
+      "text": "CC (Chief Complaint)",
+      "x": 656,
+      "y": 449,
+      "w": 287,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    "dom": {
+      "i": 71,
+      "tag": "div",
+      "path": "div[1]>section[1]>div[2]>div[0]>div[2]>div[0]",
+      "cls": "hosxp-note-placeholder",
+      "text": "CC (Chief Complaint)",
+      "x": 648,
+      "y": 442,
+      "w": 302,
+      "h": 32,
+      "ff": "Aktiv Grotesk Thai",
+      "fs": 12,
+      "fw": "400",
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "borderRadius": 8,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8
+    }
+  },
+  {
+    "check": "mic label",
+    "source": {
+      "i": 79,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Default - MacBook Pro Microphone (Built-in)",
+      "x": 1104,
+      "y": 72,
+      "w": 124,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    "dom": {
+      "i": 63,
+      "tag": "span",
+      "path": "div[1]>section[1]>div[0]>button[1]>span[2]",
+      "cls": "min-w-0 flex-1 truncate",
+      "text": "Default - MacBook Pro Microphone (Built-in)",
+      "x": 1104,
+      "y": 72,
+      "w": 124,
+      "h": 16,
+      "ff": "IBM Plex Sans Thai",
+      "fs": 12,
+      "fw": "500",
+      "lh": 16,
+      "color": "rgb(51, 65, 85)",
+      "overflowX": 118
+    }
+  },
+  {
+    "check": "Copy All",
+    "source": {
+      "i": 93,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Copy All",
+      "x": 1185,
+      "y": 168,
+      "w": 47,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    "dom": {
+      "i": 71,
+      "tag": "button",
+      "path": "div[1]>section[1]>div[2]>div[0]>div[0]>button[1]",
+      "cls": "group/button inline-flex shrink-0 items-center justify-center rounded-[var(--button-radius,12px)] border-0 bg-clip-paddi",
+      "text": "Copy All",
+      "x": 1174,
+      "y": 161,
+      "w": 68.98,
+      "h": 32,
+      "ff": "Google Sans",
+      "fs": 12,
+      "fw": "500",
+      "lh": 16,
+      "color": "rgb(15, 23, 42)",
+      "borderRadius": 9999,
+      "paddingTop": 8,
+      "paddingRight": 12,
+      "paddingBottom": 8,
+      "paddingLeft": 12,
+      "rowGap": 4,
+      "columnGap": 4
+    }
+  }
+]

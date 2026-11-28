@@ -11,7 +11,7 @@ import {
   PaginationPrevious,
 } from "./pagination";
 const meta = {
-  title: "Core/Components/Pagination",
+  id: "core-components-pagination", title: "Design Systems/Core/Components/Pagination",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

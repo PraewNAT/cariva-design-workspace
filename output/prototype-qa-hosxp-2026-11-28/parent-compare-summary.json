@@ -1,0 +1,119 @@
+[
+  {
+    "story": "recording",
+    "matched": 54,
+    "figmaText": 59,
+    "domText": 60,
+    "counts": {
+      "error": 84,
+      "warn": 6
+    }
+  },
+  {
+    "story": "saved",
+    "matched": 3,
+    "figmaText": 3,
+    "domText": 3,
+    "counts": {
+      "error": 3
+    }
+  },
+  {
+    "story": "note-ready",
+    "matched": 55,
+    "figmaText": 59,
+    "domText": 76,
+    "counts": {
+      "error": 80,
+      "warn": 21
+    }
+  },
+  {
+    "story": "feedback-form",
+    "matched": 55,
+    "figmaText": 59,
+    "domText": 83,
+    "counts": {
+      "error": 82,
+      "warn": 28
+    }
+  },
+  {
+    "story": "saving",
+    "matched": 3,
+    "figmaText": 3,
+    "domText": 3,
+    "counts": {
+      "error": 3
+    }
+  },
+  {
+    "story": "feedback-sent",
+    "matched": 52,
+    "figmaText": 58,
+    "domText": 73,
+    "counts": {
+      "error": 78,
+      "warn": 21
+    }
+  },
+  {
+    "story": "generating",
+    "matched": 53,
+    "figmaText": 54,
+    "domText": 55,
+    "counts": {
+      "error": 71,
+      "warn": 2
+    }
+  },
+  {
+    "story": "paused",
+    "matched": 54,
+    "figmaText": 59,
+    "domText": 60,
+    "counts": {
+      "error": 84,
+      "warn": 6
+    }
+  },
+  {
+    "story": "stopped",
+    "matched": 57,
+    "figmaText": 67,
+    "domText": 66,
+    "counts": {
+      "error": 97,
+      "warn": 9
+    }
+  },
+  {
+    "story": "ready",
+    "matched": 55,
+    "figmaText": 56,
+    "domText": 57,
+    "counts": {
+      "error": 80,
+      "warn": 2
+    }
+  },
+  {
+    "story": "playback",
+    "matched": 58,
+    "figmaText": 67,
+    "domText": 66,
+    "counts": {
+      "error": 97,
+      "warn": 8
+    }
+  },
+  {
+    "story": "closing",
+    "matched": 3,
+    "figmaText": 3,
+    "domText": 3,
+    "counts": {
+      "error": 3
+    }
+  }
+]

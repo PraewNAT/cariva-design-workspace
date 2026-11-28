@@ -1,0 +1,22 @@
+{
+  "core": [
+    "design-system/src/lib/app/components",
+    "design-system/src/lib/app/hooks",
+    "design-system/src/lib/app/utils.ts",
+    "design-system/src/lib/core/design-system",
+    "design-system/src/app/globals.css",
+    "design-system/tokens.json",
+    "design-system/DESIGN.md",
+    "design-system/scripts/generate-tokens.js",
+    "design-system/scripts/generate-shadcn-theme.js",
+    "design-system/docs/components"
+  ],
+  "mira": [
+    "design-system/src/lib/design-systems/mira",
+    "design-system/docs/design-systems/mira"
+  ],
+  "mira-legacy": [
+    "design-system/src/lib/products/mock-mira",
+    "design-system/docs/products/mock-mira"
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "sets": [
+    {
+      "id": "7204:64900",
+      "name": "crv-chart-01 / Basic bar",
+      "props": {
+        "title#8667:0": {
+          "type": "TEXT",
+          "defaultValue": "Basic bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:64901",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:64916",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:64946",
+      "name": "crv-chart-02 / Multi-series bar",
+      "props": {
+        "title#8667:3": {
+          "type": "TEXT",
+          "defaultValue": "Multi-series bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:64947",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:64965",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:65461",
+      "name": "crv-chart-03 / Striped bar",
+      "props": {
+        "title#8667:6": {
+          "type": "TEXT",
+          "defaultValue": "Striped bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:65462",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:65477",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:68406",
+      "name": "crv-chart-04 / Dotted bar",
+      "props": {
+        "title#8667:9": {
+          "type": "TEXT",
+          "defaultValue": "Dotted bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:68407",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:68422",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:68921",
+      "name": "crv-chart-05 / Striped + solid bar",
+      "props": {
+        "title#8667:12": {
+          "type": "TEXT",
+          "defaultValue": "Striped + solid bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:68922",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:68940",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:68979",
+      "name": "crv-chart-06 / 3D gradient bar",
+      "props": {
+        "title#8667:15": {
+          "type": "TEXT",
+          "defaultValue": "3D gradient bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:68980",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:68995",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:69019",
+      "name": "crv-chart-07 / Gradient bar",
+      "props": {
+        "title#8667:18": {
+          "type": "TEXT",
+          "defaultValue": "Gradient bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:69020",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:69035",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:69071",
+      "name": "crv-chart-08 / Isometric bar",
+      "props": {
+        "title#8667:21": {
+          "type": "TEXT",
+          "defaultValue": "Isometric bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:69072",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:69087",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72022",
+      "name": "crv-chart-09 / Dotted + solid bar",
+      "props": {
+        "title#8667:24": {
+          "type": "TEXT",
+          "defaultValue": "Dotted + solid bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72023",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72041",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72068",
+      "name": "crv-chart-10 / Duotone bar",
+      "props": {
+        "title#8667:27": {
+          "type": "TEXT",
+          "defaultValue": "Duotone bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72069",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72084",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72108",
+      "name": "crv-chart-11 / Monochrome bar",
+      "props": {
+        "title#8667:30": {
+          "type": "TEXT",
+          "defaultValue": "Monochrome bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72109",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72124",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72148",
+      "name": "crv-chart-12 / Horizontal bar",
+      "props": {
+        "title#8667:33": {
+          "type": "TEXT",
+          "defaultValue": "Horizontal bar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72149",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72164",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72264",
+      "name": "crv-chart-13 / Striped gradient area",
+      "props": {
+        "title#8667:36": {
+          "type": "TEXT",
+          "defaultValue": "Striped gradient area"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72265",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72280",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72301",
+      "name": "crv-chart-14 / Stacked dashed area",
+      "props": {
+        "title#8667:39": {
+          "type": "TEXT",
+          "defaultValue": "Stacked dashed area"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72302",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72320",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72828",
+      "name": "crv-chart-15 / Dotted step area",
+      "props": {
+        "title#8667:42": {
+          "type": "TEXT",
+          "defaultValue": "Dotted step area"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72829",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72844",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72878",
+      "name": "crv-chart-16 / Area + markers",
+      "props": {
+        "title#8667:45": {
+          "type": "TEXT",
+          "defaultValue": "Area + markers"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72879",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:72894",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:72994",
+      "name": "crv-chart-17 / Forecast line",
+      "props": {
+        "title#8667:48": {
+          "type": "TEXT",
+          "defaultValue": "Forecast line"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:72995",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73010",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:73184",
+      "name": "crv-chart-18 / Crosshatch stacked area",
+      "props": {
+        "title#8667:51": {
+          "type": "TEXT",
+          "defaultValue": "Crosshatch stacked area"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73185",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73203",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:73227",
+      "name": "crv-chart-19 / Donut total",
+      "props": {
+        "title#8667:54": {
+          "type": "TEXT",
+          "defaultValue": "Donut total"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73228",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73250",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 378
+        }
+      ]
+    },
+    {
+      "id": "7204:73280",
+      "name": "crv-chart-20 / Donut stats",
+      "props": {
+        "title#8667:57": {
+          "type": "TEXT",
+          "defaultValue": "Donut stats"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73281",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73303",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 378
+        }
+      ]
+    },
+    {
+      "id": "7204:73409",
+      "name": "crv-chart-21 / Pattern pie",
+      "props": {
+        "title#8667:60": {
+          "type": "TEXT",
+          "defaultValue": "Pattern pie"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73410",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73432",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 378
+        }
+      ]
+    },
+    {
+      "id": "7204:73462",
+      "name": "crv-chart-22 / Active donut",
+      "props": {
+        "title#8667:63": {
+          "type": "TEXT",
+          "defaultValue": "Active donut"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73463",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73485",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 378
+        }
+      ]
+    },
+    {
+      "id": "7204:73520",
+      "name": "crv-chart-23 / Gradient radar",
+      "props": {
+        "title#8667:66": {
+          "type": "TEXT",
+          "defaultValue": "Gradient radar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73521",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73536",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:73563",
+      "name": "crv-chart-24 / Filled radar",
+      "props": {
+        "title#8667:69": {
+          "type": "TEXT",
+          "defaultValue": "Filled radar"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73564",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73579",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    },
+    {
+      "id": "7204:73602",
+      "name": "crv-chart-25 / Score radial",
+      "props": {
+        "title#8667:72": {
+          "type": "TEXT",
+          "defaultValue": "Score radial"
+        },
+        "viewport": {
+          "type": "VARIANT",
+          "defaultValue": "desktop",
+          "variantOptions": [
+            "desktop",
+            "mobile"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:73603",
+          "name": "viewport=desktop",
+          "width": 560,
+          "height": 350
+        },
+        {
+          "id": "7204:73621",
+          "name": "viewport=mobile",
+          "width": 320,
+          "height": 350
+        }
+      ]
+    }
+  ],
+  "codeConnect": {
+    "content": [
+      {
+        "type": "text",
+        "text": "No published components found in this selection."
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "docs": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"doc\":\"7303:35\",\"specimens\":[{\"id\":\"7304:36\",\"source\":\"7204:64901\"},{\"id\":\"7304:73\",\"source\":\"7204:64916\"},{\"id\":\"7304:108\",\"source\":\"7204:64947\"},{\"id\":\"7304:160\",\"source\":\"7204:64965\"},{\"id\":\"7304:210\",\"source\":\"7204:65462\"},{\"id\":\"7304:1185\",\"source\":\"7204:65477\"},{\"id\":\"7304:2158\",\"source\":\"7204:68407\"},{\"id\":\"7304:8005\",\"source\":\"7204:68422\"},{\"id\":\"7304:13850\",\"source\":\"7204:68922\"},{\"id\":\"7304:14840\",\"source\":\"7204:68940\"},{\"id\":\"7304:15828\",\"source\":\"7204:68980\"},{\"id\":\"7304:15889\",\"source\":\"7204:68995\"},{\"id\":\"7304:15948\",\"source\":\"7204:69020\"},{\"id\":\"7304:15985\",\"source\":\"7204:69035\"},{\"id\":\"7304:16020\",\"source\":\"7204:69072\"},{\"id\":\"7304:16081\",\"source\":\"7204:69087\"},{\"id\":\"7304:16140\",\"source\":\"7204:72023\"},{\"id\":\"7304:22002\",\"source\":\"7204:72041\"},{\"id\":\"7304:27862\",\"source\":\"7204:72069\"},{\"id\":\"7304:27899\",\"source\":\"7204:72084\"},{\"id\":\"7304:27934\",\"source\":\"7204:72109\"},{\"id\":\"7304:27971\",\"source\":\"7204:72124\"},{\"id\":\"7304:28006\",\"source\":\"7204:72149\"},{\"id\":\"7304:28043\",\"source\":\"7204:72164\"},{\"id\":\"7304:28078\",\"source\":\"7204:72265\"},{\"id\":\"7304:28265\",\"source\":\"7204:72280\"},{\"id\":\"7304:28450\",\"source\":\"7204:72302\"},{\"id\":\"7304:28484\",\"source\":\"7204:72320\"},{\"id\":\"7304:28516\",\"source\":\"7204:72829\"},{\"id\":\"7304:29515\",\"source\":\"7204:72844\"},{\"id\":\"7304:30512\",\"source\":\"7204:72879\"},{\"id\":\"7304:30569\",\"source\":\"7204:72894\"},{\"id\":\"7304:30624\",\"source\":\"7204:72995\"},{\"id\":\"7304:30813\",\"source\":\"7204:73010\"},{\"id\":\"7304:31000\",\"source\":\"7204:73185\"},{\"id\":\"7304:31340\",\"source\":\"7204:73203\"},{\"id\":\"7304:31678\",\"source\":\"7204:73228\"},{\"id\":\"7304:31714\",\"source\":\"7204:73250\"},{\"id\":\"7304:31751\",\"source\":\"7204:73281\"},{\"id\":\"7304:31787\",\"source\":\"7204:73303\"},{\"id\":\"7304:31824\",\"source\":\"7204:73410\"},{\"id\":\"7304:32012\",\"source\":\"7204:73432\"},{\"id\":\"7304:32201\",\"source\":\"7204:73463\"},{\"id\":\"7304:32237\",\"source\":\"7204:73485\"},{\"id\":\"7304:32274\",\"source\":\"7204:73521\"},{\"id\":\"7304:32311\",\"source\":\"7204:73536\"},{\"id\":\"7304:32349\",\"source\":\"7204:73564\"},{\"id\":\"7304:32386\",\"source\":\"7204:73579\"},{\"id\":\"7304:32424\",\"source\":\"7204:73603\"},{\"id\":\"7304:32454\",\"source\":\"7204:73621\"}],\"height\":11784}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

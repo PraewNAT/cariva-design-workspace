@@ -1,0 +1,110 @@
+[
+  {
+    "text": "Copy AllCC (Chief Complaint):แน่นหน้าอก 2 ชั่วโมงก่อนมาโรงพยาบาลHPI (H",
+    "cls": "hosxp-result",
+    "x": 350,
+    "y": 156,
+    "w": 898,
+    "h": 568,
+    "padding": "0px",
+    "maxWidth": "none",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "CC (Chief Complaint):แน่นหน้าอก 2 ชั่วโมงก่อนมาโรงพยาบาล",
+    "cls": "",
+    "x": 375,
+    "y": 197,
+    "w": 848,
+    "h": 76,
+    "padding": "16px 8px",
+    "maxWidth": "864px",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "CC (Chief Complaint):",
+    "cls": "",
+    "x": 383,
+    "y": 213,
+    "w": 832,
+    "h": 22,
+    "padding": "0px",
+    "maxWidth": "none",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "แน่นหน้าอก 2 ชั่วโมงก่อนมาโรงพยาบาล",
+    "cls": "",
+    "x": 383,
+    "y": 235,
+    "w": 832,
+    "h": 22,
+    "padding": "0px",
+    "maxWidth": "none",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "HPI (History of Present Illness):A 58-year-old male with underlying HT",
+    "cls": "",
+    "x": 375,
+    "y": 273,
+    "w": 848,
+    "h": 297,
+    "padding": "16px 8px",
+    "maxWidth": "864px",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "HPI (History of Present Illness):",
+    "cls": "",
+    "x": 383,
+    "y": 290,
+    "w": 832,
+    "h": 22,
+    "padding": "0px",
+    "maxWidth": "none",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "A 58-year-old male with underlying HT, DM type 2 and DLP, on regular m",
+    "cls": "",
+    "x": 383,
+    "y": 312,
+    "w": 832,
+    "h": 44,
+    "padding": "0px",
+    "maxWidth": "none",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "2 hours PTA, while climbing stairs, patient developed sudden onset of ",
+    "cls": "",
+    "x": 383,
+    "y": 356,
+    "w": 832,
+    "h": 66,
+    "padding": "0px",
+    "maxWidth": "none",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  },
+  {
+    "text": "Denies palpitation, syncope, fever, cough.",
+    "cls": "",
+    "x": 383,
+    "y": 422,
+    "w": 832,
+    "h": 22,
+    "padding": "0px",
+    "maxWidth": "none",
+    "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+    "fontWeight": "400"
+  }
+]

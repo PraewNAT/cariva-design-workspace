@@ -1,0 +1,1502 @@
+{
+  "fileKey": "XgxprkSY5mGbzIIwlmscCt",
+  "nodeId": "3791:2",
+  "texts": [
+    {
+      "id": "4527:21",
+      "characters": "CARIVA CORE DESIGN SYSTEM / COLOR TOKENS"
+    },
+    {
+      "id": "4527:22",
+      "characters": "Semantic Color Token Guideline"
+    },
+    {
+      "id": "4527:23",
+      "characters": "Rebuilt from current Figma variables and tokens.md. Use semantic tokens only; Tailwind primitives are reference values, not component-facing tokens."
+    },
+    {
+      "id": "3791:4",
+      "characters": "Semantic Color Tokens / Light + Dark Theme / Slash naming"
+    },
+    {
+      "id": "3791:5",
+      "characters": "Semantic Color Token Guideline"
+    },
+    {
+      "id": "3791:6",
+      "characters": "เอกสารนี้ใช้สำหรับเลือก semantic color token ให้ถูกต้องใน Design System: คนอ่านง่าย, AI อ่านชัด, และ component ไม่ต้องใช้ raw primitive palette colors โดยตรง"
+    },
+    {
+      "id": "3791:8",
+      "characters": "No raw palette colors in UI"
+    },
+    {
+      "id": "3791:10",
+      "characters": "content = text + icons"
+    },
+    {
+      "id": "3791:12",
+      "characters": "bg = page base only"
+    },
+    {
+      "id": "3791:14",
+      "characters": "destructive = status/error"
+    },
+    {
+      "id": "3785:4852",
+      "characters": "Accessibility Notes"
+    },
+    {
+      "id": "3785:4853",
+      "characters": "Normal text ควรผ่าน WCAG AA 4.5:1 เมื่อเป็นไปได้ / large text หรือ large icon อย่างน้อย 3:1 / system active border ต้องเห็นชัด / disabled ใช้ explicit color token ไม่พึ่ง opacity อย่างเดียว / status ไม่ควรสื่อสารด้วยสีอย่างเดียว ควรมี text, icon หรือ label ประกอบ"
+    },
+    {
+      "id": "4527:33",
+      "characters": "Core Rules"
+    },
+    {
+      "id": "4527:34",
+      "characters": "กฎหลักสำหรับเลือก color token ใน component และ page"
+    },
+    {
+      "id": "4527:37",
+      "characters": "Rule"
+    },
+    {
+      "id": "4527:39",
+      "characters": "Use"
+    },
+    {
+      "id": "4527:41",
+      "characters": "Do not use"
+    },
+    {
+      "id": "4527:43",
+      "characters": "Semantic first"
+    },
+    {
+      "id": "4527:45",
+      "characters": "Use color/bg, on-surface, content, border, brand, status, overlay, accent."
+    },
+    {
+      "id": "4527:48",
+      "characters": "Do not use raw Tailwind colors directly in components."
+    },
+    {
+      "id": "4527:51",
+      "characters": "Content tokens"
+    },
+    {
+      "id": "4527:53",
+      "characters": "Use color/content/* for both text and icons."
+    },
+    {
+      "id": "4527:56",
+      "characters": "Do not create separate text/icon token groups."
+    },
+    {
+      "id": "4527:59",
+      "characters": "Error meaning"
+    },
+    {
+      "id": "4527:61",
+      "characters": "Use color/status/error/* for destructive, risky, error and validation."
+    },
+    {
+      "id": "4527:64",
+      "characters": "Do not create color/danger/* or status border tokens."
+    },
+    {
+      "id": "4527:67",
+      "characters": "Accent colors"
+    },
+    {
+      "id": "4527:69",
+      "characters": "Use color/accent/* only for charts, avatars, decorative tags and grouping."
+    },
+    {
+      "id": "4527:72",
+      "characters": "Do not use accent for brand, status, destructive or validation."
+    },
+    {
+      "id": "4527:75",
+      "characters": "Primitive Palette Reference"
+    },
+    {
+      "id": "4527:76",
+      "characters": "Primitive palette is Tailwind CSS. Components should consume semantic aliases instead."
+    },
+    {
+      "id": "4527:77",
+      "characters": "Families: slate, gray, zinc, neutral, stone, red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky, blue, indigo, violet, purple, pink, fuchsia, rose"
+    },
+    {
+      "id": "4527:78",
+      "characters": "Shades: 50-950. No A-variants in Foundation. Semantic accent (color/accent/*) aliases regular shades: A01=200, A02=300, A03=500, A04=700, A05=900."
+    },
+    {
+      "id": "4527:80",
+      "characters": "Background Colors"
+    },
+    {
+      "id": "4527:81",
+      "characters": "color/bg — Page-level backgrounds only."
+    },
+    {
+      "id": "4527:84",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:86",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:88",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:92",
+      "characters": "color/bg/white"
+    },
+    {
+      "id": "4527:94",
+      "characters": "Page / card background"
+    },
+    {
+      "id": "4527:98",
+      "characters": "#ffffff · white"
+    },
+    {
+      "id": "4527:105",
+      "characters": "color/bg/subtle"
+    },
+    {
+      "id": "4527:107",
+      "characters": "App shell / subtle background"
+    },
+    {
+      "id": "4527:111",
+      "characters": "#f1f5f9 · slate/100"
+    },
+    {
+      "id": "4527:118",
+      "characters": "color/bg/inverse"
+    },
+    {
+      "id": "4527:120",
+      "characters": "Inverse/dark background for tooltip/toast"
+    },
+    {
+      "id": "4527:124",
+      "characters": "#0f172a · slate/900"
+    },
+    {
+      "id": "4783:4305",
+      "characters": "color/bg/solid"
+    },
+    {
+      "id": "4783:4307",
+      "characters": "Solid neutral background"
+    },
+    {
+      "id": "4783:4311",
+      "characters": "#e2e8f0 · slate/200"
+    },
+    {
+      "id": "4527:131",
+      "characters": "On-Surface Colors"
+    },
+    {
+      "id": "4527:132",
+      "characters": "color/on-surface — Surfaces for cards, panels, inputs, popovers, menus and neutral action states."
+    },
+    {
+      "id": "4527:135",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:137",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:139",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:143",
+      "characters": "color/on-surface/default"
+    },
+    {
+      "id": "4527:145",
+      "characters": "Card, input, menu surface"
+    },
+    {
+      "id": "4527:149",
+      "characters": "#ffffff · white"
+    },
+    {
+      "id": "4527:156",
+      "characters": "color/on-surface/subtle"
+    },
+    {
+      "id": "4527:158",
+      "characters": "Subtle surface variant"
+    },
+    {
+      "id": "4527:162",
+      "characters": "#f8fafc · slate/50"
+    },
+    {
+      "id": "4527:169",
+      "characters": "color/on-surface/elevated"
+    },
+    {
+      "id": "4527:171",
+      "characters": "Elevated modal/popover surface"
+    },
+    {
+      "id": "4527:175",
+      "characters": "#ffffff · white"
+    },
+    {
+      "id": "4527:182",
+      "characters": "color/on-surface/sunken"
+    },
+    {
+      "id": "4527:184",
+      "characters": "Sunken/recessed surface"
+    },
+    {
+      "id": "4527:188",
+      "characters": "#f1f5f9 · slate/100"
+    },
+    {
+      "id": "4527:195",
+      "characters": "color/on-surface/overlay"
+    },
+    {
+      "id": "4527:197",
+      "characters": "Dropdown / overlay surface"
+    },
+    {
+      "id": "4527:201",
+      "characters": "#ffffff · white"
+    },
+    {
+      "id": "4527:208",
+      "characters": "color/on-surface/invert"
+    },
+    {
+      "id": "4527:210",
+      "characters": "Inverted surface"
+    },
+    {
+      "id": "4527:214",
+      "characters": "#0f172a · slate/900"
+    },
+    {
+      "id": "4527:221",
+      "characters": "color/on-surface/action/hover"
+    },
+    {
+      "id": "4527:223",
+      "characters": "Neutral hover surface"
+    },
+    {
+      "id": "4527:227",
+      "characters": "#f1f5f9 · slate/100"
+    },
+    {
+      "id": "4527:234",
+      "characters": "color/on-surface/action/pressed"
+    },
+    {
+      "id": "4527:236",
+      "characters": "Neutral pressed surface"
+    },
+    {
+      "id": "4527:240",
+      "characters": "#e2e8f0 · slate/200"
+    },
+    {
+      "id": "4527:247",
+      "characters": "color/on-surface/action/selected"
+    },
+    {
+      "id": "4527:249",
+      "characters": "Selected/active state"
+    },
+    {
+      "id": "4527:253",
+      "characters": "#eef9ff · dodger-blue/50"
+    },
+    {
+      "id": "4527:260",
+      "characters": "color/on-surface/action/disabled"
+    },
+    {
+      "id": "4527:262",
+      "characters": "Disabled surface; pair with content/disabled + border/disabled"
+    },
+    {
+      "id": "4527:266",
+      "characters": "#f1f5f9 · slate/100"
+    },
+    {
+      "id": "4527:273",
+      "characters": "Content Colors"
+    },
+    {
+      "id": "4527:274",
+      "characters": "color/content — Readable text and icons. Use content tokens for both text and icon layers."
+    },
+    {
+      "id": "4527:277",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:279",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:281",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:285",
+      "characters": "color/content/primary"
+    },
+    {
+      "id": "4527:287",
+      "characters": "Main text / icon"
+    },
+    {
+      "id": "4527:291",
+      "characters": "#0f172a · slate/900"
+    },
+    {
+      "id": "4527:298",
+      "characters": "color/content/secondary"
+    },
+    {
+      "id": "4527:300",
+      "characters": "Supporting text / helper text / icon"
+    },
+    {
+      "id": "4527:304",
+      "characters": "#64748b · slate/500"
+    },
+    {
+      "id": "4527:311",
+      "characters": "color/content/placeholder"
+    },
+    {
+      "id": "4527:313",
+      "characters": "Placeholder text"
+    },
+    {
+      "id": "4527:317",
+      "characters": "#64748b · slate/500"
+    },
+    {
+      "id": "4527:324",
+      "characters": "color/content/disabled"
+    },
+    {
+      "id": "4527:326",
+      "characters": "Disabled text / icon"
+    },
+    {
+      "id": "4527:330",
+      "characters": "#94a3b8 · slate/400"
+    },
+    {
+      "id": "4527:337",
+      "characters": "color/content/inverse"
+    },
+    {
+      "id": "4527:339",
+      "characters": "Text/icon on neutral dark or inverse surfaces"
+    },
+    {
+      "id": "4527:343",
+      "characters": "#ffffff · white"
+    },
+    {
+      "id": "4527:350",
+      "characters": "color/content/on-brand"
+    },
+    {
+      "id": "4527:352",
+      "characters": "Alias of inverse; text/icon on brand filled surface"
+    },
+    {
+      "id": "4527:356",
+      "characters": "#ffffff · white"
+    },
+    {
+      "id": "4527:363",
+      "characters": "color/content/link/default"
+    },
+    {
+      "id": "4527:365",
+      "characters": "Link default"
+    },
+    {
+      "id": "4527:369",
+      "characters": "#2563eb · blue/600"
+    },
+    {
+      "id": "4527:376",
+      "characters": "color/content/link/hover"
+    },
+    {
+      "id": "4527:378",
+      "characters": "Link hover"
+    },
+    {
+      "id": "4527:382",
+      "characters": "#1d4ed8 · blue/700"
+    },
+    {
+      "id": "4527:389",
+      "characters": "color/content/link/pressed"
+    },
+    {
+      "id": "4527:391",
+      "characters": "Link pressed"
+    },
+    {
+      "id": "4527:395",
+      "characters": "#1e40af · blue/800"
+    },
+    {
+      "id": "4527:402",
+      "characters": "color/content/link/disabled"
+    },
+    {
+      "id": "4527:404",
+      "characters": "Link disabled"
+    },
+    {
+      "id": "4527:408",
+      "characters": "#475569 · slate/600"
+    },
+    {
+      "id": "4527:415",
+      "characters": "Border Colors"
+    },
+    {
+      "id": "4527:416",
+      "characters": "color/border — Strokes, outlines, dividers, system active borders and error borders."
+    },
+    {
+      "id": "4527:419",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:421",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:423",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:427",
+      "characters": "color/border/default"
+    },
+    {
+      "id": "4527:429",
+      "characters": "Default border / divider"
+    },
+    {
+      "id": "4527:433",
+      "characters": "#cbd5e1 · slate/300"
+    },
+    {
+      "id": "4527:440",
+      "characters": "color/border/strong"
+    },
+    {
+      "id": "4527:442",
+      "characters": "Hover or stronger border"
+    },
+    {
+      "id": "4527:446",
+      "characters": "#94a3b8 · slate/400"
+    },
+    {
+      "id": "4527:453",
+      "characters": "color/border/disabled"
+    },
+    {
+      "id": "4527:455",
+      "characters": "Disabled border"
+    },
+    {
+      "id": "4527:459",
+      "characters": "#e2e8f0 · slate/200"
+    },
+    {
+      "id": "4527:466",
+      "characters": "color/border/system"
+    },
+    {
+      "id": "4527:468",
+      "characters": "System active / focused field border"
+    },
+    {
+      "id": "4527:472",
+      "characters": "#2563eb · blue/600"
+    },
+    {
+      "id": "4527:479",
+      "characters": "color/border/error"
+    },
+    {
+      "id": "4527:481",
+      "characters": "Error or destructive field/control border"
+    },
+    {
+      "id": "4527:485",
+      "characters": "#dc2626 · red/600"
+    },
+    {
+      "id": "4527:492",
+      "characters": "Brand Primary (Blue)"
+    },
+    {
+      "id": "4527:493",
+      "characters": "color/brand/primary — Primary brand expression."
+    },
+    {
+      "id": "4527:496",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:498",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:500",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:504",
+      "characters": "color/brand/primary/on-surface/default"
+    },
+    {
+      "id": "4527:506",
+      "characters": "Filled action"
+    },
+    {
+      "id": "4527:510",
+      "characters": "#1789fa · dodger-blue/600"
+    },
+    {
+      "id": "4527:517",
+      "characters": "color/brand/primary/on-surface/hover"
+    },
+    {
+      "id": "4527:519",
+      "characters": "Filled hover"
+    },
+    {
+      "id": "4527:523",
+      "characters": "#0f70e6 · dodger-blue/700"
+    },
+    {
+      "id": "4527:530",
+      "characters": "color/brand/primary/on-surface/pressed"
+    },
+    {
+      "id": "4527:532",
+      "characters": "Filled pressed"
+    },
+    {
+      "id": "4527:536",
+      "characters": "#135aba · dodger-blue/800"
+    },
+    {
+      "id": "4527:543",
+      "characters": "color/brand/primary/on-surface/subtle"
+    },
+    {
+      "id": "4527:545",
+      "characters": "Subtle surface"
+    },
+    {
+      "id": "4527:549",
+      "characters": "#eef9ff · dodger-blue/50"
+    },
+    {
+      "id": "4527:556",
+      "characters": "color/brand/primary/on-surface/muted"
+    },
+    {
+      "id": "4527:558",
+      "characters": "Muted surface"
+    },
+    {
+      "id": "4527:562",
+      "characters": "#d8f0ff · dodger-blue/100"
+    },
+    {
+      "id": "4527:569",
+      "characters": "color/brand/primary/content/default"
+    },
+    {
+      "id": "4527:571",
+      "characters": "Content/icon"
+    },
+    {
+      "id": "4527:575",
+      "characters": "#1789fa · dodger-blue/600"
+    },
+    {
+      "id": "4527:582",
+      "characters": "color/brand/primary/content/strong"
+    },
+    {
+      "id": "4527:584",
+      "characters": "Strong content"
+    },
+    {
+      "id": "4527:588",
+      "characters": "#0f70e6 · dodger-blue/700"
+    },
+    {
+      "id": "4527:595",
+      "characters": "color/brand/primary/border/default"
+    },
+    {
+      "id": "4527:597",
+      "characters": "Border"
+    },
+    {
+      "id": "4527:601",
+      "characters": "#8bd8ff · dodger-blue/300"
+    },
+    {
+      "id": "4527:608",
+      "characters": "color/brand/primary/border/strong"
+    },
+    {
+      "id": "4527:610",
+      "characters": "Strong border"
+    },
+    {
+      "id": "4527:614",
+      "characters": "#2da4ff · dodger-blue/500"
+    },
+    {
+      "id": "4527:621",
+      "characters": "Brand Secondary (Teal)"
+    },
+    {
+      "id": "4527:622",
+      "characters": "color/brand/secondary — Secondary brand expression."
+    },
+    {
+      "id": "4527:625",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:627",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:629",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:633",
+      "characters": "color/brand/secondary/on-surface/default"
+    },
+    {
+      "id": "4527:635",
+      "characters": "Filled action"
+    },
+    {
+      "id": "4527:639",
+      "characters": "#0f766e · teal/700"
+    },
+    {
+      "id": "4527:646",
+      "characters": "color/brand/secondary/on-surface/hover"
+    },
+    {
+      "id": "4527:648",
+      "characters": "Filled hover"
+    },
+    {
+      "id": "4527:652",
+      "characters": "#115e59 · teal/800"
+    },
+    {
+      "id": "4527:659",
+      "characters": "color/brand/secondary/on-surface/pressed"
+    },
+    {
+      "id": "4527:661",
+      "characters": "Filled pressed"
+    },
+    {
+      "id": "4527:665",
+      "characters": "#134e4a · teal/900"
+    },
+    {
+      "id": "4527:672",
+      "characters": "color/brand/secondary/on-surface/subtle"
+    },
+    {
+      "id": "4527:674",
+      "characters": "Subtle surface"
+    },
+    {
+      "id": "4527:678",
+      "characters": "#f0fdfa · teal/50"
+    },
+    {
+      "id": "4527:685",
+      "characters": "color/brand/secondary/on-surface/muted"
+    },
+    {
+      "id": "4527:687",
+      "characters": "Muted surface"
+    },
+    {
+      "id": "4527:691",
+      "characters": "#ccfbf1 · teal/100"
+    },
+    {
+      "id": "4527:698",
+      "characters": "color/brand/secondary/content/default"
+    },
+    {
+      "id": "4527:700",
+      "characters": "Content/icon"
+    },
+    {
+      "id": "4527:704",
+      "characters": "#0d9488 · teal/600"
+    },
+    {
+      "id": "4527:711",
+      "characters": "color/brand/secondary/content/strong"
+    },
+    {
+      "id": "4527:713",
+      "characters": "Strong content"
+    },
+    {
+      "id": "4527:717",
+      "characters": "#0f766e · teal/700"
+    },
+    {
+      "id": "4527:724",
+      "characters": "color/brand/secondary/border/default"
+    },
+    {
+      "id": "4527:726",
+      "characters": "Border"
+    },
+    {
+      "id": "4527:730",
+      "characters": "#5eead4 · teal/300"
+    },
+    {
+      "id": "4527:737",
+      "characters": "color/brand/secondary/border/strong"
+    },
+    {
+      "id": "4527:739",
+      "characters": "Strong border"
+    },
+    {
+      "id": "4527:743",
+      "characters": "#14b8a6 · teal/500"
+    },
+    {
+      "id": "4527:750",
+      "characters": "Status Success"
+    },
+    {
+      "id": "4527:751",
+      "characters": "color/status/success — Completed / positive feedback"
+    },
+    {
+      "id": "4527:754",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:756",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:758",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:762",
+      "characters": "color/status/success/on-surface/default"
+    },
+    {
+      "id": "4527:764",
+      "characters": "Filled status surface"
+    },
+    {
+      "id": "4527:768",
+      "characters": "#047857 · emerald/700"
+    },
+    {
+      "id": "4527:775",
+      "characters": "color/status/success/on-surface/hover"
+    },
+    {
+      "id": "4527:777",
+      "characters": "Filled hover"
+    },
+    {
+      "id": "4527:781",
+      "characters": "#065f46 · emerald/800"
+    },
+    {
+      "id": "4527:788",
+      "characters": "color/status/success/on-surface/pressed"
+    },
+    {
+      "id": "4527:790",
+      "characters": "Filled pressed"
+    },
+    {
+      "id": "4527:794",
+      "characters": "#064e3b · emerald/900"
+    },
+    {
+      "id": "4527:801",
+      "characters": "color/status/success/on-surface/subtle"
+    },
+    {
+      "id": "4527:803",
+      "characters": "Subtle status surface"
+    },
+    {
+      "id": "4527:807",
+      "characters": "#ecfdf5 · emerald/50"
+    },
+    {
+      "id": "4527:814",
+      "characters": "color/status/success/on-surface/muted"
+    },
+    {
+      "id": "4527:816",
+      "characters": "Muted status surface"
+    },
+    {
+      "id": "4527:820",
+      "characters": "#d1fae5 · emerald/100"
+    },
+    {
+      "id": "4527:827",
+      "characters": "color/status/success/content/default"
+    },
+    {
+      "id": "4527:829",
+      "characters": "Status text/icon"
+    },
+    {
+      "id": "4527:833",
+      "characters": "#047857 · emerald/700"
+    },
+    {
+      "id": "4527:840",
+      "characters": "color/status/success/content/strong"
+    },
+    {
+      "id": "4527:842",
+      "characters": "Strong status text/icon"
+    },
+    {
+      "id": "4527:846",
+      "characters": "#065f46 · emerald/800"
+    },
+    {
+      "id": "4648:16144",
+      "characters": "color/status/success/border/default"
+    },
+    {
+      "id": "4648:16146",
+      "characters": "Status border"
+    },
+    {
+      "id": "4648:16150",
+      "characters": "#047857 · emerald/700"
+    },
+    {
+      "id": "4527:853",
+      "characters": "Status Warning"
+    },
+    {
+      "id": "4527:854",
+      "characters": "color/status/warning — Warning / caution"
+    },
+    {
+      "id": "4527:857",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:859",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:861",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:865",
+      "characters": "color/status/warning/on-surface/default"
+    },
+    {
+      "id": "4527:867",
+      "characters": "Filled status surface"
+    },
+    {
+      "id": "4527:871",
+      "characters": "#d97706 · amber/600"
+    },
+    {
+      "id": "4527:878",
+      "characters": "color/status/warning/on-surface/hover"
+    },
+    {
+      "id": "4527:880",
+      "characters": "Filled hover"
+    },
+    {
+      "id": "4527:884",
+      "characters": "#b45309 · amber/700"
+    },
+    {
+      "id": "4527:891",
+      "characters": "color/status/warning/on-surface/pressed"
+    },
+    {
+      "id": "4527:893",
+      "characters": "Filled pressed"
+    },
+    {
+      "id": "4527:897",
+      "characters": "#92400e · amber/800"
+    },
+    {
+      "id": "4527:904",
+      "characters": "color/status/warning/on-surface/subtle"
+    },
+    {
+      "id": "4527:906",
+      "characters": "Subtle status surface"
+    },
+    {
+      "id": "4527:910",
+      "characters": "#fffbeb · amber/50"
+    },
+    {
+      "id": "4527:917",
+      "characters": "color/status/warning/on-surface/muted"
+    },
+    {
+      "id": "4527:919",
+      "characters": "Muted status surface"
+    },
+    {
+      "id": "4527:923",
+      "characters": "#fef3c7 · amber/100"
+    },
+    {
+      "id": "4527:930",
+      "characters": "color/status/warning/content/default"
+    },
+    {
+      "id": "4527:932",
+      "characters": "Status text/icon"
+    },
+    {
+      "id": "4527:936",
+      "characters": "#d97706 · amber/600"
+    },
+    {
+      "id": "4527:943",
+      "characters": "color/status/warning/content/strong"
+    },
+    {
+      "id": "4527:945",
+      "characters": "Strong status text/icon"
+    },
+    {
+      "id": "4527:949",
+      "characters": "#b45309 · amber/700"
+    },
+    {
+      "id": "4648:16157",
+      "characters": "color/status/warning/border/default"
+    },
+    {
+      "id": "4648:16159",
+      "characters": "Status border"
+    },
+    {
+      "id": "4648:16163",
+      "characters": "#d97706 · amber/600"
+    },
+    {
+      "id": "4527:956",
+      "characters": "Status Error"
+    },
+    {
+      "id": "4527:957",
+      "characters": "color/status/error — Error / destructive / validation"
+    },
+    {
+      "id": "4527:960",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:962",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:964",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:968",
+      "characters": "color/status/error/on-surface/default"
+    },
+    {
+      "id": "4527:970",
+      "characters": "Filled status surface"
+    },
+    {
+      "id": "4527:974",
+      "characters": "#dc2626 · red/600"
+    },
+    {
+      "id": "4527:981",
+      "characters": "color/status/error/on-surface/hover"
+    },
+    {
+      "id": "4527:983",
+      "characters": "Filled hover"
+    },
+    {
+      "id": "4527:987",
+      "characters": "#b91c1c · red/700"
+    },
+    {
+      "id": "4527:994",
+      "characters": "color/status/error/on-surface/pressed"
+    },
+    {
+      "id": "4527:996",
+      "characters": "Filled pressed"
+    },
+    {
+      "id": "4527:1000",
+      "characters": "#991b1b · red/800"
+    },
+    {
+      "id": "4527:1007",
+      "characters": "color/status/error/on-surface/subtle"
+    },
+    {
+      "id": "4527:1009",
+      "characters": "Subtle status surface"
+    },
+    {
+      "id": "4527:1013",
+      "characters": "#fef2f2 · red/50"
+    },
+    {
+      "id": "4527:1020",
+      "characters": "color/status/error/on-surface/muted"
+    },
+    {
+      "id": "4527:1022",
+      "characters": "Muted status surface"
+    },
+    {
+      "id": "4527:1026",
+      "characters": "#fee2e2 · red/100"
+    },
+    {
+      "id": "4527:1033",
+      "characters": "color/status/error/content/default"
+    },
+    {
+      "id": "4527:1035",
+      "characters": "Status text/icon"
+    },
+    {
+      "id": "4527:1039",
+      "characters": "#dc2626 · red/600"
+    },
+    {
+      "id": "4527:1046",
+      "characters": "color/status/error/content/strong"
+    },
+    {
+      "id": "4527:1048",
+      "characters": "Strong status text/icon"
+    },
+    {
+      "id": "4527:1052",
+      "characters": "#b91c1c · red/700"
+    },
+    {
+      "id": "4527:1059",
+      "characters": "Status Info"
+    },
+    {
+      "id": "4527:1060",
+      "characters": "color/status/info — Informational feedback"
+    },
+    {
+      "id": "4527:1063",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:1065",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:1067",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:1071",
+      "characters": "color/status/info/on-surface/default"
+    },
+    {
+      "id": "4527:1073",
+      "characters": "Filled status surface"
+    },
+    {
+      "id": "4527:1077",
+      "characters": "#0284c7 · sky/600"
+    },
+    {
+      "id": "4527:1084",
+      "characters": "color/status/info/on-surface/hover"
+    },
+    {
+      "id": "4527:1086",
+      "characters": "Filled hover"
+    },
+    {
+      "id": "4527:1090",
+      "characters": "#0369a1 · sky/700"
+    },
+    {
+      "id": "4527:1097",
+      "characters": "color/status/info/on-surface/pressed"
+    },
+    {
+      "id": "4527:1099",
+      "characters": "Filled pressed"
+    },
+    {
+      "id": "4527:1103",
+      "characters": "#075985 · sky/800"
+    },
+    {
+      "id": "4527:1110",
+      "characters": "color/status/info/on-surface/subtle"
+    },
+    {
+      "id": "4527:1112",
+      "characters": "Subtle status surface"
+    },
+    {
+      "id": "4527:1116",
+      "characters": "#f0f9ff · sky/50"
+    },
+    {
+      "id": "4527:1123",
+      "characters": "color/status/info/on-surface/muted"
+    },
+    {
+      "id": "4527:1125",
+      "characters": "Muted status surface"
+    },
+    {
+      "id": "4527:1129",
+      "characters": "#e0f2fe · sky/100"
+    },
+    {
+      "id": "4527:1136",
+      "characters": "color/status/info/content/default"
+    },
+    {
+      "id": "4527:1138",
+      "characters": "Status text/icon"
+    },
+    {
+      "id": "4527:1142",
+      "characters": "#0284c7 · sky/600"
+    },
+    {
+      "id": "4527:1149",
+      "characters": "color/status/info/content/strong"
+    },
+    {
+      "id": "4527:1151",
+      "characters": "Strong status text/icon"
+    },
+    {
+      "id": "4527:1155",
+      "characters": "#0369a1 · sky/700"
+    },
+    {
+      "id": "4527:1162",
+      "characters": "Overlay Colors"
+    },
+    {
+      "id": "4527:1163",
+      "characters": "color/overlay — Modal/drawer backdrops and scrims."
+    },
+    {
+      "id": "4527:1166",
+      "characters": "Token"
+    },
+    {
+      "id": "4527:1168",
+      "characters": "Usage"
+    },
+    {
+      "id": "4527:1170",
+      "characters": "Light value + ref"
+    },
+    {
+      "id": "4527:1174",
+      "characters": "color/overlay/backdrop"
+    },
+    {
+      "id": "4527:1176",
+      "characters": "Modal / drawer backdrop"
+    },
+    {
+      "id": "4527:1180",
+      "characters": "#00000066 · black/40%"
+    },
+    {
+      "id": "4527:1187",
+      "characters": "color/overlay/backdrop/strong"
+    },
+    {
+      "id": "4527:1189",
+      "characters": "Strong backdrop / scrim"
+    },
+    {
+      "id": "4527:1193",
+      "characters": "#00000099 · black/60%"
+    },
+    {
+      "id": "4527:1200",
+      "characters": "Accent Colors"
+    },
+    {
+      "id": "4527:1201",
+      "characters": "Accent tokens are decorative only. Do not use accent for brand, status, destructive, or validation meaning."
+    },
+    {
+      "id": "4527:1202",
+      "characters": "Use `color/accent/{family}/A01`–`A06`. They alias Foundation shades /50, /100, /300, /500, /700, /900 directly."
+    },
+    {
+      "id": "4527:1203",
+      "characters": "Families: red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky, blue, indigo, violet, purple, pink"
+    },
+    {
+      "id": "4527:1206",
+      "characters": "Use for"
+    },
+    {
+      "id": "4527:1208",
+      "characters": "Examples"
+    },
+    {
+      "id": "4527:1210",
+      "characters": "Do not use for"
+    },
+    {
+      "id": "4527:1212",
+      "characters": "Decorative chart colors"
+    },
+    {
+      "id": "4527:1214",
+      "characters": "chart series, dashboard visualization"
+    },
+    {
+      "id": "4527:1217",
+      "characters": "success, warning, error, info meaning"
+    },
+    {
+      "id": "4527:1220",
+      "characters": "Avatar / tag / grouping color"
+    },
+    {
+      "id": "4527:1222",
+      "characters": "non-semantic tags, user avatar background"
+    },
+    {
+      "id": "4527:1225",
+      "characters": "brand primary/secondary action states"
+    },
+    {
+      "id": "4527:1228",
+      "characters": "Surface–Content Pairing"
+    },
+    {
+      "id": "4527:1229",
+      "characters": "Choose content token by contrast and meaning. These rules are AI-readable implementation guidance."
+    },
+    {
+      "id": "4527:1232",
+      "characters": "Surface"
+    },
+    {
+      "id": "4527:1234",
+      "characters": "Content"
+    },
+    {
+      "id": "4527:1236",
+      "characters": "Rule"
+    },
+    {
+      "id": "4527:1238",
+      "characters": "brand primary filled"
+    },
+    {
+      "id": "4527:1240",
+      "characters": "color/content/on-brand"
+    },
+    {
+      "id": "4527:1243",
+      "characters": "Use on-brand alias on filled blue."
+    },
+    {
+      "id": "4527:1246",
+      "characters": "brand secondary filled"
+    },
+    {
+      "id": "4527:1248",
+      "characters": "color/content/on-brand"
+    },
+    {
+      "id": "4527:1251",
+      "characters": "Use on-brand alias on filled teal."
+    },
+    {
+      "id": "4527:1254",
+      "characters": "status/error filled"
+    },
+    {
+      "id": "4527:1256",
+      "characters": "color/content/inverse"
+    },
+    {
+      "id": "4527:1259",
+      "characters": "Use for destructive/error filled surfaces."
+    },
+    {
+      "id": "4527:1262",
+      "characters": "status/warning filled"
+    },
+    {
+      "id": "4527:1264",
+      "characters": "color/content/primary"
+    },
+    {
+      "id": "4527:1267",
+      "characters": "Amber is light; use dark text."
+    },
+    {
+      "id": "4527:1270",
+      "characters": "status/success or info filled"
+    },
+    {
+      "id": "4527:1272",
+      "characters": "color/content/inverse"
+    },
+    {
+      "id": "4527:1275",
+      "characters": "White/inverse passes on emerald/sky."
+    },
+    {
+      "id": "4527:1278",
+      "characters": "subtle tinted status surface"
+    },
+    {
+      "id": "4527:1280",
+      "characters": "matching status content/default"
+    },
+    {
+      "id": "4527:1283",
+      "characters": "Use status content token, not raw primitive."
+    },
+    {
+      "id": "4527:1286",
+      "characters": "tooltip/toast inverse"
+    },
+    {
+      "id": "4527:1288",
+      "characters": "color/content/inverse"
+    },
+    {
+      "id": "4527:1291",
+      "characters": "Text on color/bg/inverse."
+    },
+    {
+      "id": "4527:1294",
+      "characters": "AI Implementation Rules"
+    },
+    {
+      "id": "4527:1295",
+      "characters": "Use these rules when generating or auditing Cariva UI."
+    },
+    {
+      "id": "4527:1296",
+      "characters": "1. Use semantic color tokens only in components; primitive Tailwind colors are references."
+    },
+    {
+      "id": "4527:1297",
+      "characters": "2. Use color/content/* for both text and icon layers."
+    },
+    {
+      "id": "4527:1298",
+      "characters": "3. Use color/on-surface/action/selected for selected/active states, not brand/primary/on-surface/subtle directly."
+    },
+    {
+      "id": "4527:1299",
+      "characters": "4. Use color/border/system for focused/system-active borders and color/border/error only for error/destructive borders."
+    },
+    {
+      "id": "4527:1300",
+      "characters": "5. Use color/status/error/* for destructive, risky, error, and validation meanings."
+    },
+    {
+      "id": "4527:1301",
+      "characters": "6. Use color/accent/*/A01|A02|A03|A04|A05 only for decorative non-semantic accents."
+    },
+    {
+      "id": "4527:1302",
+      "characters": "7. Do not create or revive color/danger/*, color/field/*, color/foreground/*, color/border/invalid, focus ring tokens, or tertiary tokens. Status border tokens exist only for success and warning (color/status/success/border/default, color/status/warning/border/default) — do not add them for error or info without checking with the DS owner first."
+    },
+    {
+      "id": "4527:1303",
+      "characters": "8. If a needed semantic token is missing, ask before creating a new token."
+    }
+  ]
+}

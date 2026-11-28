@@ -2,7 +2,22 @@
 
 ---
 
+### 2026-11-28 — Full-clone DS updates (local tooling)
+
+Added explicit Core/Mira path profiles, per-clone baseline initialization, read-only update preview and reviewed-SHA patch application. Clean-tree/index checks stop conflicting updates; Product paths and client registries are outside scope. Added clone/pruning/conflict documentation and temporary-repository regression tests. The tool does not automatically fetch, initialize this checkout, commit, push or synchronize Figma.
+
+
+## Unreleased — 2026-11-28
+
+- แยก Mira เป็น Design System ที่ต่อยอด Core และ HosXP เป็น Product ที่ใช้ Mira + Core: ย้าย component/theme/docs ไป `design-systems/mira`, แยกกลุ่ม Storybook Design Systems/Products พร้อม Overview และ registry ความสัมพันธ์ใน `workspace/catalog.json`. คงสถานะ Mock ของ HosXP, API, visual tokens และ story IDs เดิม; อัปเดต imports/Code Connect maps ในเครื่อง ยังไม่ publish Figma.
+
+- เสริม component-reuse-check ด้วย state/journey coverage, DS mapping, responsive/accessibility และ unresolved decisions โดยประยุกต์บางแนวทางจาก gstack: ใช้ตารางเคสและแนวทางที่เสนอ แยกความแน่นอนของ requirement จาก implementation/QA coverage และทบทวนอิสระเมื่อเหมาะสม ไม่ติดตั้ง gstack หรือเพิ่ม workflow ซ้ำ.
+
+- เพิ่ม external OpenAI `design-qa` แบบ pin revision สำหรับเทียบภาพ design กับหน้าเว็บจริงที่ F4/F5 และ U5 เมื่อมี visual target: เก็บภาพคู่ state/viewport เดียวกัน รายงานหลักฐานใน `design-qa.md` และตรวจซ้ำหลังแก้ภายในขอบเขตที่อนุญาต อัปเดต workflow, routing และ PR checklist; ไม่ใช่ระบบ sync/CI อัตโนมัติ ต้นทาง main ถูก reset เป็น placeholder แล้ว รายละเอียดใน `rules/design-qa-integration.md`.
+
 ## Unreleased — 2026-11-27
+
+- Canvas shows still images (2026-11-28): new `npm run canvas:snapshots -- <board>` photographs every frame into `workspace/canvas/snapshots/<board>/` (WebP 1x, plus button positions so lines still start at buttons); the viewer shows the images, double-click opens Preview, and a frame's **จอจริง** button shows it live. `canvas:check` fails when images are missing or older than the prototype code or board. The sync server serves the images on port 6019. Mock HosXP: 24 images, 744 KB; dragging and zooming use about a sixth of the previous main-thread work in a headless test.
 
 - Canvas viewer: boards with `links` show a flow map page, labelled connector lines (main, back/optional, error), a tag per flow and a board title; lines can be hidden. Canvas freezes animations and HosXP timers, batches repaints, and shows Desktop/Mobile pairs by default. Mobile screens scroll natively, with Ctrl/Command + wheel forwarded to board zoom. Action links resolve actual controls and refresh after DOM/layout changes; unresolved actions do not draw misleading frame-edge lines. Add-frame controls are hidden in the read-only view. `canvas:check` now requires labelled lines that reach every step. Mock HosXP board has 17 lines and one row per flow.
 

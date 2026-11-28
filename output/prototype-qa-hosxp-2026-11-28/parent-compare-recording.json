@@ -1,0 +1,672 @@
+{
+  "matched": 54,
+  "domText": 60,
+  "figmaText": 59,
+  "offX": 0,
+  "offY": 0,
+  "counts": {
+    "error": 84,
+    "warn": 6
+  },
+  "defects": [
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"HN 4123-1235\" · Identifier",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Age\" · Label 1",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Sex\" · Label 2",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"BP\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"mmHg\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"HR\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"bpm\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Pulse\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"bpm\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Temp\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"°c\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"BSA\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"m²\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"RR\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"bpm\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"BW\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"kg\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Height\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"cm\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"BMI\" · Label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"kg/m²\" · Unit",
+      "expected": "rgb(148,163,184)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"12 Sep 2026 12:12:12\" · Subtitle",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Default - MacBook Pro Microphone (Built-\" · label",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "color",
+      "where": "\"Tap ‘Start Record’ to finish you note.\" · Subtitle",
+      "expected": "rgb(100,116,139)",
+      "actual": "rgb(51,65,85)"
+    },
+    {
+      "sev": "error",
+      "kind": "font-family",
+      "where": "\"Default - MacBook Pro Microphone (Built-\" · label",
+      "expected": "Aktiv Grotesk Thai",
+      "actual": "IBM Plex Sans Thai"
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"Age\" · Label 1",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"Sex\" · Label 2",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"BP\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"mmHg\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"HR\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"bpm\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"Pulse\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"bpm\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"Temp\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"°c\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"BSA\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"m²\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"RR\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"bpm\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"BW\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"kg\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"Height\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"cm\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"BMI\" · Label",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-size",
+      "where": "\"kg/m²\" · Unit",
+      "expected": 10,
+      "actual": 12
+    },
+    {
+      "sev": "error",
+      "kind": "font-weight",
+      "where": "\"CC (Chief Complaint)\" · Chief Complaint Title",
+      "expected": 500,
+      "actual": 400
+    },
+    {
+      "sev": "error",
+      "kind": "font-weight",
+      "where": "\"HPI (History of Present Illness)\" · History of Present Illness Title",
+      "expected": 500,
+      "actual": 400
+    },
+    {
+      "sev": "error",
+      "kind": "font-weight",
+      "where": "\"Physical Examination\" · Body Examination Title",
+      "expected": 500,
+      "actual": 400
+    },
+    {
+      "sev": "error",
+      "kind": "missing-text",
+      "where": "\"Patient reports worsening shortness of breath an\"",
+      "expected": "มีในบอร์ด",
+      "actual": "ไม่พบใน DOM"
+    },
+    {
+      "sev": "error",
+      "kind": "missing-text",
+      "where": "\"Stop 00:00:01\"",
+      "expected": "มีในบอร์ด",
+      "actual": "ไม่พบใน DOM"
+    },
+    {
+      "sev": "error",
+      "kind": "missing-text",
+      "where": "\"Voice Recorder\"",
+      "expected": "มีในบอร์ด",
+      "actual": "ไม่พบใน DOM"
+    },
+    {
+      "sev": "error",
+      "kind": "missing-text",
+      "where": "\"Recording\"",
+      "expected": "มีในบอร์ด",
+      "actual": "ไม่พบใน DOM"
+    },
+    {
+      "sev": "error",
+      "kind": "missing-text",
+      "where": "\"00:00:01\"",
+      "expected": "มีในบอร์ด",
+      "actual": "ไม่พบใน DOM"
+    },
+    {
+      "sev": "error",
+      "kind": "overflow-x",
+      "where": "span.min-w-0",
+      "expected": "ไม่ล้น",
+      "actual": "ล้น 118px"
+    },
+    {
+      "sev": "error",
+      "kind": "overflow-x",
+      "where": "div.mira-recorder-waveform",
+      "expected": "ไม่ล้น",
+      "actual": "ล้น 172px"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Patient History\" · label",
+      "expected": "x76 y16",
+      "actual": "x44 y8",
+      "note": "Δ -32, -8"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Close\" · label",
+      "expected": "x1227 y16",
+      "actual": "x1196 y8",
+      "note": "Δ -31, -8"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Patient History\" · Title",
+      "expected": "x24 y64",
+      "actual": "x8 y48",
+      "note": "Δ -16, -16"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"mmHg\" · Unit",
+      "expected": "x71 y240",
+      "actual": "x65 y240",
+      "note": "Δ -6, 0"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"bpm\" · Unit",
+      "expected": "x179 y240",
+      "actual": "x175 y240",
+      "note": "Δ -4, 0"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"bpm\" · Unit",
+      "expected": "x277 y240",
+      "actual": "x273 y240",
+      "note": "Δ -4, 0"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"bpm\" · Unit",
+      "expected": "x277 y304",
+      "actual": "x273 y304",
+      "note": "Δ -4, 0"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"kg/m²\" · Unit",
+      "expected": "x270 y368",
+      "actual": "x265 y368",
+      "note": "Δ -5, 0"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Heart Disease\" · Label",
+      "expected": "x28 y454",
+      "actual": "x20 y452",
+      "note": "Δ -8, -2"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Diabetes\" · Label",
+      "expected": "x131 y454",
+      "actual": "x123 y452",
+      "note": "Δ -8, -2"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Drug Allergy\" · Drug Allergy Title",
+      "expected": "x20 y488",
+      "actual": "x20 y484",
+      "note": "Δ 0, -4"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Penicillin\" · Label",
+      "expected": "x28 y514",
+      "actual": "x20 y508",
+      "note": "Δ -8, -6"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"NSAIDs\" · Label",
+      "expected": "x102 y514",
+      "actual": "x94 y508",
+      "note": "Δ -8, -6"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Sulfamethoxazole-Trimethoprim\" · Label",
+      "expected": "x28 y542",
+      "actual": "x20 y536",
+      "note": "Δ -8, -6"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"CC (Chief Complaint by Nurse)\" · Chief Complaint Title",
+      "expected": "x20 y576",
+      "actual": "x20 y572",
+      "note": "Δ 0, -4"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"OPD\" · Label",
+      "expected": "x358 y72",
+      "actual": "x350 y70",
+      "note": "Δ -8, -2"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Mira AI Settings\" · label",
+      "expected": "x382 y116",
+      "actual": "x350 y108",
+      "note": "Δ -32, -8"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"CC (Chief Complaint)\" · Chief Complaint Title",
+      "expected": "x656 y449",
+      "actual": "x648 y442",
+      "note": "Δ -8, -7"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"HPI (History of Present Illness)\" · History of Present Illness Title",
+      "expected": "x656 y489",
+      "actual": "x648 y482",
+      "note": "Δ -8, -7"
+    },
+    {
+      "sev": "error",
+      "kind": "position",
+      "where": "\"Physical Examination\" · Body Examination Title",
+      "expected": "x656 y529",
+      "actual": "x648 y522",
+      "note": "Δ -8, -7"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"Close\" → \"Patient History\"",
+      "expected": "32px",
+      "actual": "8px",
+      "note": "Δ -24"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"Patient History\" → \"สมชาย ใจดี\"",
+      "expected": "28px",
+      "actual": "12px",
+      "note": "Δ -16"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"Diabetes\" → \"Drug Allergy\"",
+      "expected": "18px",
+      "actual": "12px",
+      "note": "Δ -6"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"NSAIDs\" → \"Sulfamethoxazole-Trime\"",
+      "expected": "12px",
+      "actual": "8px",
+      "note": "Δ -4"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"Default - MacBook Pro \" → \"Mira AI Settings\"",
+      "expected": "28px",
+      "actual": "20px",
+      "note": "Δ -8"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"Mira AI Settings\" → \"Ready to record\"",
+      "expected": "212px",
+      "actual": "205px",
+      "note": "Δ -7"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"Tap ‘Start Record’ to \" → \"CC (Chief Complaint)\"",
+      "expected": "33px",
+      "actual": "25px",
+      "note": "Δ -8"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"CC (Chief Complaint)\" → \"HPI (History of Presen\"",
+      "expected": "24px",
+      "actual": "8px",
+      "note": "Δ -16"
+    },
+    {
+      "sev": "error",
+      "kind": "spacing",
+      "where": "ระหว่าง \"HPI (History of Presen\" → \"Physical Examination\"",
+      "expected": "24px",
+      "actual": "8px",
+      "note": "Δ -16"
+    },
+    {
+      "sev": "warn",
+      "kind": "extra-text",
+      "where": "\"Patient reports worsening shortness of breath an\"",
+      "expected": "ไม่มีในบอร์ด",
+      "actual": "มีใน DOM"
+    },
+    {
+      "sev": "warn",
+      "kind": "extra-text",
+      "where": "\"Stop 00:00:05\"",
+      "expected": "ไม่มีในบอร์ด",
+      "actual": "มีใน DOM"
+    },
+    {
+      "sev": "warn",
+      "kind": "extra-text",
+      "where": "\"Voice Recorder\"",
+      "expected": "ไม่มีในบอร์ด",
+      "actual": "มีใน DOM"
+    },
+    {
+      "sev": "warn",
+      "kind": "extra-text",
+      "where": "\"Recording\"",
+      "expected": "ไม่มีในบอร์ด",
+      "actual": "มีใน DOM"
+    },
+    {
+      "sev": "warn",
+      "kind": "extra-text",
+      "where": "\"00:00:05\"",
+      "expected": "ไม่มีในบอร์ด",
+      "actual": "มีใน DOM"
+    },
+    {
+      "sev": "warn",
+      "kind": "extra-text",
+      "where": "\"Prototype demo · ข้อมูลและการบันทึกเสียงเป็นของจ\"",
+      "expected": "ไม่มีในบอร์ด",
+      "actual": "มีใน DOM"
+    }
+  ]
+}

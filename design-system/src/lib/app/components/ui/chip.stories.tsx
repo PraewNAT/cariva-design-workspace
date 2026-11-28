@@ -4,7 +4,7 @@ import { Avatar, AvatarFallback } from "./avatar";
 import { Chip } from "./chip";
 
 const meta = {
-  title: "Core/Components/Chip",
+  id: "core-components-chip", title: "Design Systems/Core/Components/Chip",
   tags: ["autodocs"],
   component: Chip,
   args: { children: "ชิป" },

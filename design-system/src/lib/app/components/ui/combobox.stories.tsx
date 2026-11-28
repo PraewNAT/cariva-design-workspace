@@ -33,7 +33,7 @@ function Example({ size = "default", label = "ค้นหากลุ่ม", d
 
 const source = `<Field>\n  <FieldLabel htmlFor="group">ค้นหากลุ่ม</FieldLabel>\n  <Combobox items={["ตับ", "ไต", "เลือด"]}>\n    <ComboboxInput id="group" size="default" placeholder="Search or select..." />\n    <ComboboxContent>\n      <ComboboxEmpty>ไม่พบรายการ</ComboboxEmpty>\n      <ComboboxList aria-label="กลุ่มการตรวจ">{(item: string) => <ComboboxItem key={item} value={item}>{item}</ComboboxItem>}</ComboboxList>\n    </ComboboxContent>\n  </Combobox>\n</Field>`;
 const meta = {
-  title: "Core/Components/Combobox",
+  id: "core-components-combobox", title: "Design Systems/Core/Components/Combobox",
   component: ComboboxInput,
   tags: ["autodocs"],
   decorators: [(Story) => <div className="mx-auto w-full max-w-3xl p-6"><Story /></div>],

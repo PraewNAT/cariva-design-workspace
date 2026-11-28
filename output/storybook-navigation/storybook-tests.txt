@@ -1,0 +1,307 @@
+## Passing Stories
+
+- core-components-checkbox--default
+- core-components-checkbox--states
+- core-components-checkbox--field
+- core-components-checkbox--group
+- core-components-chart--bar-example
+- core-components-checkbox--card
+- core-components-card--default
+- core-components-card--vertical
+- core-button--default
+- core-button--variants
+- core-components-chart--trend-comparison
+- core-components-chart--trend-missing-data
+- core-components-card--vertical-two-actions
+- core-components-card--horizontal
+- core-button--colors
+- core-button--sizes
+- core-components-card--small-horizontal
+- core-components-card--profile
+- core-components-card--metric
+- core-button--with-icon
+- core-button--disabled
+- core-button--loading
+- core-components-rating--score
+- core-components-rating--multiple-ratings
+- core-components-card--optional-content
+- core-button--long-thai
+- core-button--back-office
+- core-components-card--long-thai
+- core-components-card--page-and-dialog
+- core-components-stepper--steps
+- core-components-file-upload--local-file
+- core-components-date-time-picker--appointment
+
+## Accessibility Violations
+
+### core-components-checkbox--field - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 2.56 (foreground color: #94a3b8, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <p class="text-sm leading-5 text-[var(--cds-content-disabled)]">คุณยอมรับข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัว</p>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-checkbox--field&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-components-card--vertical - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--vertical&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-button--default - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-button--variants - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--variants&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="outline" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--variants&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="ghost" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--variants&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 4.13 (foreground color: #dc2626, background color: #fce9e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="destructive" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--variants&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="link" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--variants&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.5
+
+### core-components-card--vertical-two-actions - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="outline" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--vertical-two-actions&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--vertical-two-actions&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+
+### core-components-card--horizontal - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--horizontal&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--horizontal&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--horizontal&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+
+### core-button--colors - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--colors&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="outline" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--colors&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="ghost" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--colors&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+
+### core-button--sizes - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--sizes&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--sizes&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="lg" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--sizes&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+
+### core-components-card--metric - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 4.41 (foreground color: #dc2626, background color: #fef2f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span class="text-[var(--cds-status-error-content-default)]">Value</span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--metric&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-button--with-icon - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--with-icon&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-button--long-thai - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--long-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-button--back-office - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-button--back-office&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-components-card--long-thai - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="outline" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--long-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--long-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--long-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--long-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--long-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.5
+
+### core-components-card--page-and-dialog - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 4.41 (foreground color: #dc2626, background color: #fef2f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span class="text-[var(--cds-status-error-content-default)]">120</span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dialog-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_1_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.4
+
+### core-components-stepper--steps - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span data-slot="badge" data-variant="default" class="group/badge inline-f...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-stepper--steps&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="outline" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-stepper--steps&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+
+### core-components-date-time-picker--appointment - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_2_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-time-picker--appointment&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1

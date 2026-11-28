@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-26",
+  "templatePage": "4537:130394",
+  "templateBlocks": "4537:130684",
+  "verification": {
+    "docId": "7228:128",
+    "width": 1440,
+    "height": 4155,
+    "descendants": 965,
+    "counts": {
+      "INSTANCE": 464,
+      "FRAME": 139,
+      "TEXT": 283,
+      "LINE": 1,
+      "VECTOR": 30,
+      "RECTANGLE": 46,
+      "GROUP": 1,
+      "ELLIPSE": 1
+    },
+    "ownedTextFonts": [
+      "Inter"
+    ],
+    "ownedMinimumFontSize": 20,
+    "ownedOverflow": [],
+    "topLevelBlocks": [
+      {
+        "id": "7238:1567",
+        "name": "Blocks"
+      },
+      {
+        "id": "7238:1726",
+        "name": "Blocks / Date Picker"
+      },
+      {
+        "id": "7238:1738",
+        "name": "Blocks / Calendar / keyboard & focus"
+      },
+      {
+        "id": "7238:1750",
+        "name": "Blocks / Time Picker"
+      },
+      {
+        "id": "7238:1762",
+        "name": "Blocks / Visual rules & parity limits"
+      },
+      {
+        "id": "7238:1774",
+        "name": "Blocks / Usage guidance"
+      },
+      {
+        "id": "7238:1785",
+        "name": "Blocks / Implementation audit"
+      }
+    ],
+    "images": [],
+    "specimenInstances": [
+      {
+        "id": "7228:143",
+        "main": "7204:61102"
+      },
+      {
+        "id": "7228:161",
+        "main": "7204:61108"
+      },
+      {
+        "id": "7228:807",
+        "main": "7204:61112"
+      },
+      {
+        "id": "7238:1847",
+        "main": "7204:61135"
+      },
+      {
+        "id": "7238:2194",
+        "main": "7204:61198"
+      },
+      {
+        "id": "7238:2421",
+        "main": "7204:61261"
+      },
+      {
+        "id": "7228:1380",
+        "main": "7204:61365"
+      },
+      {
+        "id": "7228:1402",
+        "main": "7204:61362"
+      },
+      {
+        "id": "7228:1663",
+        "main": "7204:61360"
+      },
+      {
+        "id": "7238:2626",
+        "main": "7204:61102"
+      },
+      {
+        "id": "7238:2636",
+        "main": "7204:61352"
+      }
+    ],
+    "auditPending": true
+  },
+  "followup": {
+    "allFourAvailabilityRowsHidden": true,
+    "unusedGuidanceSlotsHidden": 2,
+    "finalScreenshotReviewed": true,
+    "codeChanged": false
+  }
+}

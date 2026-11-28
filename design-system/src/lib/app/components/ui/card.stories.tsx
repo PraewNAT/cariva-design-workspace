@@ -26,7 +26,7 @@ function ProfileAvatar() {
 }
 const profile = { avatar: <ProfileAvatar />, name: "Name", identifier: "Identifier", details: [{ label: "Label", value: "Value" }, { label: "Label", value: "Value" }] };
 const meta = {
-  title: "Core/Components/Card", tags: ["autodocs"], component: Card,
+  id: "core-components-card", title: "Design Systems/Core/Components/Card", tags: ["autodocs"], component: Card,
   decorators: [(Story) => <div className="p-4"><Story /></div>],
   parameters: { controls: { disable: true }, docs: { description: { component: "Core Card: base composition, vertical, horizontal, small horizontal, profile and metric. All examples and states live here. See CARD-FIGMA.md and CARD-AUDIT.md for the API and known contrast gaps." } } },
 } satisfies Meta<typeof Card>;

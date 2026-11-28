@@ -18,6 +18,6 @@ Updated 27 November 2026. Nothing here has been changed on the code side; per th
 
 ## 3. The Mira library still has a "back office" mode
 
-- **Where:** MIRA Component Library (`37MSJL69dK206ouPp4F1xW`), Product Style font modes `cariva app` and `back office`, as read on 27 November 2026 (`docs/products/mock-mira/FIGMA-SOURCE-2026-11-27.json`).
+- **Where:** MIRA Component Library (`37MSJL69dK206ouPp4F1xW`), Product Style font modes `cariva app` and `back office`, as read on 27 November 2026 (`docs/design-systems/mira/FIGMA-SOURCE-2026-11-27.json`).
 - **Code today:** the back office theme was removed from code on 27 November 2026 because the user confirmed that it does not exist.
-- **Decision needed:** remove or rename the mode in Figma. After that, update `docs/products/mock-mira/DESIGN.md` and the HosXP / Mira font note in `DESIGN.md`.
+- **Decision needed:** remove or rename the mode in Figma. After that, update `docs/design-systems/mira/DESIGN.md` and the HosXP / Mira font note in `DESIGN.md`.

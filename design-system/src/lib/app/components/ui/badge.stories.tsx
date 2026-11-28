@@ -6,7 +6,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, Di
 
 const colors = ["primary", "error", "success", "warning", "info", "default"] as const;
 const meta = {
-  title: "Core/Components/Badge",
+  id: "core-components-badge", title: "Design Systems/Core/Components/Badge",
   component: Badge,
   tags: ["autodocs"],
   decorators: [(Story) => <div className="max-w-3xl p-6"><Story /></div>],

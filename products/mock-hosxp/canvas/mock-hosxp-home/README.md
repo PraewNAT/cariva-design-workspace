@@ -37,6 +37,18 @@ Canvas controls can be hidden with ซ่อนแผงควบคุม (Hide
 
 The example is separate from Canvas and Prototypes: [Claude artifact mock](../../claude-artifacts/note-review-mock/README.md), Storybook Products / Mock HosXP / Claude Artifacts / ตรวจทานโน้ต Mock (Review notes Mock). This replaces the old mock location under Canvas.
 
+## Still images instead of live screens — 2026-11-28
+
+The user found the board too stuttery with 24 live screens, so the board now shows a still image of each frame from `workspace/canvas/snapshots/frames.mock-hosxp/` (WebP at 1x, about 744 KB for all 24). Lines still start at the buttons: the snapshot script records each `sourceLabel` button position in `manifest.json`.
+
+- Refresh after changing screens: `npm run canvas:snapshots -- frames.mock-hosxp` in `design-system/` with Storybook running (about 30 seconds). Unchanged screens keep their file; occasionally one screen re-saves because of animation timing.
+- Try a screen: double-click it to open Preview. The frame's **จอจริง** button shows one frame live; **ภาพ** goes back to the image.
+- `npm run canvas:check` fails when images are missing or older than the prototype `src` folder or the board. Changes in shared DS components are not detected.
+- The status line shows when the images were taken. Animations (waveform, spinners) appear frozen in the images.
+- Measured in headless Chromium (Apple M5, 24 frames, 90 frames of movement): main-thread work about 120 ms while dragging and 200 ms while zooming, compared with about 955–1,300 ms and 750–1,250 ms with live screens. Not measured on other devices.
+
+The section below describes the live screens, which are still used for frames without an image and for the **จอจริง** button.
+
 ## Canvas navigation and action links — 2026-11-27
 
 Canvas frames are inspection surfaces. Mobile frames allow native scrolling; Ctrl/Command + wheel over Mobile forwards zoom to the board. Controls do not activate in Canvas. Desktop wheel gestures reach the board. Use **เล่น Preview** or **เปิดเต็มหน้า** to interact with the selected case. Canvas passes `canvasStill=1`; HosXP recording/playback/timed state transitions stop in this mode. Embedded CSS animation loops pause, while finite entrance animations finish so their content remains visible. Preview is unloaded when returning to Canvas. Other future prototypes must explicitly honor the flag for their own JavaScript timers.
@@ -53,6 +65,6 @@ Validation for action anchors and Mobile scrolling: browser checks confirmed the
 
 The **เปิดเต็มหน้า** button opens the selected prototype screen on the current Storybook host, without Canvas controls, like the real product page. Opening a Prototype story from the Storybook navigation keeps the Storybook sidebar visible so you can switch flows/states. The full-page URL is built from the current Storybook host; it does not use the local standalone `previewUrl`.
 
-Prototype entry with the work-history sidebar: `iframe.html?id=products-mock-hosxp-prototypes-home--workspace&viewMode=story` (no Storybook manager UI; retains the Product work-history sidebar). The `--ready` story is a screen-only specimen and does not render `PrototypeShell`.
+Prototype entry with the work-history sidebar (link to send people, 2026-11-28): `?path=/story/products-mock-hosxp-prototypes-home--workspace&nav=0&panel=0` (Storybook sidebar and panel hidden, the ☰ button in the top bar brings the sidebar back; retains the Product work-history sidebar). The older `iframe.html?id=products-mock-hosxp-prototypes-home--workspace&viewMode=story` link has no Storybook UI and no way back, so it is kept only for embeds. The `--ready` story is a screen-only specimen and does not render `PrototypeShell`.
 
 All HosXP Prototype stories now share `PrototypeShell`, so Storybook entries and direct Prototype links show the same work selector. Canvas embeds, playback and full-page product screens pass `screenOnly=1` to hide that workspace chrome; `canvasStill=1` also implies screen-only rendering. Workspace does not wrap the shell twice.

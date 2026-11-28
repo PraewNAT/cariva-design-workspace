@@ -15,3 +15,7 @@ coverage/
 .peer-bridge.log
 .peer-bridge-health.json
 cariva-ds/
+
+# Python runtime cache (including archived skill scripts)
+__pycache__/
+*.pyc

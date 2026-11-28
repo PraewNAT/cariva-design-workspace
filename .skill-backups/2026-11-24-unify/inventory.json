@@ -1,0 +1,132 @@
+[
+  {
+    "source": "Cariva DS",
+    "skill": "add-version-tab",
+    "sha256": "de1ad2a6a24ac7e6c9b53eb5492445afefb2180dfac08ddd31e1e03ea5ad8e5e"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "audit",
+    "sha256": "0b607992f7ee6554dff94d4a4d4f51bd0022d52ab8914b46e96913ba0fc6e9a2"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "changelog",
+    "sha256": "5fd58e0aaa4e92d04bfe28fd52ff9be3032e4bbc4ef9616af8ea6045f6dbe832"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "code-to-figma",
+    "sha256": "f03bc095ae9523644ba17440f5587b2eec8e50e50b5fc99bacdd9c88c34b89dd"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "create-project",
+    "sha256": "9bfc7a798178596672322b75d8582c194b68ac6c1d8b3910be2e7d68664b67ad"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "crv-component-code",
+    "sha256": "3a3798fef012e36407a8e3e0ffc046f31af7e33260c98a26dfec693fb0708113"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "design-review",
+    "sha256": "874c68969395084a613ed39040d3c793bdddee0f22051a38dc13ee6f852902d3"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "doc-coverage",
+    "sha256": "ea8313cef93f427d489368eb012160148ee884d1ea5e807343ebcc5bf2101375"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "document",
+    "sha256": "2d24ee5f6bd800052ea3e1ed21aebeb429682f96b3b48b0043501385d3662423"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "document-update",
+    "sha256": "0f41058193bf65db7cae1f44dab24384e5711f4572d38640e10ba2d0f336696c"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "localization-export",
+    "sha256": "0fed6bd87a9a098ced757e0e543cb3e65fa0cc3f75e44e45165f178fa57c5cd7"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "map-fix",
+    "sha256": "3e743002a8920f0918771f06f1a80d378b4d50e67e7e48fc39a93341b5b58dce"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "pr-checklist",
+    "sha256": "728e64af4a5ca0dfa49ca45acea3b09fc3ee2308cce8e6b45e6d9341fc96fecb"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "rename-frame",
+    "sha256": "056aa28665a94f61fa6eed8a1036ae04493f00c1e07d004f983e6d7b35beef0b"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "ux-writing",
+    "sha256": "bb1d00e8c3c5c0a99ac787879fc1bd44c92d6422057e40a281ff8955c58740dc"
+  },
+  {
+    "source": "Cariva DS",
+    "skill": "verify-ds-usage",
+    "sha256": "dc666194a7cc25fb217c5e27343966eadf7b38fc31af89f0b529df5d3e84db27"
+  },
+  {
+    "source": "Cariva DS/.agents",
+    "skill": "emil-design-eng",
+    "sha256": "433b5a239cda18e0576e4e558532e7e53512e21fafe5b85db4894c28ec399b72"
+  },
+  {
+    "source": "Cariva DS/.agents",
+    "skill": "impeccable",
+    "sha256": "1c4a2152df90500b8dab84a2fffe1b872a0158f8bea42c77f29c8ebe28a21ed4"
+  },
+  {
+    "source": "Cariva DS/.agents",
+    "skill": "ui-ux-pro-max",
+    "sha256": "07b87b8998b51b9c234df031e31aa2a85cf86abeaa05efd984c2f66ca7f06d68"
+  },
+  {
+    "source": "New Cariva DS",
+    "skill": "case-planning",
+    "sha256": "2cc0c19935e48bc5d0e193b32aecd5a7fe65481241609da904f232d63d95b7f9"
+  },
+  {
+    "source": "New Cariva DS",
+    "skill": "component-audit",
+    "sha256": "d9120ffb0fb0dcc93e3a2fc3c77009ccc3e7a9cda94ef82aed9e8ec01bd12605"
+  },
+  {
+    "source": "New Cariva DS",
+    "skill": "component-reuse-check",
+    "sha256": "29633cfb98f7289ae8c16c3bab387212b2daab5e3decc665c88f913ff8dfda0c"
+  },
+  {
+    "source": "New Cariva DS",
+    "skill": "figma-implement-design",
+    "sha256": "63f3d12d444547bbf68c10a12982b1f42e0f6e26fc074324564a13184d4b15ad"
+  },
+  {
+    "source": "New Cariva DS",
+    "skill": "impeccable",
+    "sha256": "12d15997482e6d0734c5f2dcc4f62cea7bcba19953940214cffa5c6a7758aa93"
+  },
+  {
+    "source": "New Cariva DS",
+    "skill": "prototype-to-figma",
+    "sha256": "cc2b21799ecb1a296193f5a99f9ded812354ffe0739cf6fbca923ecbf6185996"
+  },
+  {
+    "source": "New Cariva DS",
+    "skill": "shadcn",
+    "sha256": "93951e5e83f616a3e046491c00d770bd54c0a64164706cd1191822a233d27592"
+  }
+]

@@ -1,0 +1,194 @@
+{
+  "id": "7228:128",
+  "name": "📄 Date / Time — Code contract & audit",
+  "x": -5258,
+  "y": 1490,
+  "w": 1440,
+  "h": 2505,
+  "children": [
+    {
+      "id": "7228:129",
+      "type": "TEXT",
+      "name": "Date / Time — implementation draft"
+    },
+    {
+      "id": "7228:130",
+      "type": "TEXT",
+      "name": "Draft 26/11/2026 • React/shadcn Base UI + React DayPicker10.0.2 Source: app/date-time-pickers.tsx, ui/calendar.tsx, app/patterns.tsx Storybook: Core/Components/Date Picker, Time Picker, Calendar, Date Time Picker ทำฟังก์ชันหลักแล้ว แต่ auditยังไม่ผ่าน:19/20related stories. รออนุญาตแก้calendar ref/keyboard, accessible names, popup radius/centering/columns และtestsรอปิดpopup. ไม่ใช่ production-ready หรือ Code Connect publication."
+    },
+    {
+      "id": "7228:131",
+      "type": "TEXT",
+      "name": "DatePicker API / behaviour"
+    },
+    {
+      "id": "7228:132",
+      "type": "TEXT",
+      "name": "mode single/range/birth; Date หรือDateRange value/defaultValue/onValueChange; label/ariaLabel/description/error/disabled; minDate/maxDate/disabledDates/defaultMonth. ใช้ Calendar+Popover+Field เดิม. Triggerเป็นbuttonที่ใช้Input recipe ไม่ใช่free-text parser. แสดง DD/MM/YYYY จากDateจริงค่าเดียวกันทั้งtriggerและcalendar. Singleเลือกแล้วปิด; Rangeเลือกช่วง; Birthไม่เลือกอนาคตโดยไม่กำหนดอายุ. Figma state namesเป็นvisual specimens ไม่ใช่React state props."
+    },
+    {
+      "id": "7228:133",
+      "type": "TEXT",
+      "name": "Calendar / keyboard / focus"
+    },
+    {
+      "id": "7228:134",
+      "type": "TEXT",
+      "name": "Calendar content296px/outer320px, padding12; header32, day row40, day button32; day label12/16, weekday14/20. เดือน6สัปดาห์สูงตามแถว. Single/Rangeใช้DayPickerเดิม; Birthเป็นsingleพร้อมfuture-date constraint. Selectedคือพื้นprimaryของวันที่เลือก; focus ringคือกรอบบอกตำแหน่งที่กำลังใช้งาน ทั้งสองเกิดพร้อมกันได้. สี/ความหนาเป็นDS recipe ไม่ใช่ข้อบังคับให้ใช้สีน้ำเงิน. Current keyboard/ref fixและaccessible-name fixยังรออนุมัติ ไม่อ้างว่าkeyboard auditผ่าน."
+    },
+    {
+      "id": "7228:135",
+      "type": "TEXT",
+      "name": "TimePicker API / behaviour"
+    },
+    {
+      "id": "7228:136",
+      "type": "TEXT",
+      "name": "value/defaultValue HH:mm|null; onValueChange; label/description/error/disabled; disabledHours/disabledMinutes; getNow defaultอ่านเวลาของbrowser. ชั่วโมง00–23 เลื่อนในviewport5แถว; นาที00/15/30/45. การเลือกเป็นdraft: OKยืนยัน, Escape/คลิกนอกยกเลิก, Clearส่งnullและปิด. Nowอ่านเวลาจริงขณะกดและปัดลง15นาที เช่น09:37→09:30 แล้วยังกดOKเพื่อยืนยัน. ไม่มีAPI, routing, timezone conversion หรือ realtime interval. Disabled optionsเลือกไม่ได้; Now disabledเมื่อเวลาปัจจุบันที่ปัดลงถูกปิดใช้งาน."
+    },
+    {
+      "id": "7228:137",
+      "type": "TEXT",
+      "name": "Visual and audit limits"
+    },
+    {
+      "id": "7228:138",
+      "type": "TEXT",
+      "name": "Trigger320/max-width100%, สูง40, text16/24, icon20; label/helper/error≥12px. Timepopup192px/options32px; popup radius16pxเป็นtargetที่ยังรอแก้จากcomputed32px. Selected-hour centeringและequal columnsยังรออนุมัติ. Inset-ring recipeปัจจุบันมีouter height Time293px/Date324pxในเดือน5แถว เทียบphysical-border specimens295/326px; ไม่เพิ่มpaddingกลางscaleเพื่อบังคับความสูง และไม่อ้างpixel parityครบ. สีselected primary/วันนอกเดือน/controlsมีcontrast findings; รอคำตัดสินใจว่าจะคงสีและบันทึกข้อค้าง."
+    },
+    {
+      "id": "7228:139",
+      "type": "TEXT",
+      "name": "Usage / source of truth"
+    },
+    {
+      "id": "7228:140",
+      "type": "TEXT",
+      "name": "DateTimePickerเดิมประกอบจากDatePickerและTimePicker แทนnative time input; ค่าเริ่มเวลา09:00คงเดิม. Validationและbusiness rulesเป็นหน้าที่Product. ตัวอย่างด้านล่างเป็นinstancesของFigma componentsจริงสำหรับvisual reference ไม่ใช่หลักฐานruntime interactions. ค่าในตัวอย่างDateจะปรับเฉพาะinstanceในDocsให้ตรงกับเดือนกันยายน2024; main componentsและproperty APIไม่เปลี่ยน."
+    },
+    {
+      "id": "7228:141",
+      "type": "TEXT",
+      "name": "Date specimens — empty / range / birth"
+    },
+    {
+      "id": "7228:142",
+      "type": "FRAME",
+      "name": "Verified Date Picker instances"
+    },
+    {
+      "id": "7228:1378",
+      "type": "TEXT",
+      "name": "Time specimens — empty / open / selected"
+    },
+    {
+      "id": "7228:1379",
+      "type": "FRAME",
+      "name": "Verified Time Picker instances"
+    }
+  ],
+  "texts": [
+    {
+      "id": "7228:129",
+      "text": "Date / Time — implementation draft",
+      "fontSize": 32
+    },
+    {
+      "id": "7228:130",
+      "text": "Draft 26/11/2026 • React/shadcn Base UI + React DayPicker10.0.2\nSource: app/date-time-pickers.tsx, ui/calendar.tsx, app/patterns.tsx\nStorybook: Core/Components/Date Picker, Time Picker, Calendar, Date Time Picker\nทำฟังก์ชันหลักแล้ว แต่ auditยังไม่ผ่าน:19/20related stories. รออนุญาตแก้calendar ref/keyboard, accessible names, popup radius/centering/columns และtestsรอปิดpopup. ไม่ใช่ production-ready หรือ Code Connect publication.",
+      "fontSize": 20
+    },
+    {
+      "id": "7228:131",
+      "text": "DatePicker API / behaviour",
+      "fontSize": 32
+    },
+    {
+      "id": "7228:132",
+      "text": "mode single/range/birth; Date หรือDateRange value/defaultValue/onValueChange; label/ariaLabel/description/error/disabled; minDate/maxDate/disabledDates/defaultMonth.\nใช้ Calendar+Popover+Field เดิม. Triggerเป็นbuttonที่ใช้Input recipe ไม่ใช่free-text parser. แสดง DD/MM/YYYY จากDateจริงค่าเดียวกันทั้งtriggerและcalendar. Singleเลือกแล้วปิด; Rangeเลือกช่วง; Birthไม่เลือกอนาคตโดยไม่กำหนดอายุ. Figma state namesเป็นvisual specimens ไม่ใช่React state props.",
+      "fontSize": 20
+    },
+    {
+      "id": "7228:133",
+      "text": "Calendar / keyboard / focus",
+      "fontSize": 32
+    },
+    {
+      "id": "7228:134",
+      "text": "Calendar content296px/outer320px, padding12; header32, day row40, day button32; day label12/16, weekday14/20. เดือน6สัปดาห์สูงตามแถว. Single/Rangeใช้DayPickerเดิม; Birthเป็นsingleพร้อมfuture-date constraint.\nSelectedคือพื้นprimaryของวันที่เลือก; focus ringคือกรอบบอกตำแหน่งที่กำลังใช้งาน ทั้งสองเกิดพร้อมกันได้. สี/ความหนาเป็นDS recipe ไม่ใช่ข้อบังคับให้ใช้สีน้ำเงิน. Current keyboard/ref fixและaccessible-name fixยังรออนุมัติ ไม่อ้างว่าkeyboard auditผ่าน.",
+      "fontSize": 20
+    },
+    {
+      "id": "7228:135",
+      "text": "TimePicker API / behaviour",
+      "fontSize": 32
+    },
+    {
+      "id": "7228:136",
+      "text": "value/defaultValue HH:mm|null; onValueChange; label/description/error/disabled; disabledHours/disabledMinutes; getNow defaultอ่านเวลาของbrowser. ชั่วโมง00–23 เลื่อนในviewport5แถว; นาที00/15/30/45.\nการเลือกเป็นdraft: OKยืนยัน, Escape/คลิกนอกยกเลิก, Clearส่งnullและปิด. Nowอ่านเวลาจริงขณะกดและปัดลง15นาที เช่น09:37→09:30 แล้วยังกดOKเพื่อยืนยัน. ไม่มีAPI, routing, timezone conversion หรือ realtime interval. Disabled optionsเลือกไม่ได้; Now disabledเมื่อเวลาปัจจุบันที่ปัดลงถูกปิดใช้งาน.",
+      "fontSize": 20
+    },
+    {
+      "id": "7228:137",
+      "text": "Visual and audit limits",
+      "fontSize": 32
+    },
+    {
+      "id": "7228:138",
+      "text": "Trigger320/max-width100%, สูง40, text16/24, icon20; label/helper/error≥12px. Timepopup192px/options32px; popup radius16pxเป็นtargetที่ยังรอแก้จากcomputed32px. Selected-hour centeringและequal columnsยังรออนุมัติ.\nInset-ring recipeปัจจุบันมีouter height Time293px/Date324pxในเดือน5แถว เทียบphysical-border specimens295/326px; ไม่เพิ่มpaddingกลางscaleเพื่อบังคับความสูง และไม่อ้างpixel parityครบ. สีselected primary/วันนอกเดือน/controlsมีcontrast findings; รอคำตัดสินใจว่าจะคงสีและบันทึกข้อค้าง.",
+      "fontSize": 20
+    },
+    {
+      "id": "7228:139",
+      "text": "Usage / source of truth",
+      "fontSize": 32
+    },
+    {
+      "id": "7228:140",
+      "text": "DateTimePickerเดิมประกอบจากDatePickerและTimePicker แทนnative time input; ค่าเริ่มเวลา09:00คงเดิม. Validationและbusiness rulesเป็นหน้าที่Product.\nตัวอย่างด้านล่างเป็นinstancesของFigma componentsจริงสำหรับvisual reference ไม่ใช่หลักฐานruntime interactions. ค่าในตัวอย่างDateจะปรับเฉพาะinstanceในDocsให้ตรงกับเดือนกันยายน2024; main componentsและproperty APIไม่เปลี่ยน.",
+      "fontSize": 20
+    },
+    {
+      "id": "7228:141",
+      "text": "Date specimens — empty / range / birth",
+      "fontSize": 32
+    },
+    {
+      "id": "7228:1378",
+      "text": "Time specimens — empty / open / selected",
+      "fontSize": 32
+    }
+  ],
+  "specimens": [
+    {
+      "id": "7228:143",
+      "name": "Date Picker",
+      "mainId": "7204:61102"
+    },
+    {
+      "id": "7228:161",
+      "name": "Date Picker",
+      "mainId": "7204:61108"
+    },
+    {
+      "id": "7228:807",
+      "name": "Date Picker",
+      "mainId": "7204:61112"
+    },
+    {
+      "id": "7228:1380",
+      "name": "crv-time-picker",
+      "mainId": "7204:61365"
+    },
+    {
+      "id": "7228:1402",
+      "name": "crv-time-picker",
+      "mainId": "7204:61362"
+    },
+    {
+      "id": "7228:1663",
+      "name": "crv-time-picker",
+      "mainId": "7204:61360"
+    }
+  ]
+}

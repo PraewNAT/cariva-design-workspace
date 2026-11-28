@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
 import { Toggle } from "./toggle";
 const meta = {
-  title: "Core/Components/Toggle",
+  id: "core-components-toggle", title: "Design Systems/Core/Components/Toggle",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

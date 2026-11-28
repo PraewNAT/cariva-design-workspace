@@ -19,7 +19,7 @@ import {
 } from "./table";
 
 const meta = {
-  title: "Core/Components/Table",
+  id: "core-components-table", title: "Design Systems/Core/Components/Table",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

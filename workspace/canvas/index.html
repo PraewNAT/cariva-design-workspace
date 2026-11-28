@@ -32,6 +32,8 @@
   .frame.sel .box { box-shadow: 0 0 0 2px var(--accent); }
   .frame iframe { pointer-events: none; width: 100%; height: 100%; border: 0; display: block; }
   .frame.mobile iframe { pointer-events: auto; }
+  /* Still image of the screen (snapshots/<board>/). Double-click opens the live screen in Preview. */
+  .frame .box img { width: 100%; height: 100%; display: block; pointer-events: none; user-select: none; }
   .dragging .frame iframe { pointer-events: none; }
   .grip { position: absolute; right: -6px; bottom: -6px; width: 14px; height: 14px; background: var(--accent);
     border-radius: 3px; cursor: nwse-resize; opacity: 0; }
@@ -105,6 +107,11 @@ let pageId = params.get('page');
 const pageSelections = new Map();
 const MAP = 'map';
 let showLinks = true;
+// Still images of each frame, from `npm run canvas:snapshots`. Frames without one fall back to the live screen.
+let shots = null;
+const liveFrames = new Set();
+let snapshotBase = './snapshots/';
+const shotFor = f => liveFrames.has(f.id) ? null : shots?.frames?.[f.id];
 // Show the primary viewport and Mobile together; users can hide Mobile when needed.
 let showMobile = true;
 // The flow map stacks every flow page as one row, using each page's own layout, so links can cross flows.
@@ -299,6 +306,16 @@ function drawLinks(frames) {
     const sourceFrame = frames.find(f => f.id === link.from);
     const iframe = [...world.querySelectorAll('.frame')].find(el => el.dataset.id === link.from)?.querySelector('iframe');
     let anchored = false;
+    const stored = link.sourceLabel && !iframe && shots?.frames?.[link.from]?.controls?.[link.sourceLabel.replace(/\s+/g, ' ').trim()];
+    if (stored) {
+      // still image: the snapshot script recorded where the button is
+      const [left, top, width, height] = stored;
+      const start = [sourceFrame.x + left + width, sourceFrame.y + top + height / 2], exitX = start[0] + 16, first = points[0];
+      points.unshift(start, [exitX, start[1]], [exitX, first[1]]);
+      const dot = document.createElementNS(NS, 'circle');
+      dot.setAttribute('cx', start[0]); dot.setAttribute('cy', start[1]); dot.setAttribute('r', '6'); dot.setAttribute('fill', '#0f70e6'); svg.appendChild(dot);
+      anchored = true;
+    }
     if (link.sourceLabel && iframe) {
       try {
         const controls = [...iframe.contentDocument.querySelectorAll('button, [role="button"]')];
@@ -394,13 +411,24 @@ function render() {
     el.dataset.id = f.id;
     el.className = 'frame' + (/ · Mobile$/.test(f.title) ? ' mobile' : '') + (f.id === sel ? ' sel' : '');
     el.style.cssText = `left:${f.x}px;top:${f.y}px;width:${f.w}px;height:${f.h}px`;
-    el.innerHTML = `<div class="title"><span role="button" tabindex="0" aria-label="เลือก ${f.title}">${f.title}</span><button title="reload">↻</button><button title="ลบ">✕</button></div>
-      <div class="box"><iframe loading="lazy" title="${f.title}" tabindex="-1" src="${storyUrl(f.story, true)}"></iframe></div>
+    const shot = shotFor(f);
+    const screen = shot
+      // no loading="lazy": the browser measures distance before the board is scaled, so far frames would never load
+      ? `<img decoding="async" draggable="false" alt="${f.title}" src="${snapshotBase}${shot.file}?v=${shot.pixelHash}">`
+      : `<iframe loading="lazy" title="${f.title}" tabindex="-1" src="${storyUrl(f.story, true)}"></iframe>`;
+    const liveTitle = shot ? 'แสดงจอจริงแทนภาพ (หนักกว่า)' : shots?.frames?.[f.id] ? 'กลับไปแสดงภาพนิ่ง' : 'โหลดจอใหม่';
+    el.innerHTML = `<div class="title"><span role="button" tabindex="0" aria-label="เลือก ${f.title}">${f.title}</span><button title="${liveTitle}">${shot ? 'จอจริง' : shots?.frames?.[f.id] ? 'ภาพ' : '↻'}</button><button title="ลบ">✕</button></div>
+      <div class="box">${screen}</div>
       <div class="grip"></div>`;
     const [reload, del] = el.querySelectorAll('.title button');
-    bindPanelShortcut(el.querySelector('iframe'));
-    watchFrame(el.querySelector('iframe'));
-    reload.onclick = () => { const i = el.querySelector('iframe'); i.src = i.src; };
+    const iframe = el.querySelector('iframe');
+    if (iframe) { bindPanelShortcut(iframe); watchFrame(iframe); }
+    reload.onclick = () => {
+      if (shots?.frames?.[f.id]) { liveFrames.has(f.id) ? liveFrames.delete(f.id) : liveFrames.add(f.id); render(); }
+      else iframe.src = iframe.src;
+    };
+    // Double-click a screen to try it: opens the selected case in Preview, where buttons work.
+    el.querySelector('.box').ondblclick = () => { selectCase(f.id); mode = 'preview'; updateMode(); };
     del.onclick = () => { doc.frames = doc.frames.filter((x) => x !== f); render(); save(); };
     el.querySelector('.title span').onpointerdown = (e) => startDrag(e, f, el, 'move');
     el.querySelector('.title span').onclick = () => selectCase(f.id);
@@ -483,6 +511,15 @@ $('#add').onclick = () => {
   // Inside Storybook the board is read-only: a typed-in frame would vanish on reload, so the add controls are hidden.
   if (!onSync) { $('#story').hidden = true; $('#add').hidden = true; }
   if (!onSync) { doc.storybook = ''; $('#status').textContent = 'Cariva Canvas · ดูอย่างเดียว (แก้เลย์เอาต์ใน sync/canvas/' + FRAMES + '.json)'; }
+  snapshotBase = (onSync ? '/canvas/snapshots/' : './snapshots/') + FRAMES + '/';
+  try {
+    const res = await fetch(snapshotBase + 'manifest.json');
+    if (res.ok) shots = await res.json();
+  } catch {}
+  if (shots) {
+    const taken = new Date(shots.takenAt).toLocaleString('th-TH', { dateStyle: 'medium', timeStyle: 'short' });
+    $('#status').textContent += ` · จอเป็นภาพนิ่ง ถ่ายเมื่อ ${taken} · ดับเบิลคลิกจอเพื่อลองกด`;
+  }
   try {
     const idx = await (await fetch(new URL('index.json', doc.storybook ? doc.storybook + '/' : new URL('../', location.href)))).json();
     // Resolve renamed catalog entries against the live index, never render missing stories.

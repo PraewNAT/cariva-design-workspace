@@ -10,7 +10,7 @@ import {
   SelectValue,
 } from "./select";
 const meta = {
-  title: "Core/Components/Dropdown",
+  id: "core-components-dropdown", title: "Design Systems/Core/Components/Dropdown",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

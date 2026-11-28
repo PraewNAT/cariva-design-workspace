@@ -4,7 +4,7 @@ import { ButtonMic } from "./button-mic";
 
 const label = "Default - MacBook Pro Microphone (Built-in)";
 const meta = {
-  title: "Core/Components/Button Mic",
+  id: "core-components-button-mic", title: "Design Systems/Core/Components/Button Mic",
   component: ButtonMic,
   tags: ["autodocs"],
   decorators: [

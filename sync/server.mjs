@@ -54,6 +54,13 @@ http
         return send(res, 200, fs.readFileSync(path.join(ROOT, 'canvas', 'index.html'), 'utf8'), 'text/html; charset=utf-8');
       }
       if (parts[1] === 'frames' && req.method === 'GET') return send(res, 200, fs.readFileSync(frames, 'utf8'));
+      // Still images of the frames (npm run canvas:snapshots): /canvas/snapshots/<board>/<file>
+      if (parts[1] === 'snapshots' && req.method === 'GET' && /^[A-Za-z0-9_.-]+$/.test(parts[2] || '') && /^[A-Za-z0-9_-]+\.(webp|json)$/.test(parts[3] || '')) {
+        const file = path.join(ROOT, 'canvas', 'snapshots', parts[2], parts[3]);
+        if (!fs.existsSync(file)) return send(res, 404, { error: 'no snapshot' });
+        res.writeHead(200, { 'content-type': parts[3].endsWith('.json') ? 'application/json' : 'image/webp' });
+        return res.end(fs.readFileSync(file));
+      }
       if (parts[1] === 'frames' && req.method === 'POST') {
         let body = '';
         req.on('data', (c) => (body += c));
