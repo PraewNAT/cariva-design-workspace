@@ -1,0 +1,316 @@
+{
+  "board": "frames.mock-hosxp",
+  "scale": 1,
+  "sourceHash": "60f64516ea408d4c",
+  "takenAt": "2026-11-28T11:53:38.358Z",
+  "frames": {
+    "mock-hosxp-home": {
+      "file": "mock-hosxp-home.webp",
+      "story": "products-mock-hosxp-prototypes-home--ready",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "2399696c8f8479f8",
+      "takenAt": "2026-11-28T11:14:33.893Z",
+      "controls": {
+        "Start Record": [
+          1133,
+          108,
+          115,
+          32
+        ]
+      }
+    },
+    "hosxp-mobile": {
+      "file": "hosxp-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--ready",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "a707c45752d153ea",
+      "takenAt": "2026-11-28T11:53:11.033Z",
+      "controls": {}
+    },
+    "hosxp-recording": {
+      "file": "hosxp-recording.webp",
+      "story": "products-mock-hosxp-prototypes-home--recording",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "23d2a17632da8fed",
+      "takenAt": "2026-11-28T11:14:36.441Z",
+      "controls": {
+        "หยุดบันทึก": [
+          1066,
+          436,
+          48,
+          48
+        ],
+        "พักบันทึก": [
+          1126,
+          442,
+          36,
+          36
+        ]
+      }
+    },
+    "hosxp-mobile-recording": {
+      "file": "hosxp-mobile-recording.webp",
+      "story": "products-mock-hosxp-prototypes-home--recording",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "3cbf27e971b28708",
+      "takenAt": "2026-11-28T11:14:37.657Z",
+      "controls": {}
+    },
+    "hosxp-paused": {
+      "file": "hosxp-paused.webp",
+      "story": "products-mock-hosxp-prototypes-home--paused",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "458ed3f480a6cf2d",
+      "takenAt": "2026-11-28T11:10:15.222Z",
+      "controls": {
+        "ลบเสียงบันทึก": [
+          1018,
+          442,
+          36,
+          36
+        ],
+        "หยุดบันทึก": [
+          1066,
+          436,
+          48,
+          48
+        ],
+        "บันทึกต่อ": [
+          1126,
+          442,
+          36,
+          36
+        ]
+      }
+    },
+    "hosxp-paused-mobile": {
+      "file": "hosxp-paused-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--paused",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "40dc0e08ee7bbae4",
+      "takenAt": "2026-11-28T11:10:16.443Z",
+      "controls": {}
+    },
+    "hosxp-stopped": {
+      "file": "hosxp-stopped.webp",
+      "story": "products-mock-hosxp-prototypes-home--stopped",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "d549d24171ec23cc",
+      "takenAt": "2026-11-28T11:14:41.331Z",
+      "controls": {
+        "Transcribe": [
+          1114,
+          108,
+          102,
+          32
+        ],
+        "เล่นเสียง": [
+          1066,
+          454,
+          48,
+          48
+        ]
+      }
+    },
+    "hosxp-stopped-mobile": {
+      "file": "hosxp-stopped-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--stopped",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "81d07938de31e0cb",
+      "takenAt": "2026-11-28T11:10:18.973Z",
+      "controls": {}
+    },
+    "hosxp-playback": {
+      "file": "hosxp-playback.webp",
+      "story": "products-mock-hosxp-prototypes-home--playback",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "8b957cb4c7083f05",
+      "takenAt": "2026-11-28T11:14:43.824Z",
+      "controls": {
+        "พักการเล่น": [
+          1066,
+          454,
+          48,
+          48
+        ]
+      }
+    },
+    "hosxp-playback-mobile": {
+      "file": "hosxp-playback-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--playback",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "7514562ca6a127cd",
+      "takenAt": "2026-11-28T11:10:21.523Z",
+      "controls": {}
+    },
+    "hosxp-generating": {
+      "file": "hosxp-generating.webp",
+      "story": "products-mock-hosxp-prototypes-home--generating",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "dadbae42cce3ab7f",
+      "takenAt": "2026-11-28T11:14:46.280Z",
+      "controls": {}
+    },
+    "hosxp-generating-mobile": {
+      "file": "hosxp-generating-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--generating",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "334edffaad92b812",
+      "takenAt": "2026-11-28T11:10:24.021Z",
+      "controls": {}
+    },
+    "hosxp-result": {
+      "file": "hosxp-result.webp",
+      "story": "products-mock-hosxp-prototypes-home--note-ready",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "8feaf7a7689005aa",
+      "takenAt": "2026-11-28T11:10:25.315Z",
+      "controls": {
+        "Save to HIS": [
+          1140,
+          108,
+          108,
+          32
+        ],
+        "Good": [
+          561,
+          748,
+          38,
+          16
+        ]
+      }
+    },
+    "hosxp-result-mobile": {
+      "file": "hosxp-result-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--note-ready",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "1a3bc15238591817",
+      "takenAt": "2026-11-28T11:10:26.518Z",
+      "controls": {}
+    },
+    "hosxp-saving": {
+      "file": "hosxp-saving.webp",
+      "story": "products-mock-hosxp-prototypes-home--saving",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "9a9a7193e6acb0c6",
+      "takenAt": "2026-11-28T11:14:51.038Z",
+      "controls": {}
+    },
+    "hosxp-saving-mobile": {
+      "file": "hosxp-saving-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--saving",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "2d7e758b929d1cd9",
+      "takenAt": "2026-11-28T11:14:52.183Z",
+      "controls": {}
+    },
+    "hosxp-saved": {
+      "file": "hosxp-saved.webp",
+      "story": "products-mock-hosxp-prototypes-home--saved",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "f49992e2808c6015",
+      "takenAt": "2026-11-28T11:10:30.101Z",
+      "controls": {}
+    },
+    "hosxp-saved-mobile": {
+      "file": "hosxp-saved-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--saved",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "7946c40bb7f176cc",
+      "takenAt": "2026-11-28T11:10:31.259Z",
+      "controls": {}
+    },
+    "hosxp-closing": {
+      "file": "hosxp-closing.webp",
+      "story": "products-mock-hosxp-prototypes-home--closing",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "d7c568917d7b1a40",
+      "takenAt": "2026-11-28T11:14:55.653Z",
+      "controls": {}
+    },
+    "hosxp-closing-mobile": {
+      "file": "hosxp-closing-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--closing",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "a0c3ab2e549e8692",
+      "takenAt": "2026-11-28T11:14:56.806Z",
+      "controls": {}
+    },
+    "hosxp-feedback": {
+      "file": "hosxp-feedback.webp",
+      "story": "products-mock-hosxp-prototypes-home--feedback-form",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "01b4547dcc0db5d2",
+      "takenAt": "2026-11-28T11:10:34.945Z",
+      "controls": {
+        "Not now": [
+          993,
+          719,
+          93,
+          40
+        ],
+        "Send feedback": [
+          1095,
+          719,
+          144,
+          40
+        ]
+      }
+    },
+    "hosxp-feedback-mobile": {
+      "file": "hosxp-feedback-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--feedback-form",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "5d74f944cf175e4d",
+      "takenAt": "2026-11-28T11:10:36.177Z",
+      "controls": {}
+    },
+    "hosxp-feedback-sent": {
+      "file": "hosxp-feedback-sent.webp",
+      "story": "products-mock-hosxp-prototypes-home--feedback-sent",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "3203095128b0dc5e",
+      "takenAt": "2026-11-28T11:10:37.835Z",
+      "controls": {
+        "Save to HIS": [
+          1140,
+          108,
+          108,
+          32
+        ]
+      }
+    },
+    "hosxp-feedback-sent-mobile": {
+      "file": "hosxp-feedback-sent-mobile.webp",
+      "story": "products-mock-hosxp-prototypes-home--feedback-sent",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "517bf8502b58cd46",
+      "takenAt": "2026-11-28T11:10:38.970Z",
+      "controls": {}
+    }
+  }
+}

@@ -1,3 +1,5 @@
+> Update 2026-11-28: external OpenAI `design-qa` is installed as a pinned historical skill for agent-run Code–Design screenshot comparison. See [integration](rules/design-qa-integration.md). This does not implement the planned automated parity/sync system.
+
 > Workspace organization adopted 2026-11-27: Cariva Design Workspace now uses `design-system/` for DS, `products/<product-id>/prototypes/<prototype-id>/` for Product prototypes, and `workspace/` for tools. See [workspace structure](rules/workspace-structure.md) and [prototype index](products/README.md). `shadcn/` and `sync/canvas/` remain compatibility links. This records implemented folder organization, not completion of the future board/playground/parity capabilities below.
 
 # Plan to Build a Design System from Code to Figma

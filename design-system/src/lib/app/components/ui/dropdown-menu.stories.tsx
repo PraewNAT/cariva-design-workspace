@@ -10,7 +10,7 @@ import {
   DropdownMenuTrigger,
 } from "./dropdown-menu";
 const meta = {
-  title: "Core/Components/Dropdown Menu",
+  id: "core-components-dropdown-menu", title: "Design Systems/Core/Components/Dropdown Menu",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

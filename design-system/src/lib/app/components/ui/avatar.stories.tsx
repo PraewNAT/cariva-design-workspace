@@ -34,7 +34,7 @@ function Sample({ size = "default", content = "text", badge = false }: { size?: 
 }
 
 const meta = {
-  title: "Core/Components/Avatar",
+  id: "core-components-avatar", title: "Design Systems/Core/Components/Avatar",
   component: Avatar,
   tags: ["autodocs"],
   args: { size: "default" },

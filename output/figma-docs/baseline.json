@@ -1,0 +1,1930 @@
+{
+  "docs": [
+    {
+      "id": "4648:15632",
+      "name": "📄 Avatar Doc (Template)",
+      "page": "4315:9628",
+      "texts": [
+        {
+          "id": "4648:15902",
+          "text": "crv-avatar"
+        },
+        {
+          "id": "4648:15903",
+          "text": "แสดง profile image, initials, หรือ icon ของผู้ใช้ในรูปทรงกลม — รองรับ online badge และการจัดกลุ่ม avatar หลายคน"
+        },
+        {
+          "id": "4648:15913",
+          "text": "Variants"
+        },
+        {
+          "id": "4648:15915",
+          "text": "Availability:"
+        },
+        {
+          "id": "4648:15920",
+          "text": "crv-avatar\n• variant=circular, content={image|text|icon}, size={xSmall|small|medium|large}, badge={false|true}\n• initials (text) — ข้อความย่อชื่อ 2 ตัว เช่น \"OP\"\n\ncrv-avatar-group\n• size={xSmall|small|medium|large}, max={2|3|4|5}"
+        },
+        {
+          "id": "4648:15929",
+          "text": "Sizes & Token Usage"
+        },
+        {
+          "id": "4648:15931",
+          "text": "Availability:"
+        },
+        {
+          "id": "4648:15936",
+          "text": "Sizes\n• large — 40×40px · icon 24px (icon/size/6), padding 8px\n• medium — 32×32px · icon 20px (icon/size/5), padding 6px\n• small — 24×24px · icon 16px (icon/size/4), padding 4px\n• xSmall — 20×20px · icon 12px (icon/size/3), padding 4px (content=icon) / 2px (content=text)\n• content=icon ใช้ขนาด icon, padding และ layer structure (min-width › person) เดียวกันทั้ง badge=false และ badge=true — badge แค่ซ้อนทับที่มุมขวาล่าง ไม่ทำให้ icon ใหญ่ขึ้น\n\nInitials (content=text)\n• large — typography/label/medium (14px)\n• medium — typography/label/small (12px)\n• small / xSmall — typography/label/xsmall (10px)\n\nToken Usage\n• Border → color/on-surface/default\n• Badge (online) → color/status/success/on-surface/default\n• Icon (content=icon) → color/content/secondary\n• Icon size → icon/size/3–6 (ตาม size)\n• Border radius → radius/full\n• Badge gap → spacing/md (12px)\n• Padding → spacing/xs (4px) · spacing/2xs (2px, xSmall content=text) · spacing/sm (8px, large)"
+        },
+        {
+          "id": "4648:15941",
+          "text": "Do:"
+        },
+        {
+          "id": "4648:15942",
+          "text": "• ใช้ content=image เมื่อมีรูป profile จริง — ให้ความรู้สึก personal มากที่สุด\n• ใช้ content=text + initials 2 ตัวอักษร เมื่อไม่มีรูป เช่น \"OP\", \"JD\"\n• ใช้ content=icon เป็น fallback เมื่อไม่มีทั้งรูปและชื่อ\n• ใช้ badge=true เฉพาะเมื่อต้องการสื่อสถานะ online จริงๆ\n• ใช้ crv-avatar-group เมื่อต้องแสดงกลุ่มผู้ร่วมงาน"
+        },
+        {
+          "id": "4648:15946",
+          "text": "Don’t:"
+        },
+        {
+          "id": "4648:15947",
+          "text": "• ไม่ควรใช้ badge เพื่อแสดง notification count — ใช้ crv-badge แทน\n• ไม่ควรใช้ initials มากกว่า 2 ตัวอักษร\n• ไม่ควรสร้าง shape ใหม่นอกจาก circular\n• ไม่ควรใช้ crv-avatar-group โดยไม่มี overflow label เมื่อมี avatar เกิน max"
+        },
+        {
+          "id": "4648:15956",
+          "text": "🔍 Needs Designer Review"
+        },
+        {
+          "id": "4648:15957",
+          "text": "Badge state เพิ่มเติม (offline, busy, away) — ยังไม่มี รอ decision ก่อน"
+        }
+      ],
+      "small": []
+    },
+    {
+      "id": "4537:146774",
+      "name": "📄 Autocomplete Doc",
+      "page": "4453:12569",
+      "texts": [
+        {
+          "id": "4537:146776",
+          "text": "Autocomplete"
+        },
+        {
+          "id": "4537:146777",
+          "text": "combobox — กรองตัวเลือกจากการพิมพ์ สำหรับรายการที่มีจำนวนมาก"
+        },
+        {
+          "id": "4537:146781",
+          "text": "combobox"
+        },
+        {
+          "id": "4537:146782",
+          "text": "Input field ที่กรองตัวเลือกจากการพิมพ์"
+        },
+        {
+          "id": "4537:146783",
+          "text": " "
+        },
+        {
+          "id": "4537:146784",
+          "text": "state: default | hover | focused | filled"
+        },
+        {
+          "id": "4537:146785",
+          "text": "disabled: true | false"
+        },
+        {
+          "id": "4537:146786",
+          "text": "error: true | false"
+        },
+        {
+          "id": "4537:146787",
+          "text": "size: small | medium"
+        },
+        {
+          "id": "4537:146788",
+          "text": " "
+        },
+        {
+          "id": "4537:146789",
+          "text": "Token:"
+        },
+        {
+          "id": "4537:146790",
+          "text": "• Border → color/border/{default|strong|system|error|disabled}"
+        },
+        {
+          "id": "4537:146791",
+          "text": "• BG → color/on-surface/default"
+        },
+        {
+          "id": "4537:146792",
+          "text": "• Radius → Product Style / radius/input"
+        },
+        {
+          "id": "4537:146793",
+          "text": "• Dropdown list → ใช้ crv-menu-item"
+        },
+        {
+          "id": "4537:146835",
+          "text": "ควรทำ"
+        },
+        {
+          "id": "4537:146836",
+          "text": "• ใช้เมื่อรายการตัวเลือกมีจำนวนมาก เช่น รายชื่อโรงพยาบาล จังหวัด ICD code"
+        },
+        {
+          "id": "4537:146837",
+          "text": "• ใช้เมื่อผู้ใช้พิมพ์เพื่อกรองตัวเลือก"
+        },
+        {
+          "id": "4537:146838",
+          "text": "• แสดง error=true พร้อม error message เมื่อค่าที่กรอกไม่ตรงกับตัวเลือก"
+        },
+        {
+          "id": "4537:146839",
+          "text": "• แสดง feedback เมื่อค้นหาแล้วไม่พบผลลัพธ์"
+        },
+        {
+          "id": "4537:146841",
+          "text": "Don't:"
+        },
+        {
+          "id": "4537:146842",
+          "text": "• ไม่ควรใช้แทน Dropdown เมื่อรายการมีน้อย — ใช้ crv-dropdown แทน"
+        },
+        {
+          "id": "4537:146843",
+          "text": "• ไม่ควรใช้กับ free-text ที่ไม่มี option ชัดเจน — ใช้ input แทน"
+        },
+        {
+          "id": "4537:146844",
+          "text": "• ไม่ควรปล่อยให้กรอกค่าใดก็ได้โดยไม่ validate กับ option"
+        },
+        {
+          "id": "4537:146845",
+          "text": "• ไม่ควรแสดง option มากเกินไปโดยไม่มีการกรองเริ่มต้น"
+        }
+      ],
+      "small": []
+    },
+    {
+      "id": "4716:57628",
+      "name": "Documentation Card",
+      "page": "4518:82928",
+      "texts": [
+        {
+          "id": "4716:57834",
+          "text": "crv-badge"
+        },
+        {
+          "id": "4716:57835",
+          "text": "Overlay indicator วางทับบน icon หรือ avatar เพื่อแสดง notification count หรือ status"
+        },
+        {
+          "id": "4716:57845",
+          "text": "variant=dot"
+        },
+        {
+          "id": "4716:57847",
+          "text": "Availability:"
+        },
+        {
+          "id": "4716:57852",
+          "text": "จุดสี 8×8px — บอกว่ามีของใหม่ ไม่แสดงตัวเลข\n\ncolor: primary | error | success | warning | info | default\n\nFill tokens:\n• primary → color/brand/primary/on-surface/default\n• error → color/status/error/on-surface/default\n• success → color/status/success/on-surface/default\n• warning → color/status/warning/on-surface/default\n• info → color/status/info/on-surface/default\n• default → color/on-surface/sunken\n\nRadius: radius/full"
+        },
+        {
+          "id": "4716:57861",
+          "text": "variant=standard"
+        },
+        {
+          "id": "4716:57863",
+          "text": "Availability:"
+        },
+        {
+          "id": "4716:57868",
+          "text": "วงกลม 20×20px พร้อมตัวเลข\n\nProperties: badgeContent (text, default \"1\")\ncolor: primary | error | success | warning | info | default\n\nTypography: typography/label/small\nText fill: color/content/inverse\nRadius: radius/full\n\nMUI: MuiBadge variant=\"standard\""
+        },
+        {
+          "id": "4716:57888",
+          "text": "Token Usage"
+        },
+        {
+          "id": "4716:57890",
+          "text": "Availability:"
+        },
+        {
+          "id": "4716:57895",
+          "text": "Fill: color/brand|status/*/on-surface/default\nText: color/content/inverse\nTypography: typography/label/small\nRadius: radius/full\nMUI: MuiBadge"
+        },
+        {
+          "id": "4716:57873",
+          "text": "Do:"
+        },
+        {
+          "id": "4716:57874",
+          "text": "• ใช้ variant=dot เมื่อต้องการแจ้งว่ามีการอัปเดต/notification ใหม่ โดยไม่จำเป็นต้องแสดงจำนวน\n\n• ใช้ variant=standard เมื่อต้องการแสดงจำนวน เช่น unread message, cart items\n\n• วาง badge ทับบน icon หรือ avatar เสมอ\n\n• เลือก color ให้สื่อ context เช่น error สำหรับ alert, primary สำหรับ notification ทั่วไป"
+        },
+        {
+          "id": "4716:57878",
+          "text": "Don’t:"
+        },
+        {
+          "id": "4716:57879",
+          "text": "• อย่าใช้ crv-badge แทน crv-tag — badge ไว้ overlay, tag ไว้แสดง label แบบ standalone\n\n• อย่าแสดงตัวเลขมากกว่า 2-3 หลักโดยไม่ truncate เช่น ควรแสดง \"99+\" แทน \"999\""
+        }
+      ],
+      "small": []
+    },
+    {
+      "id": "4716:45214",
+      "name": "Documentation Card",
+      "page": "4481:19038",
+      "texts": [
+        {
+          "id": "4716:45893",
+          "text": "Bottom Sheet"
+        },
+        {
+          "id": "4716:45894",
+          "text": "Sheet ที่ slide ขึ้นจากด้านล่างหน้าจอ สำหรับ task ที่ไม่ต้อง navigate ออกจากหน้าหลัก"
+        },
+        {
+          "id": "4716:45904",
+          "text": "Panel/Header"
+        },
+        {
+          "id": "4716:45906",
+          "text": "Availability:"
+        },
+        {
+          "id": "4716:45911",
+          "text": "Component set สำหรับ header ของ Bottom Sheet\n\nVariant: type = Default | Search\nProperties: showTopColor (boolean), showIcon (boolean), Icon (instance swap)\n\ntype=Default — แสดงเฉพาะ title + close button (ความสูง 76px)\ntype=Search — มี input สำหรับ search (ความสูง 136px)"
+        },
+        {
+          "id": "4716:45920",
+          "text": "Panel/Content/Search symptom"
+        },
+        {
+          "id": "4716:45922",
+          "text": "Availability:"
+        },
+        {
+          "id": "4716:45927",
+          "text": "Component set สำหรับ content ของ Bottom Sheet ที่มี single choice selection\n\nVariant: type = single choice, state = default | selected\nProperties: showKeyboard (boolean), showScrollBar (boolean), contentSlot (slot)\n\nstate=default — แสดง content + button bar\nstate=selected — แสดง content + keyboard + button bar"
+        },
+        {
+          "id": "4716:45936",
+          "text": "Token Usage"
+        },
+        {
+          "id": "4716:45938",
+          "text": "Availability:"
+        },
+        {
+          "id": "4716:45943",
+          "text": "Color:\n• Header text → color/content/primary\n• text button → color/brand/primary/content/default\n\nTypography:\n• Header → typography/heading/medium\n• text button → typography/label/large\n\nSpacing:\n• header gap → spacing/sm\n• close button padding → spacing/sm\n• button bar padding → spacing/sm / spacing/lg\n\nCorner Radius:\n• TL/TR = 24px (raw — Needs designer review)"
+        },
+        {
+          "id": "4716:45948",
+          "text": "Do:"
+        },
+        {
+          "id": "4716:45949",
+          "text": "• ใช้ Bottom Sheet สำหรับ task ที่ต้องการ context จาก screen หลัก เช่น เลือก option หรือกรอกข้อมูลสั้นๆ โดยไม่ต้อง navigate ออกจากหน้า\n\n• ใส่ action button (button) ไว้ใน bottom navigation เสมอเพื่อให้ user confirm หรือ cancel"
+        },
+        {
+          "id": "4716:45953",
+          "text": "Don’t:"
+        },
+        {
+          "id": "4716:45954",
+          "text": "• อย่าซ้อน Bottom Sheet หลายชั้น"
+        }
+      ],
+      "small": [
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3381;352:3090",
+          "text": "1",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3382;352:3090",
+          "text": "2",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3383;352:3090",
+          "text": "3",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3384;352:3090",
+          "text": "4",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3385;352:3090",
+          "text": "5",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3386;352:3090",
+          "text": "6",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3387;352:3090",
+          "text": "7",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3388;352:3090",
+          "text": "8",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3389;352:3090",
+          "text": "9",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3390;352:3090",
+          "text": "0",
+          "size": 10
+        },
+        {
+          "id": "I4716:46098;4497:56563;4497:56195;352:744;352:3406;352:3090",
+          "text": " ",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3381;352:3090",
+          "text": "1",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3382;352:3090",
+          "text": "2",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3383;352:3090",
+          "text": "3",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3384;352:3090",
+          "text": "4",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3385;352:3090",
+          "text": "5",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3386;352:3090",
+          "text": "6",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3387;352:3090",
+          "text": "7",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3388;352:3090",
+          "text": "8",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3389;352:3090",
+          "text": "9",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3390;352:3090",
+          "text": "0",
+          "size": 10
+        },
+        {
+          "id": "I4716:46282;4497:56840;4497:56195;352:744;352:3406;352:3090",
+          "text": " ",
+          "size": 10
+        }
+      ]
+    },
+    {
+      "id": "4713:2014",
+      "name": "📄 Card Doc",
+      "page": "4536:123342",
+      "texts": [
+        {
+          "id": "4713:2190",
+          "text": "card-horizontal"
+        },
+        {
+          "id": "4713:2192",
+          "text": "Availability:"
+        },
+        {
+          "id": "4713:2197",
+          "text": "type: imgAbsolute | default-right | default-left\n\nProperties: slot (image), ShowImg, showDescription, showTopMessage, showTag\n\nRadius: radius/16"
+        },
+        {
+          "id": "4713:2278",
+          "text": "card-vertical"
+        },
+        {
+          "id": "4713:2280",
+          "text": "Availability:"
+        },
+        {
+          "id": "4713:2285",
+          "text": "button: 1 | 2\n\nProperties: slot (image), showImg, showButton, showTag\n\nRadius: radius/16"
+        },
+        {
+          "id": "4713:2364",
+          "text": "card-small-horizontal"
+        },
+        {
+          "id": "4713:2366",
+          "text": "Availability:"
+        },
+        {
+          "id": "4713:2371",
+          "text": "สำหรับ list หรือพื้นที่แคบ\n\nProperties: leftSlot, rightSlot, showLeftSlot, showRightSlot, showDescription, showTag\n\nRadius: radius/12 (card), radius/8 (slots)"
+        },
+        {
+          "id": "4713:2454",
+          "text": "Do:"
+        },
+        {
+          "id": "4713:2455",
+          "text": "• ใช้ card-vertical เมื่อต้องการเน้น image และมี action\n• ใช้ card-horizontal เมื่อ content และ image สำคัญเท่ากัน\n• ใช้ card-small-horizontal ใน list หรือพื้นที่แคบ\n• ใส่ image slot ได้ทั้ง avatar, graphic, icon, หรือ image"
+        },
+        {
+          "id": "4713:2459",
+          "text": "Don’t:"
+        },
+        {
+          "id": "4713:2460",
+          "text": "• อย่าใส่ action มากเกินไปใน card เดียว\n• อย่าใช้ card แทน table เมื่อต้องการเปรียบเทียบข้อมูล\n• อย่าปล่อย image slot ว่างโดยไม่ปิด showLeftSlot / imageSlot"
+        }
+      ],
+      "small": []
+    }
+  ],
+  "sets": [
+    {
+      "id": "4315:10055",
+      "name": "crv-avatar",
+      "desc": 0,
+      "properties": {
+        "initials#4315:20": {
+          "type": "TEXT",
+          "defaultValue": "OP"
+        },
+        "variant": {
+          "type": "VARIANT",
+          "defaultValue": "circular",
+          "variantOptions": [
+            "circular"
+          ]
+        },
+        "content": {
+          "type": "VARIANT",
+          "defaultValue": "text",
+          "variantOptions": [
+            "image",
+            "text",
+            "icon"
+          ]
+        },
+        "size": {
+          "type": "VARIANT",
+          "defaultValue": "large",
+          "variantOptions": [
+            "large",
+            "medium",
+            "small",
+            "xSmall"
+          ]
+        },
+        "badge": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4315:10054",
+          "name": "variant=circular, content=image, size=large, badge=false",
+          "w": 40,
+          "h": 40,
+          "r": 9999,
+          "desc": 1
+        },
+        {
+          "id": "4315:10053",
+          "name": "variant=circular, content=image, size=medium, badge=false",
+          "w": 32,
+          "h": 32,
+          "r": 9999,
+          "desc": 1
+        },
+        {
+          "id": "4315:10045",
+          "name": "variant=circular, content=image, size=small, badge=false",
+          "w": 24,
+          "h": 24,
+          "r": 9999,
+          "desc": 1
+        },
+        {
+          "id": "4315:10050",
+          "name": "variant=circular, content=text, size=large, badge=false",
+          "w": 40,
+          "h": 40,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10048",
+          "name": "variant=circular, content=text, size=medium, badge=false",
+          "w": 32,
+          "h": 32,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10043",
+          "name": "variant=circular, content=text, size=small, badge=false",
+          "w": 24,
+          "h": 24,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10047",
+          "name": "variant=circular, content=icon, size=large, badge=false",
+          "w": 40,
+          "h": 40,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10051",
+          "name": "variant=circular, content=icon, size=medium, badge=false",
+          "w": 32,
+          "h": 32,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10042",
+          "name": "variant=circular, content=icon, size=small, badge=false",
+          "w": 24,
+          "h": 24,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10049",
+          "name": "variant=circular, content=text, size=small, badge=true",
+          "w": 24,
+          "h": 24,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10046",
+          "name": "variant=circular, content=text, size=medium, badge=true",
+          "w": 32,
+          "h": 32,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10041",
+          "name": "variant=circular, content=text, size=large, badge=true",
+          "w": 40,
+          "h": 40,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10044",
+          "name": "variant=circular, content=icon, size=large, badge=true",
+          "w": 40,
+          "h": 40,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10039",
+          "name": "variant=circular, content=icon, size=medium, badge=true",
+          "w": 32,
+          "h": 32,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10040",
+          "name": "variant=circular, content=icon, size=small, badge=true",
+          "w": 24,
+          "h": 24,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10038",
+          "name": "variant=circular, content=image, size=large, badge=true",
+          "w": 40,
+          "h": 40,
+          "r": 9999,
+          "desc": 1
+        },
+        {
+          "id": "4315:10037",
+          "name": "variant=circular, content=image, size=medium, badge=true",
+          "w": 32,
+          "h": 32,
+          "r": 9999,
+          "desc": 1
+        },
+        {
+          "id": "4315:10052",
+          "name": "variant=circular, content=image, size=small, badge=true",
+          "w": 24,
+          "h": 24,
+          "r": 9999,
+          "desc": 1
+        },
+        {
+          "id": "4315:10056",
+          "name": "variant=circular, content=image, size=xSmall, badge=false",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 1
+        },
+        {
+          "id": "4315:10060",
+          "name": "variant=circular, content=icon, size=xSmall, badge=false",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10065",
+          "name": "variant=circular, content=text, size=xSmall, badge=false",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10131",
+          "name": "variant=circular, content=text, size=xSmall, badge=true",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 2
+        },
+        {
+          "id": "4315:10130",
+          "name": "variant=circular, content=icon, size=xSmall, badge=true",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 3
+        },
+        {
+          "id": "4315:10129",
+          "name": "variant=circular, content=image, size=xSmall, badge=true",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 1
+        }
+      ]
+    },
+    {
+      "id": "4457:63950",
+      "name": "crv-avatar-group",
+      "desc": 0,
+      "properties": {
+        "size": {
+          "type": "VARIANT",
+          "defaultValue": "large",
+          "variantOptions": [
+            "large",
+            "medium",
+            "small",
+            "xSmall"
+          ]
+        },
+        "max": {
+          "type": "VARIANT",
+          "defaultValue": "2",
+          "variantOptions": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4457:63655",
+          "name": "size=large, max=2",
+          "w": 72,
+          "h": 44,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63671",
+          "name": "size=large, max=3",
+          "w": 100,
+          "h": 44,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63693",
+          "name": "size=large, max=4",
+          "w": 124,
+          "h": 44,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63721",
+          "name": "size=large, max=5",
+          "w": 156,
+          "h": 44,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63731",
+          "name": "size=medium, max=2",
+          "w": 58,
+          "h": 36,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63747",
+          "name": "size=medium, max=3",
+          "w": 80,
+          "h": 36,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63769",
+          "name": "size=medium, max=4",
+          "w": 102,
+          "h": 36,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63797",
+          "name": "size=medium, max=5",
+          "w": 124,
+          "h": 36,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63807",
+          "name": "size=small, max=2",
+          "w": 44,
+          "h": 28,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63823",
+          "name": "size=small, max=3",
+          "w": 60,
+          "h": 28,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63845",
+          "name": "size=small, max=4",
+          "w": 76,
+          "h": 28,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63873",
+          "name": "size=small, max=5",
+          "w": 92,
+          "h": 28,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63883",
+          "name": "size=xSmall, max=2",
+          "w": 34,
+          "h": 22,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63899",
+          "name": "size=xSmall, max=3",
+          "w": 46,
+          "h": 22,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63921",
+          "name": "size=xSmall, max=4",
+          "w": 58,
+          "h": 22,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4457:63949",
+          "name": "size=xSmall, max=5",
+          "w": 70,
+          "h": 22,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "4454:12745",
+      "name": "combobox",
+      "desc": 0,
+      "properties": {
+        "helperTextVisible#4537:157": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "errorMessageVisible#6856:79": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "helperText#6856:98": {
+          "type": "TEXT",
+          "defaultValue": "Help text"
+        },
+        "errorMessage#6856:117": {
+          "type": "TEXT",
+          "defaultValue": "Error message"
+        },
+        "label#6875:99": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "labelVisible#6875:118": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "placeholder#6875:137": {
+          "type": "TEXT",
+          "defaultValue": "Search or select..."
+        },
+        "value#6875:156": {
+          "type": "TEXT",
+          "defaultValue": "Selected value"
+        },
+        "size": {
+          "type": "VARIANT",
+          "defaultValue": "lg",
+          "variantOptions": [
+            "default",
+            "lg"
+          ]
+        },
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "focused"
+          ]
+        },
+        "filled": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        },
+        "disabled": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        },
+        "error": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4454:12673",
+          "name": "size=default, state=default, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12679",
+          "name": "size=default, state=hover, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12685",
+          "name": "size=default, state=focused, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12691",
+          "name": "size=default, state=default, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12697",
+          "name": "size=default, state=default, filled=false, disabled=true, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12703",
+          "name": "size=default, state=default, filled=false, disabled=false, error=true",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12709",
+          "name": "size=lg, state=default, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12715",
+          "name": "size=lg, state=hover, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12721",
+          "name": "size=lg, state=focused, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12727",
+          "name": "size=lg, state=default, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12733",
+          "name": "size=lg, state=default, filled=false, disabled=true, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "4454:12739",
+          "name": "size=lg, state=default, filled=false, disabled=false, error=true",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "6831:31303",
+          "name": "size=lg, state=hover, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "6831:31311",
+          "name": "size=lg, state=focused, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "6831:31319",
+          "name": "size=lg, state=default, filled=true, disabled=false, error=true",
+          "w": 320,
+          "h": 92,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "6831:31335",
+          "name": "size=default, state=hover, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "6831:31343",
+          "name": "size=default, state=focused, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "6831:31351",
+          "name": "size=default, state=default, filled=true, disabled=false, error=true",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "4518:82967",
+      "name": "crv-badge",
+      "desc": 0,
+      "properties": {
+        "badgeContent#4518:51": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        },
+        "Glow#5466:0": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "variant": {
+          "type": "VARIANT",
+          "defaultValue": "dot",
+          "variantOptions": [
+            "dot",
+            "standard"
+          ]
+        },
+        "color": {
+          "type": "VARIANT",
+          "defaultValue": "primary",
+          "variantOptions": [
+            "primary",
+            "error",
+            "success",
+            "warning",
+            "info",
+            "default"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4518:82956",
+          "name": "variant=dot, color=error",
+          "w": 8,
+          "h": 8,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82970",
+          "name": "variant=dot, color=primary",
+          "w": 8,
+          "h": 8,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82957",
+          "name": "variant=dot, color=success",
+          "w": 8,
+          "h": 8,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82958",
+          "name": "variant=dot, color=warning",
+          "w": 8,
+          "h": 8,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82959",
+          "name": "variant=dot, color=info",
+          "w": 8,
+          "h": 8,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82960",
+          "name": "variant=dot, color=default",
+          "w": 8,
+          "h": 8,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82961",
+          "name": "variant=standard, color=primary",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82962",
+          "name": "variant=standard, color=error",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82963",
+          "name": "variant=standard, color=success",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82964",
+          "name": "variant=standard, color=warning",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82965",
+          "name": "variant=standard, color=info",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 0
+        },
+        {
+          "id": "4518:82966",
+          "name": "variant=standard, color=default",
+          "w": 20,
+          "h": 20,
+          "r": 9999,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "4485:31705",
+      "name": "crv-bottom-sheet-header",
+      "desc": 4,
+      "properties": {
+        "showTopColor#4485:9": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showIcon#4485:12": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Icon#4485:15": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "3646:17368",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "130d92f977abe8cd1b002eb8a08885d22d82ce95"
+            }
+          ]
+        },
+        "type": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Search"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4485:31718",
+          "name": "type=Search",
+          "w": 375,
+          "h": 152,
+          "desc": 0
+        },
+        {
+          "id": "4485:31730",
+          "name": "type=Default",
+          "w": 375,
+          "h": 72,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "4485:31742",
+      "name": "crv-bottom-sheet-content",
+      "desc": 0,
+      "properties": {
+        "showKeyboard#4488:30": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showScrollBar#4488:33": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "contentSlot#4488:36": {
+          "type": "SLOT",
+          "description": "",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": []
+        },
+        "type": {
+          "type": "VARIANT",
+          "defaultValue": "single choice",
+          "variantOptions": [
+            "single choice"
+          ]
+        },
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "selected"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4485:31743",
+          "name": "type=single choice, state=default",
+          "w": 375,
+          "h": 747,
+          "desc": 0
+        },
+        {
+          "id": "4485:31811",
+          "name": "type=single choice, state=selected",
+          "w": 375,
+          "h": 747,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "4570:20745",
+      "name": "card-horizontal",
+      "desc": 0,
+      "properties": {
+        "slot#4570:8": {
+          "type": "SLOT",
+          "description": "",
+          "slotSettings": {
+            "stretchChildOnInsert": false,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": []
+        },
+        "showDescription#4570:9": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showTopMessage#4570:10": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showTag#4657:10": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "ShowImg#4713:0": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "imagePosition": {
+          "type": "VARIANT",
+          "defaultValue": "right",
+          "variantOptions": [
+            "absolute",
+            "right",
+            "left"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4570:20529",
+          "name": "imagePosition=absolute",
+          "w": 420,
+          "h": 190,
+          "r": 16,
+          "desc": 0
+        },
+        {
+          "id": "4657:29039",
+          "name": "imagePosition=right",
+          "w": 420,
+          "h": 190,
+          "r": 16,
+          "desc": 0
+        },
+        {
+          "id": "4657:29040",
+          "name": "imagePosition=left",
+          "w": 420,
+          "h": 190,
+          "r": 16,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "4657:31022",
+      "name": "card-vertical",
+      "desc": 0,
+      "properties": {
+        "showTag#4657:18": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "slot#4657:19": {
+          "type": "SLOT",
+          "description": "",
+          "slotSettings": {
+            "stretchChildOnInsert": false,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": []
+        },
+        "showButton#4657:22": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showImg#4657:25": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "button": {
+          "type": "VARIANT",
+          "defaultValue": "1",
+          "variantOptions": [
+            "2",
+            "1"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4570:20743",
+          "name": "button=1",
+          "w": 330,
+          "h": 370.66668701171875,
+          "r": 16,
+          "desc": 0
+        },
+        {
+          "id": "4657:31021",
+          "name": "button=2",
+          "w": 330,
+          "h": 370.66668701171875,
+          "r": 16,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "6550:55333",
+      "name": "card-profile",
+      "desc": 0,
+      "properties": {
+        "name#6550:0": {
+          "type": "TEXT",
+          "defaultValue": "Name"
+        },
+        "identifier#6550:1": {
+          "type": "TEXT",
+          "defaultValue": "Identifier"
+        },
+        "showDetails#6550:2": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "label1#6550:3": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "value1#6550:4": {
+          "type": "TEXT",
+          "defaultValue": "Value"
+        },
+        "label2#6550:5": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "value2#6550:6": {
+          "type": "TEXT",
+          "defaultValue": "Value"
+        },
+        "showAvatar#6553:4": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "style": {
+          "type": "VARIANT",
+          "defaultValue": "subtle",
+          "variantOptions": [
+            "subtle",
+            "white",
+            "outlined"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "6552:31195",
+          "name": "style=subtle",
+          "w": 320,
+          "h": 116,
+          "r": 12,
+          "desc": 0
+        },
+        {
+          "id": "6550:55334",
+          "name": "style=white",
+          "w": 320,
+          "h": 116,
+          "r": 12,
+          "desc": 0
+        },
+        {
+          "id": "6550:55380",
+          "name": "style=outlined",
+          "w": 320,
+          "h": 116,
+          "r": 12,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "6557:330",
+      "name": "card-metric",
+      "desc": 5,
+      "properties": {
+        "label#6557:0": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "unit#6557:3": {
+          "type": "TEXT",
+          "defaultValue": "Unit"
+        },
+        "value#6557:6": {
+          "type": "TEXT",
+          "defaultValue": "Value"
+        },
+        "status": {
+          "type": "VARIANT",
+          "defaultValue": "normal",
+          "variantOptions": [
+            "normal",
+            "abnormal"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "6557:320",
+          "name": "status=normal",
+          "w": 90,
+          "h": 56,
+          "r": 12,
+          "desc": 0
+        },
+        {
+          "id": "6557:329",
+          "name": "status=abnormal",
+          "w": 90,
+          "h": 56,
+          "r": 12,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61101",
+      "name": "Date Picker",
+      "desc": 0,
+      "properties": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "focussed",
+            "Date Range",
+            "Birth"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61102",
+          "name": "State=default",
+          "w": 320,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61104",
+          "name": "State=focussed",
+          "w": 320,
+          "h": 374,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61108",
+          "name": "State=Date Range",
+          "w": 320,
+          "h": 374,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61112",
+          "name": "State=Birth",
+          "w": 320,
+          "h": 374,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61116",
+      "name": "crv-calendar-day",
+      "desc": 0,
+      "properties": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Active",
+            "Disabled",
+            "Range",
+            "Range start",
+            "Range end"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61117",
+          "name": "State=Default",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61119",
+          "name": "State=Hover",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61121",
+          "name": "State=Active",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61123",
+          "name": "State=Disabled",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61125",
+          "name": "State=Range",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61128",
+          "name": "State=Range start",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61131",
+          "name": "State=Range end",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61134",
+      "name": "crv-calendar",
+      "desc": 0,
+      "properties": {
+        "Selection": {
+          "type": "VARIANT",
+          "defaultValue": "Single",
+          "variantOptions": [
+            "Single",
+            "Range",
+            "Birth"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61135",
+          "name": "Selection=Single",
+          "w": 296,
+          "h": 300,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61198",
+          "name": "Selection=Range",
+          "w": 296,
+          "h": 300,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61261",
+          "name": "Selection=Birth",
+          "w": 296,
+          "h": 300,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61325",
+      "name": "crv-time-option",
+      "desc": 6,
+      "properties": {
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "disabled",
+            "hover",
+            "selected"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61326",
+          "name": "state=default",
+          "w": 80,
+          "h": 32,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61328",
+          "name": "state=hover",
+          "w": 80,
+          "h": 32,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61330",
+          "name": "state=selected",
+          "w": 80,
+          "h": 32,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61332",
+          "name": "state=disabled",
+          "w": 80,
+          "h": 32,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61334",
+      "name": "crv-time-column",
+      "desc": 7,
+      "properties": {
+        "type": {
+          "type": "VARIANT",
+          "defaultValue": "hour",
+          "variantOptions": [
+            "hour",
+            "minute"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61335",
+          "name": "type=hour",
+          "w": 96,
+          "h": 236,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61342",
+          "name": "type=minute",
+          "w": 96,
+          "h": 196,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61359",
+      "name": "crv-time-picker",
+      "desc": 8,
+      "properties": {
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "selected",
+            "focus",
+            "default",
+            "disabled",
+            "error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61360",
+          "name": "state=selected",
+          "w": 320,
+          "h": 60,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61362",
+          "name": "state=focus",
+          "w": 320,
+          "h": 363,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61365",
+          "name": "state=default",
+          "w": 320,
+          "h": 60,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61367",
+          "name": "state=disabled",
+          "w": 320,
+          "h": 60,
+          "r": 0,
+          "desc": 0
+        },
+        {
+          "id": "7204:61369",
+          "name": "state=error",
+          "w": 320,
+          "h": 80,
+          "r": 0,
+          "desc": 0
+        }
+      ]
+    }
+  ],
+  "descriptions": [
+    "",
+    "import Avatar from &#39;@mui/material/Avatar&#39;;\n\nexport default function AvatarDemo() {\n  return (\n    &lt;Avatar\n      alt=&quot;Avatar&quot;\n      src=&quot;/static/images/avatar/1.jpg&quot;\n      variant=&quot;circular&quot;\n    /&gt;\n  );\n}",
+    "import Avatar from &#39;@mui/material/Avatar&#39;;\n\nexport default function AvatarDemo() {\n  return (\n    &lt;Avatar alt=&quot;Avatar&quot; variant=&quot;circular&quot;&gt;\n      OP\n    &lt;/Avatar&gt;\n  );\n}",
+    "import Avatar from &#39;@mui/material/Avatar&#39;;\nimport PersonIcon from &#39;@mui/icons-material/Person&#39;;\n\nexport default function AvatarDemo() {\n  return (\n    &lt;Avatar alt=&quot;Avatar&quot; variant=&quot;circular&quot;&gt;\n      &lt;PersonIcon /&gt;\n    &lt;/Avatar&gt;\n  );\n}",
+    "Icon Swap arrow to use icon &amp; emoji",
+    "การ์ดค่าวัดเดี่ยว — label + หน่วย + ค่า\nstatus=abnormal ใช้เมื่อค่าเกินเกณฑ์ (พื้นแดงอ่อน + ไอคอนเตือน)\nการตัดสินว่าค่าผิดปกติต้องทำนอก component",
+    "Reusable time option: default / hover / selected / disabled. Uses local DS Button; edit nested Button children property for the numeric label.",
+    "Hour/minute column examples. Hour is a five-row viewport specimen 06-10 with 08 selected; full 00-23 reusable list is supplied separately. Minute options are 00,15,30,45.",
+    "24-hour Time Picker family: closed/open/empty/disabled/error. Existing DS Input and clock icon; basic prototype open/OK/Clear links. No real-time clock or dynamic selection calculation. Implementation and Storybook are not created by this Figma task."
+  ],
+  "styles": [
+    {
+      "id": "S:32f98d0debd9d896074b4e0f1062563664ec009f,",
+      "name": "typography/label/small",
+      "fontSize": 12,
+      "fontName": {
+        "family": "IBM Plex Sans Thai",
+        "style": "Medium"
+      }
+    }
+  ]
+}

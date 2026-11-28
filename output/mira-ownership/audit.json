@@ -1,0 +1,1206 @@
+{
+  "date": "2026-11-26",
+  "scope": "Only components implemented in this chat",
+  "inventory": [
+    {
+      "id": "4315:9628",
+      "name": "Avatar ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4315:9629",
+          "name": "Avatar"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4315:10055",
+          "name": "crv-avatar"
+        },
+        {
+          "id": "4457:63950",
+          "name": "crv-avatar-group"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4453:12569",
+      "name": "Autocomplete ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4454:12772",
+          "name": "Autocomplete"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4454:12745",
+          "name": "combobox"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4518:82928",
+      "name": "Badge  ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4518:82968",
+          "name": "Badge"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4518:82967",
+          "name": "crv-badge"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4481:19038",
+      "name": "Bottom Sheet  ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4497:57350",
+          "name": "Bottom Sheet"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4485:31705",
+          "name": "crv-bottom-sheet-header"
+        },
+        {
+          "id": "4485:31742",
+          "name": "crv-bottom-sheet-content"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4536:123342",
+      "name": "Card  ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4536:123343",
+          "name": "Card"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4570:20745",
+          "name": "card-horizontal"
+        },
+        {
+          "id": "4657:31022",
+          "name": "card-vertical"
+        },
+        {
+          "id": "6550:55333",
+          "name": "card-profile"
+        },
+        {
+          "id": "6557:330",
+          "name": "card-metric"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4294:5594",
+      "name": "Date/Time ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "7204:61100",
+          "name": "Date Picker"
+        },
+        {
+          "id": "7204:61324",
+          "name": "Time Picker"
+        }
+      ],
+      "sets": [
+        {
+          "id": "7204:61101",
+          "name": "Date Picker"
+        },
+        {
+          "id": "7204:61116",
+          "name": "crv-calendar-day"
+        },
+        {
+          "id": "7204:61134",
+          "name": "crv-calendar"
+        },
+        {
+          "id": "7204:61325",
+          "name": "crv-time-option"
+        },
+        {
+          "id": "7204:61334",
+          "name": "crv-time-column"
+        },
+        {
+          "id": "7204:61359",
+          "name": "crv-time-picker"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4457:56068",
+      "name": "File Upload  ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4457:62799",
+          "name": "file-upload"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4457:56094",
+          "name": "crv-file-upload"
+        },
+        {
+          "id": "6461:126",
+          "name": "crv-file-upload (img)"
+        },
+        {
+          "id": "4457:56129",
+          "name": "crv-file-upload-item"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4456:16544",
+      "name": "Progress",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4457:16647",
+          "name": "Progress"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4456:16573",
+          "name": "crv-linear-progress"
+        },
+        {
+          "id": "4456:16646",
+          "name": "crv-circular-progress"
+        },
+        {
+          "id": "7089:1151",
+          "name": "crv-credit-badge"
+        },
+        {
+          "id": "7094:365",
+          "name": "crv-credit-badge"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "3815:5557",
+      "name": "Radio Button   ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "3815:5558",
+          "name": "Radio-button"
+        }
+      ],
+      "sets": [
+        {
+          "id": "3815:5863",
+          "name": "crv-radio-group"
+        },
+        {
+          "id": "3815:5910",
+          "name": "crv-radio-standard"
+        },
+        {
+          "id": "3848:6592",
+          "name": "crv-radio-base"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4887:4878",
+      "name": "Rating ✅",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4887:4952",
+          "name": "Rating"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4887:6941",
+          "name": "rating-star"
+        },
+        {
+          "id": "4887:7022",
+          "name": "rating"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "3875:4437",
+      "name": "Tabs",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "3875:4441",
+          "name": "Tabs"
+        }
+      ],
+      "sets": [
+        {
+          "id": "3875:4448",
+          "name": "crv-tabs-base"
+        },
+        {
+          "id": "3875:4462",
+          "name": "crv-tabs-pills"
+        },
+        {
+          "id": "4725:18223",
+          "name": "crv-tabs-folder-base"
+        },
+        {
+          "id": "4724:141435",
+          "name": "crv-tabs-standard-base"
+        },
+        {
+          "id": "6086:59",
+          "name": "crv-tabs-standard"
+        }
+      ],
+      "standalone": []
+    },
+    {
+      "id": "4167:286",
+      "name": "Tooltips",
+      "type": "PAGE",
+      "sections": [
+        {
+          "id": "4167:287",
+          "name": "Tooltips"
+        },
+        {
+          "id": "7286:103997",
+          "name": "Mira"
+        }
+      ],
+      "sets": [
+        {
+          "id": "4167:398",
+          "name": "tooltip"
+        },
+        {
+          "id": "4167:3485",
+          "name": "tooltip-with-action"
+        },
+        {
+          "id": "7118:777",
+          "name": "credit-tooltip"
+        }
+      ],
+      "standalone": []
+    }
+  ],
+  "sectionChildren": [
+    {
+      "id": "4315:9628",
+      "containers": [
+        {
+          "id": "4315:9629",
+          "name": "Avatar",
+          "children": [
+            {
+              "id": "4315:10055",
+              "name": "crv-avatar",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4315:10148",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10151",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10154",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10157",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10159",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10161",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10163",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10165",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10167",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10169",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10171",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10173",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10175",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10177",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10179",
+              "name": "Label",
+              "type": "FRAME"
+            },
+            {
+              "id": "4315:10204",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "4457:63950",
+              "name": "crv-avatar-group",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4453:12569",
+      "containers": [
+        {
+          "id": "4454:12772",
+          "name": "Autocomplete",
+          "children": [
+            {
+              "id": "4454:12672",
+              "name": "label",
+              "type": "TEXT"
+            },
+            {
+              "id": "4454:12745",
+              "name": "combobox",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "6997:9377",
+              "name": "Vector 1",
+              "type": "VECTOR"
+            },
+            {
+              "id": "6997:9379",
+              "name": "Vector 2",
+              "type": "VECTOR"
+            },
+            {
+              "id": "4497:77760",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "6845:23042",
+              "name": "Default",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23048",
+              "name": "Default",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23043",
+              "name": "filled = false",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23049",
+              "name": "filled = true",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23044",
+              "name": "Hovered",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23050",
+              "name": "Hovered",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23045",
+              "name": "Focused",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23051",
+              "name": "Focused",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23046",
+              "name": "Error",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23052",
+              "name": "Error",
+              "type": "TEXT"
+            },
+            {
+              "id": "6856:23162",
+              "name": "Disabled",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23053",
+              "name": "Small",
+              "type": "TEXT"
+            },
+            {
+              "id": "6845:23054",
+              "name": "Default",
+              "type": "TEXT"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4518:82928",
+      "containers": [
+        {
+          "id": "4518:82968",
+          "name": "Badge",
+          "children": [
+            {
+              "id": "4518:82967",
+              "name": "crv-badge",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4518:82981",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "4518:82929",
+              "name": "variant=dot, color=primary",
+              "type": "FRAME"
+            },
+            {
+              "id": "4518:82930",
+              "name": "variant=dot, color=error",
+              "type": "FRAME"
+            },
+            {
+              "id": "4518:82931",
+              "name": "variant=dot, color=success",
+              "type": "FRAME"
+            },
+            {
+              "id": "4518:82932",
+              "name": "variant=dot, color=warning",
+              "type": "FRAME"
+            },
+            {
+              "id": "4518:82933",
+              "name": "variant=dot, color=info",
+              "type": "FRAME"
+            },
+            {
+              "id": "4518:82934",
+              "name": "variant=dot, color=default",
+              "type": "FRAME"
+            },
+            {
+              "id": "4518:82936",
+              "name": "1",
+              "type": "TEXT"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4481:19038",
+      "containers": [
+        {
+          "id": "4497:57350",
+          "name": "Bottom Sheet",
+          "children": [
+            {
+              "id": "4485:31705",
+              "name": "crv-bottom-sheet-header",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4485:31742",
+              "name": "crv-bottom-sheet-content",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4497:57461",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4536:123342",
+      "containers": [
+        {
+          "id": "4536:123343",
+          "name": "Card",
+          "children": [
+            {
+              "id": "4536:123344",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "4536:123345",
+              "name": "AccordionContent",
+              "type": "TEXT"
+            },
+            {
+              "id": "4570:20655",
+              "name": "card-small-horizontal",
+              "type": "COMPONENT"
+            },
+            {
+              "id": "4570:20745",
+              "name": "card-horizontal",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4657:30688",
+              "name": "Default",
+              "type": "TEXT"
+            },
+            {
+              "id": "4657:30690",
+              "name": "Image Absolute",
+              "type": "TEXT"
+            },
+            {
+              "id": "4657:31022",
+              "name": "card-vertical",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4713:2979",
+              "name": "card-vertical",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "6550:55333",
+              "name": "card-profile",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "6557:330",
+              "name": "card-metric",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4294:5594",
+      "containers": [
+        {
+          "id": "7204:61100",
+          "name": "Date Picker",
+          "children": [
+            {
+              "id": "7204:61101",
+              "name": "Date Picker",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "7204:61116",
+              "name": "crv-calendar-day",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "7204:61134",
+              "name": "crv-calendar",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        },
+        {
+          "id": "7204:61324",
+          "name": "Time Picker",
+          "children": [
+            {
+              "id": "7204:61325",
+              "name": "crv-time-option",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "7204:61334",
+              "name": "crv-time-column",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "7204:61348",
+              "name": "crv-time-actions",
+              "type": "COMPONENT"
+            },
+            {
+              "id": "7204:61352",
+              "name": "crv-time-popup",
+              "type": "COMPONENT"
+            },
+            {
+              "id": "7204:61359",
+              "name": "crv-time-picker",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "7204:61371",
+              "name": "Time Picker / composed examples",
+              "type": "FRAME"
+            },
+            {
+              "id": "7204:61375",
+              "name": "crv-time-hour-list",
+              "type": "INSTANCE"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4457:56068",
+      "containers": [
+        {
+          "id": "4457:62799",
+          "name": "file-upload",
+          "children": [
+            {
+              "id": "4457:56094",
+              "name": "crv-file-upload",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "6461:126",
+              "name": "crv-file-upload (img)",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4457:56129",
+              "name": "crv-file-upload-item",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4520:83270",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4456:16544",
+      "containers": [
+        {
+          "id": "4457:16647",
+          "name": "Progress",
+          "children": [
+            {
+              "id": "4456:16573",
+              "name": "crv-linear-progress",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4456:16646",
+              "name": "crv-circular-progress",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "7089:1151",
+              "name": "crv-credit-badge",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "7094:365",
+              "name": "crv-credit-badge",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "3815:5557",
+      "containers": [
+        {
+          "id": "3815:5558",
+          "name": "Radio-button",
+          "children": [
+            {
+              "id": "3815:5559",
+              "name": ".Utility / Title",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "3815:5860",
+              "name": ":default",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5861",
+              "name": ":disabled",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5862",
+              "name": ":destructive",
+              "type": "TEXT"
+            },
+            {
+              "id": "4537:147346",
+              "name": ":destructive-disabled",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5863",
+              "name": "crv-radio-group",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "3815:5898",
+              "name": ":default",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5899",
+              "name": "Left",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5900",
+              "name": "Right",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5901",
+              "name": ":disabled",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5902",
+              "name": ":destructive",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5903",
+              "name": "With text",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5904",
+              "name": "Default",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5905",
+              "name": "With text",
+              "type": "TEXT"
+            },
+            {
+              "id": "3815:5910",
+              "name": "crv-radio-standard",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "3848:6592",
+              "name": "crv-radio-base",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4938:58088",
+              "name": ":default",
+              "type": "TEXT"
+            },
+            {
+              "id": "4938:58089",
+              "name": "Unselected",
+              "type": "TEXT"
+            },
+            {
+              "id": "4938:58090",
+              "name": "Selected",
+              "type": "TEXT"
+            },
+            {
+              "id": "4938:58091",
+              "name": ":focus",
+              "type": "TEXT"
+            },
+            {
+              "id": "4938:58092",
+              "name": ":disabled",
+              "type": "TEXT"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4887:4878",
+      "containers": [
+        {
+          "id": "4887:4952",
+          "name": "Rating",
+          "children": [
+            {
+              "id": "4887:4953",
+              "name": ".Utility / Title",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "4887:6888",
+              "name": "_Library / Component Information",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "4887:6890",
+              "name": " ",
+              "type": "FRAME"
+            },
+            {
+              "id": "4887:6941",
+              "name": "rating-star",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4887:6998",
+              "name": "_Library / Component Information",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "4887:7000",
+              "name": " ",
+              "type": "FRAME"
+            },
+            {
+              "id": "4887:7022",
+              "name": "rating",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "3875:4437",
+      "containers": [
+        {
+          "id": "3875:4441",
+          "name": "Tabs",
+          "children": [
+            {
+              "id": "3875:4442",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "3875:4448",
+              "name": "crv-tabs-base",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "3875:4458",
+              "name": "Stretch Labels: False",
+              "type": "TEXT"
+            },
+            {
+              "id": "3875:4459",
+              "name": "Default",
+              "type": "TEXT"
+            },
+            {
+              "id": "3875:4461",
+              "name": "Stretch Labels: True",
+              "type": "TEXT"
+            },
+            {
+              "id": "3875:4462",
+              "name": "crv-tabs-pills",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4725:18224",
+              "name": "Selected: True",
+              "type": "TEXT"
+            },
+            {
+              "id": "4725:18227",
+              "name": "Selected: False",
+              "type": "TEXT"
+            },
+            {
+              "id": "4838:9214",
+              "name": "Hover",
+              "type": "TEXT"
+            },
+            {
+              "id": "4838:9273",
+              "name": "Hover",
+              "type": "TEXT"
+            },
+            {
+              "id": "4725:18223",
+              "name": "crv-tabs-folder-base",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4725:21088",
+              "name": "crv-tabs-folder",
+              "type": "COMPONENT"
+            },
+            {
+              "id": "4724:141435",
+              "name": "crv-tabs-standard-base",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "6086:59",
+              "name": "crv-tabs-standard",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    },
+    {
+      "id": "4167:286",
+      "containers": [
+        {
+          "id": "4167:287",
+          "name": "Tooltips",
+          "children": [
+            {
+              "id": "4278:1519",
+              "name": "_Block Header",
+              "type": "INSTANCE"
+            },
+            {
+              "id": "4167:398",
+              "name": "tooltip",
+              "type": "COMPONENT_SET"
+            },
+            {
+              "id": "4167:3485",
+              "name": "tooltip-with-action",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        },
+        {
+          "id": "7286:103997",
+          "name": "Mira",
+          "children": [
+            {
+              "id": "7118:777",
+              "name": "credit-tooltip",
+              "type": "COMPONENT_SET"
+            }
+          ]
+        }
+      ],
+      "textHits": []
+    }
+  ],
+  "descriptions": [
+    {
+      "id": "6550:55333",
+      "name": "card-profile",
+      "type": "COMPONENT_SET",
+      "description": "React CardProfile: avatar,name,identifier,details[],style subtle/white/outlined. Preferredwidth320,max-width100%,padding12,radius12. subtle uses bg/subtle. Name16/24,identifier12/16,detail12/14. No automatic personal-data or age logic.",
+      "parent": "Card"
+    },
+    {
+      "id": "6557:330",
+      "name": "card-metric",
+      "type": "COMPONENT_SET",
+      "description": "React CardMetric: label/unit/value,status normal/abnormal; 90x56,radius12. Caller decides abnormal; no medical thresholds. Code Unit uses content/secondary by user approval, while Figma source still disabled colour. Abnormal value contrast4.41:1 retained as an audit gap.",
+      "parent": "Card"
+    },
+    {
+      "id": "4570:20745",
+      "name": "card-horizontal",
+      "type": "COMPONENT_SET",
+      "description": "React CardHorizontal: imagePosition left/right/absolute; code default left retained. image/tag/title/description/actions slots plus topMessage. Absolute image overlays right behind content; not a vertical stack. Reference420x190 with min-height190 and responsive width/text. Core Card primitive unchanged.",
+      "parent": "Card"
+    },
+    {
+      "id": "4657:31022",
+      "name": "card-vertical",
+      "type": "COMPONENT_SET",
+      "description": "React CardVertical: width330,max-width100%,padding16,radius16,image3:2. actions are children: one full-width or two equal buttons in a row gap16. No button=1/2 React prop. Text20/28 and14/20; local Card Tag padding8.",
+      "parent": "Card"
+    },
+    {
+      "id": "4570:20655",
+      "name": "card-small-horizontal",
+      "type": "COMPONENT",
+      "description": "",
+      "parent": "Card"
+    },
+    {
+      "id": "4485:31705",
+      "name": "crv-bottom-sheet-header",
+      "type": "COMPONENT_SET",
+      "description": "React SheetHeader inside SheetContent side=bottom: variant default/search, showTopColor, icon. Single-line header72/152px, title20/28, top radius24px. Other Sheet sides unchanged. Figma type/ShowIcon are mapped through composition, not identical React props.",
+      "parent": "Bottom Sheet"
+    },
+    {
+      "id": "4485:31742",
+      "name": "crv-bottom-sheet-content",
+      "type": "COMPONENT_SET",
+      "description": "React Sheet side=bottom composed Header/Body/Footer/Close. Body scrolls independently; Search uses Field/Input lg48. Runtime uses real device keyboard, not mock GBoard; no React showKeyboard prop. Real iOS/Android software keyboard remains unverified. 9regression stories ran; contrast gaps retained.",
+      "parent": "Bottom Sheet"
+    },
+    {
+      "id": "4457:56094",
+      "name": "crv-file-upload",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "parent": "file-upload"
+    },
+    {
+      "id": "6461:126",
+      "name": "crv-file-upload (img)",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "parent": "file-upload"
+    },
+    {
+      "id": "4457:56129",
+      "name": "crv-file-upload-item",
+      "type": "COMPONENT_SET",
+      "description": "",
+      "parent": "file-upload"
+    },
+    {
+      "id": "7089:1151",
+      "name": "crv-credit-badge",
+      "type": "COMPONENT_SET",
+      "description": "Mapped code app/credit-badge.tsx CreditBadge variant=compact, size default/sm, status default/low/depleted/loading. Hover is CSS. progressVisible/valueVisible/showIcon; Product supplies amount/status/progress. Docs4721:88932; source props unchanged.",
+      "parent": "Progress"
+    },
+    {
+      "id": "7094:365",
+      "name": "crv-credit-badge",
+      "type": "COMPONENT_SET",
+      "description": "Mapped code CreditBadge variant=remaining/used. Status supplied by Product; depleted2/depleted 2 are numeric-zero presentation aliases. Code/doc labels≥12px and contrast improvements documented; source properties unchanged. Docs4721:88932.",
+      "parent": "Progress"
+    },
+    {
+      "id": "7118:777",
+      "name": "credit-tooltip",
+      "type": "COMPONENT_SET",
+      "description": "Tooltip for crv-credit-badge. Shows remaining credit, validity date and an estimated cost per recording on hover and keyboard focus.\n\n• balance — remaining credit with thousands separator (e.g. 1,250). Not used by status=depleted, which always shows 0.\n• validUntil — Thai short date with Buddhist year (e.g. 30 พ.ย. 2569).\n• costHintVisible — on by default (&amp;quot;การบันทึก 1 เคสใช้ประมาณ 15 เครดิต&amp;quot;). Keep &amp;quot;ประมาณ&amp;quot; because the rate can change.\n\nplacement follows crv-tooltip-standard (named by arrow side). Use top-end when the badge sits near the right edge.\n\n• status — default | low | depleted. low/depleted add a message telling the user to contact their hospital administrator.",
+      "parent": "Mira"
+    }
+  ],
+  "descriptionFix": [
+    {
+      "id": "7089:1151",
+      "description": "Mira Product DS. Code: src/lib/products/mira/components/credit-badge.tsx, CreditBadge variant=compact, size default/sm, status default/low/depleted/loading. Hover is CSS. progressVisible/valueVisible/showIcon; caller supplies amount/status/progress. Storybook: Products/Mira/Components/Credit Badge. Docs7296:35. Reuses Core Progress/Skeleton; source properties unchanged."
+    },
+    {
+      "id": "7094:365",
+      "description": "Mira Product DS. Code: src/lib/products/mira/components/credit-badge.tsx, CreditBadge variant=remaining/used. Status supplied by caller; depleted2/depleted 2 are numeric-zero presentation aliases. Existing typography and contrast decisions are documented in docs/products/mira/CREDIT-BADGE.md. Storybook: Products/Mira/Components/Credit Badge. Docs7296:35. Source properties unchanged."
+    }
+  ],
+  "codeChecks": {
+    "miraOnlyInProductFolder": true,
+    "coreDoesNotImportMira": true,
+    "oldCreditImportsAbsent": true
+  },
+  "limits": [
+    "Ownership audit only; no runtime, typography or contrast re-certification",
+    "No further Mira ownership evidence found; generic patient/metric examples do not establish Product ownership"
+  ]
+}

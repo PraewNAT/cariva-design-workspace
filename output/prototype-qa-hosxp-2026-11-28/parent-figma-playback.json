@@ -1,0 +1,3701 @@
+{
+  "node": "508:27988",
+  "name": "Screen Medium",
+  "w": 1280,
+  "h": 800,
+  "n": 191,
+  "rows": [
+    {
+      "i": 0,
+      "type": "FRAME",
+      "name": "Screen Medium",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 800,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 8,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 1,
+      "type": "INSTANCE",
+      "name": "Homepage",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 800,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 8,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 8,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 2,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 12,
+      "y": 12,
+      "w": 16.8,
+      "h": 16.8
+    },
+    {
+      "i": 3,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 29,
+      "y": 19,
+      "w": 7.21,
+      "h": 9.59
+    },
+    {
+      "i": 4,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 19,
+      "y": 29,
+      "w": 9.6,
+      "h": 7.2,
+      "backgroundColor": "rgb(0, 255, 115)"
+    },
+    {
+      "i": 5,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 19,
+      "y": 19,
+      "w": 9.55,
+      "h": 9.54
+    },
+    {
+      "i": 6,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 12,
+      "y": 12,
+      "w": 5.97,
+      "h": 5.96,
+      "backgroundColor": "rgb(0, 238, 255)"
+    },
+    {
+      "i": 7,
+      "type": "FRAME",
+      "name": "Frame 2085662616",
+      "x": 44,
+      "y": 8,
+      "w": 148,
+      "h": 32,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": 16,
+      "layout": "HORIZONTAL",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "gap": 0,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 8,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 59,
+      "y": 17,
+      "w": 10.67,
+      "h": 13.33,
+      "backgroundColor": "rgb(2, 132, 199)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 9,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Patient History",
+      "x": 76,
+      "y": 16,
+      "w": 84,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 10,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 168,
+      "y": 22,
+      "w": 7.45,
+      "h": 4.39,
+      "backgroundColor": "rgb(100, 116, 139)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 11,
+      "type": "FRAME",
+      "name": "Frame 2085662615",
+      "x": 1195,
+      "y": 8,
+      "w": 77,
+      "h": 32,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": 16,
+      "layout": "HORIZONTAL",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "gap": 0,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 12,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1211,
+      "y": 20,
+      "w": 8.79,
+      "h": 8.79,
+      "backgroundColor": "rgb(220, 38, 38)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 13,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Close",
+      "x": 1227,
+      "y": 16,
+      "w": 33,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 14,
+      "type": "FRAME",
+      "name": "Patient History",
+      "x": 8,
+      "y": 48,
+      "w": 310,
+      "h": 744,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": 16,
+      "layout": "VERTICAL",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "gap": 0,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 15,
+      "type": "TEXT",
+      "name": "Title",
+      "text": "Patient History",
+      "x": 24,
+      "y": 64,
+      "w": 113,
+      "h": 24,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "SemiBold",
+      "fs": 16,
+      "lh": 24,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:d95a37b5aa25b0944fbab4cf90a93e3ce495f3e6,5747:17",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 16,
+      "type": "INSTANCE",
+      "name": "crv-card-profile",
+      "x": 20,
+      "y": 104,
+      "w": 286,
+      "h": 116,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 12,
+      "paddingRight": 12,
+      "paddingBottom": 12,
+      "paddingLeft": 12,
+      "gap": 12,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 17,
+      "type": "TEXT",
+      "name": "Name",
+      "text": "สมชาย ใจดี",
+      "x": 32,
+      "y": 116,
+      "w": 262,
+      "h": 24,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "SemiBold",
+      "fs": 16,
+      "lh": 24,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:d95a37b5aa25b0944fbab4cf90a93e3ce495f3e6,5747:17",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 18,
+      "type": "TEXT",
+      "name": "Identifier",
+      "text": "HN 4123-1235",
+      "x": 32,
+      "y": 140,
+      "w": 262,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Regular",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:aad9296a63318fb285eb84af4944a34ffe1bc79d,5747:45",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 19,
+      "type": "TEXT",
+      "name": "Label 1",
+      "text": "Age",
+      "x": 32,
+      "y": 168,
+      "w": 129,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 20,
+      "type": "TEXT",
+      "name": "Value 1",
+      "text": "51 y 6 m",
+      "x": 32,
+      "y": 188,
+      "w": 129,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 21,
+      "type": "TEXT",
+      "name": "Label 2",
+      "text": "Sex",
+      "x": 165,
+      "y": 168,
+      "w": 129,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 22,
+      "type": "TEXT",
+      "name": "Value 2",
+      "text": "Male",
+      "x": 165,
+      "y": 188,
+      "w": 129,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 23,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 20,
+      "y": 232,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 24,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "BP",
+      "x": 28,
+      "y": 240,
+      "w": 13,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 25,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "mmHg",
+      "x": 71,
+      "y": 240,
+      "w": 31,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 26,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "118/76",
+      "x": 28,
+      "y": 260,
+      "w": 47,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 27,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 118,
+      "y": 232,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 28,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "HR",
+      "x": 126,
+      "y": 240,
+      "w": 14,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 29,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "bpm",
+      "x": 179,
+      "y": 240,
+      "w": 21,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 30,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "120",
+      "x": 126,
+      "y": 260,
+      "w": 25,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 31,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 216,
+      "y": 232,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 32,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Pulse",
+      "x": 224,
+      "y": 240,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 33,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "bpm",
+      "x": 277,
+      "y": 240,
+      "w": 21,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 34,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "72",
+      "x": 224,
+      "y": 260,
+      "w": 17,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 35,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 20,
+      "y": 296,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 36,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Temp",
+      "x": 28,
+      "y": 304,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 37,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "°c",
+      "x": 92,
+      "y": 304,
+      "w": 10,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 38,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "98.6",
+      "x": 28,
+      "y": 324,
+      "w": 29,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 39,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 118,
+      "y": 296,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 40,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "BSA",
+      "x": 126,
+      "y": 304,
+      "w": 20,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 41,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "m²",
+      "x": 187,
+      "y": 304,
+      "w": 13,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 42,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "1.9",
+      "x": 126,
+      "y": 324,
+      "w": 20,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 43,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 216,
+      "y": 296,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 44,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "RR",
+      "x": 224,
+      "y": 304,
+      "w": 13,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 45,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "bpm",
+      "x": 277,
+      "y": 304,
+      "w": 21,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 46,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "25",
+      "x": 224,
+      "y": 324,
+      "w": 17,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 47,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 20,
+      "y": 360,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 48,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "BW",
+      "x": 28,
+      "y": 368,
+      "w": 16,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 49,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "kg",
+      "x": 90,
+      "y": 368,
+      "w": 12,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 50,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "65",
+      "x": 28,
+      "y": 388,
+      "w": 17,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 51,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 118,
+      "y": 360,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 52,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Height",
+      "x": 126,
+      "y": 368,
+      "w": 31,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 53,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "cm",
+      "x": 185,
+      "y": 368,
+      "w": 15,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 54,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "175",
+      "x": 126,
+      "y": 388,
+      "w": 25,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 55,
+      "type": "INSTANCE",
+      "name": "crv-card-metric",
+      "x": 216,
+      "y": 360,
+      "w": 90,
+      "h": 56,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 12,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 56,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "BMI",
+      "x": 224,
+      "y": 368,
+      "w": 18,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 57,
+      "type": "TEXT",
+      "name": "Unit",
+      "text": "kg/m²",
+      "x": 270,
+      "y": 368,
+      "w": 28,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 58,
+      "type": "TEXT",
+      "name": "Value",
+      "text": "21.2",
+      "x": 224,
+      "y": 388,
+      "w": 29,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 59,
+      "type": "TEXT",
+      "name": "Underlying Diseases Title",
+      "text": "Underlying Diseases",
+      "x": 20,
+      "y": 428,
+      "w": 286,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Regular",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:41b0b55cb8d3bc335418673a34f1ce059b7affb7,6788:6",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 60,
+      "type": "INSTANCE",
+      "name": "crv-tag-color",
+      "x": 20,
+      "y": 452,
+      "w": 95,
+      "h": 20,
+      "backgroundColor": "rgb(243, 232, 255)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 2,
+      "paddingRight": 8,
+      "paddingBottom": 2,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "fills"
+      ]
+    },
+    {
+      "i": 61,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Heart Disease",
+      "x": 28,
+      "y": 454,
+      "w": 79,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(126, 34, 206)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 62,
+      "type": "INSTANCE",
+      "name": "crv-tag-color",
+      "x": 123,
+      "y": 452,
+      "w": 66,
+      "h": 20,
+      "backgroundColor": "rgb(243, 232, 255)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 2,
+      "paddingRight": 8,
+      "paddingBottom": 2,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "fills"
+      ]
+    },
+    {
+      "i": 63,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Diabetes",
+      "x": 131,
+      "y": 454,
+      "w": 50,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(126, 34, 206)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 64,
+      "type": "TEXT",
+      "name": "Drug Allergy Title",
+      "text": "Drug Allergy",
+      "x": 20,
+      "y": 488,
+      "w": 286,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Regular",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:41b0b55cb8d3bc335418673a34f1ce059b7affb7,6788:6",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 65,
+      "type": "INSTANCE",
+      "name": "crv-tag-color",
+      "x": 20,
+      "y": 512,
+      "w": 66,
+      "h": 20,
+      "backgroundColor": "rgb(252, 231, 243)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 2,
+      "paddingRight": 8,
+      "paddingBottom": 2,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "fills"
+      ]
+    },
+    {
+      "i": 66,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Penicillin",
+      "x": 28,
+      "y": 514,
+      "w": 50,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(190, 24, 93)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 67,
+      "type": "INSTANCE",
+      "name": "crv-tag-color",
+      "x": 94,
+      "y": 512,
+      "w": 59,
+      "h": 20,
+      "backgroundColor": "rgb(252, 231, 243)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 2,
+      "paddingRight": 8,
+      "paddingBottom": 2,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "fills"
+      ]
+    },
+    {
+      "i": 68,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "NSAIDs",
+      "x": 102,
+      "y": 514,
+      "w": 43,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(190, 24, 93)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 69,
+      "type": "INSTANCE",
+      "name": "crv-tag-color",
+      "x": 20,
+      "y": 540,
+      "w": 195,
+      "h": 20,
+      "backgroundColor": "rgb(252, 231, 243)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 2,
+      "paddingRight": 8,
+      "paddingBottom": 2,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "fills"
+      ]
+    },
+    {
+      "i": 70,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Sulfamethoxazole-Trimethoprim",
+      "x": 28,
+      "y": 542,
+      "w": 179,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(190, 24, 93)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 71,
+      "type": "TEXT",
+      "name": "Chief Complaint Title",
+      "text": "CC (Chief Complaint by Nurse)",
+      "x": 20,
+      "y": 576,
+      "w": 286,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Regular",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:41b0b55cb8d3bc335418673a34f1ce059b7affb7,6788:6",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 72,
+      "type": "TEXT",
+      "name": "Chief Complaint Description",
+      "text": "Patient reports worsening shortness of breath and leg swelling over 3 days, with a 4 lb weight gain. No chest pain or palpitations.",
+      "x": 24,
+      "y": 600,
+      "w": 278,
+      "h": 48,
+      "ff": "Google Sans",
+      "fw": "Regular",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:801e14688a0eb4308455e6d0b8157eaabf15ad38,6788:7",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 73,
+      "type": "FRAME",
+      "name": "Session Panel",
+      "x": 326,
+      "y": 48,
+      "w": 946,
+      "h": 744,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": 16,
+      "layout": "VERTICAL",
+      "paddingTop": 12,
+      "paddingRight": 12,
+      "paddingBottom": 12,
+      "paddingLeft": 12,
+      "gap": 0,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 74,
+      "type": "INSTANCE",
+      "name": "crv-tag-color",
+      "x": 350,
+      "y": 70,
+      "w": 42,
+      "h": 20,
+      "backgroundColor": "rgb(209, 250, 229)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 2,
+      "paddingRight": 8,
+      "paddingBottom": 2,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "fills"
+      ]
+    },
+    {
+      "i": 75,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "OPD",
+      "x": 358,
+      "y": 72,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(4, 120, 87)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 76,
+      "type": "TEXT",
+      "name": "Title",
+      "text": "สมชาย ใจดี",
+      "x": 400,
+      "y": 68,
+      "w": 76,
+      "h": 24,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "SemiBold",
+      "fs": 16,
+      "lh": 24,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:d95a37b5aa25b0944fbab4cf90a93e3ce495f3e6,5747:17",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 77,
+      "type": "TEXT",
+      "name": "Subtitle",
+      "text": "12 Sep 2026 12:12:12",
+      "x": 484,
+      "y": 68,
+      "w": 161,
+      "h": 24,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Regular",
+      "fs": 16,
+      "lh": 24,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:beef44dc13b8abfe039cc648dbcff9cfbbf87ada,5747:21",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 78,
+      "type": "ELLIPSE",
+      "name": "Ellipse 18",
+      "x": 1068,
+      "y": 76,
+      "w": 8,
+      "h": 8,
+      "backgroundColor": "rgb(74, 222, 128)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 79,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1087,
+      "y": 73,
+      "w": 9.23,
+      "h": 12.67,
+      "backgroundColor": "rgb(100, 116, 139)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 80,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Default - MacBook Pro Microphone (Built-in)",
+      "x": 1104,
+      "y": 72,
+      "w": 124,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 81,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1236,
+      "y": 78,
+      "w": 7.45,
+      "h": 4.39,
+      "backgroundColor": "rgb(100, 116, 139)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 82,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 363,
+      "y": 117,
+      "w": 14.53,
+      "h": 14.53,
+      "backgroundColor": "rgb(15, 23, 42)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 83,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Mira AI Settings",
+      "x": 382,
+      "y": 116,
+      "w": 89,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 84,
+      "type": "INSTANCE",
+      "name": "crv-button-split",
+      "x": 1113,
+      "y": 108,
+      "w": 135,
+      "h": 32,
+      "backgroundColor": "rgb(23, 137, 250)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "gap": 0,
+      "bound": [
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 85,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1127,
+      "y": 117,
+      "w": 13.25,
+      "h": 13.72,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 86,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Transcribe",
+      "x": 1145,
+      "y": 116,
+      "w": 59,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(255, 255, 255)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 87,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1228,
+      "y": 122,
+      "w": 7.45,
+      "h": 4.39,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 88,
+      "type": "RECTANGLE",
+      "name": "Microphone Icon",
+      "x": 749,
+      "y": 229,
+      "w": 100,
+      "h": 100
+    },
+    {
+      "i": 89,
+      "type": "TEXT",
+      "name": "Subtitle",
+      "text": "Ready to record",
+      "x": 665,
+      "y": 344,
+      "w": 269,
+      "h": 48,
+      "ff": "Malila",
+      "fw": "Medium",
+      "fs": 36,
+      "lh": 48,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:46b4319a4580dbef2c7fd21a8e2a7ce61d8a55a5,5723:23",
+      "bound": [
+        "fills",
+        "lineHeight",
+        "fontFamily",
+        "fontSize"
+      ]
+    },
+    {
+      "i": 90,
+      "type": "TEXT",
+      "name": "Subtitle",
+      "text": "Tap ‘Start Record’ to finish you note.",
+      "x": 685,
+      "y": 396,
+      "w": 228,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Regular",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(100, 116, 139)",
+      "textStyleId": "S:fc0587b952c52da875a70bb4116b9bd7f18a5d59,6788:2",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 91,
+      "type": "FRAME",
+      "name": "Chief Complaint Container",
+      "x": 648,
+      "y": 441,
+      "w": 303,
+      "h": 32,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 8,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 8,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 92,
+      "type": "TEXT",
+      "name": "Chief Complaint Title",
+      "text": "CC (Chief Complaint)",
+      "x": 656,
+      "y": 449,
+      "w": 287,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 93,
+      "type": "FRAME",
+      "name": "History of Present Illness Container",
+      "x": 648,
+      "y": 481,
+      "w": 303,
+      "h": 32,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 8,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 8,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 94,
+      "type": "TEXT",
+      "name": "History of Present Illness Title",
+      "text": "HPI (History of Present Illness)",
+      "x": 656,
+      "y": 489,
+      "w": 287,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 95,
+      "type": "FRAME",
+      "name": "Body Examination Container",
+      "x": 648,
+      "y": 521,
+      "w": 303,
+      "h": 32,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 8,
+      "layout": "VERTICAL",
+      "paddingTop": 8,
+      "paddingRight": 8,
+      "paddingBottom": 8,
+      "paddingLeft": 8,
+      "gap": 8,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 96,
+      "type": "TEXT",
+      "name": "Body Examination Title",
+      "text": "Physical Examination",
+      "x": 656,
+      "y": 529,
+      "w": 287,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 97,
+      "type": "RECTANGLE",
+      "name": "Overlay",
+      "x": 147,
+      "y": 359,
+      "w": 1304,
+      "h": 409
+    },
+    {
+      "i": 98,
+      "type": "INSTANCE",
+      "name": "mira-recorder",
+      "x": 927,
+      "y": 145,
+      "w": 325,
+      "h": 432,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": 16,
+      "layout": "VERTICAL",
+      "paddingTop": 16,
+      "paddingRight": 16,
+      "paddingBottom": 24,
+      "paddingLeft": 16,
+      "gap": 8,
+      "borderTopWidth": 1,
+      "borderColor": "rgb(203, 213, 225)",
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills",
+        "strokes"
+      ]
+    },
+    {
+      "i": 99,
+      "type": "TEXT",
+      "name": "Title",
+      "text": "Voice Recorder",
+      "x": 947,
+      "y": 165,
+      "w": 116,
+      "h": 24,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "SemiBold",
+      "fs": 16,
+      "lh": 24,
+      "color": "rgb(15, 23, 42)",
+      "textStyleId": "S:d95a37b5aa25b0944fbab4cf90a93e3ce495f3e6,5747:17",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 100,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1215,
+      "y": 171,
+      "w": 9.33,
+      "h": 12,
+      "backgroundColor": "rgb(220, 38, 38)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 101,
+      "type": "FRAME",
+      "name": "Sound wave",
+      "x": 943,
+      "y": 201,
+      "w": 293,
+      "h": 120,
+      "backgroundColor": "rgb(241, 245, 249)",
+      "borderRadius": 8,
+      "layout": "HORIZONTAL",
+      "paddingTop": 0,
+      "paddingRight": 0,
+      "paddingBottom": 0,
+      "paddingLeft": 0,
+      "gap": 3,
+      "bound": [
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 102,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 943,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 103,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 948,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 104,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 953,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 105,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 958,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 106,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 963,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 107,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 968,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 108,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 973,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 109,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 978,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 110,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 983,
+      "y": 258,
+      "w": 2,
+      "h": 6,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 111,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 988,
+      "y": 258,
+      "w": 2,
+      "h": 6,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 112,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 993,
+      "y": 258,
+      "w": 2,
+      "h": 6,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 113,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 998,
+      "y": 256,
+      "w": 2,
+      "h": 10,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 114,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1003,
+      "y": 247,
+      "w": 2,
+      "h": 28,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 115,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1008,
+      "y": 243,
+      "w": 2,
+      "h": 36,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 116,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1013,
+      "y": 243,
+      "w": 2,
+      "h": 36,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 117,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1018,
+      "y": 256,
+      "w": 2,
+      "h": 10,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 118,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1023,
+      "y": 256,
+      "w": 2,
+      "h": 10,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 119,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1028,
+      "y": 243,
+      "w": 2,
+      "h": 36,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 120,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1033,
+      "y": 243,
+      "w": 2,
+      "h": 36,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 121,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1038,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 122,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1043,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 123,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1048,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 124,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1053,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 125,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1058,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 126,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1063,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 127,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1068,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 128,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1073,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 129,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1078,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 130,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1083,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 131,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1088,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(15, 112, 230)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 132,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1093,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 133,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1098,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 134,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1103,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 135,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1108,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 136,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1113,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 137,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1118,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 138,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1123,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 139,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1128,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 140,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1133,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 141,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1138,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 142,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1143,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 143,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1148,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 144,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1153,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 145,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1158,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 146,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1163,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 147,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1168,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 148,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1173,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 149,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1178,
+      "y": 249,
+      "w": 2,
+      "h": 24,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 150,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1183,
+      "y": 241,
+      "w": 2,
+      "h": 40,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 151,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1188,
+      "y": 228,
+      "w": 2,
+      "h": 66,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 152,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1193,
+      "y": 234,
+      "w": 2,
+      "h": 54,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 153,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1198,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 154,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1203,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 155,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1208,
+      "y": 249,
+      "w": 2,
+      "h": 24,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 156,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1213,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 157,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1218,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 158,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1223,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 159,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1228,
+      "y": 257,
+      "w": 2,
+      "h": 8,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 160,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1233,
+      "y": 249,
+      "w": 2,
+      "h": 24,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 161,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1238,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 162,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1243,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 163,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1248,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 164,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1253,
+      "y": 257,
+      "w": 2,
+      "h": 8,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 165,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1258,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 166,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1263,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 167,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1268,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 168,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1273,
+      "y": 257,
+      "w": 2,
+      "h": 8,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 169,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1278,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 170,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1283,
+      "y": 254,
+      "w": 2,
+      "h": 14,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 171,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1288,
+      "y": 257,
+      "w": 2,
+      "h": 8,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 172,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1293,
+      "y": 259,
+      "w": 2,
+      "h": 4,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 173,
+      "type": "RECTANGLE",
+      "name": "Sound wave bar",
+      "x": 1298,
+      "y": 261,
+      "w": 2,
+      "h": 1,
+      "backgroundColor": "rgb(202, 213, 226)",
+      "borderRadius": 4,
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 174,
+      "type": "VECTOR",
+      "name": "Line 39",
+      "x": 1090,
+      "y": 201,
+      "w": 0,
+      "h": 120,
+      "borderTopWidth": 1.5,
+      "borderColor": "rgb(45, 164, 255)",
+      "bound": [
+        "strokes"
+      ]
+    },
+    {
+      "i": 175,
+      "type": "TEXT",
+      "name": "Time Stamp",
+      "text": "00:02",
+      "x": 926,
+      "y": 337,
+      "w": 28,
+      "h": 7,
+      "ff": "IBM Plex Sans Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "bound": [
+        "fills",
+        "letterSpacing",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 176,
+      "type": "TEXT",
+      "name": "Time Stamp",
+      "text": "00:03",
+      "x": 978,
+      "y": 332,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 177,
+      "type": "TEXT",
+      "name": "Time Stamp",
+      "text": "00:04",
+      "x": 1028,
+      "y": 332,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 178,
+      "type": "TEXT",
+      "name": "Time Stamp",
+      "text": "00:05",
+      "x": 1078,
+      "y": 332,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 179,
+      "type": "TEXT",
+      "name": "Time Stamp",
+      "text": "00:06",
+      "x": 1128,
+      "y": 332,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 180,
+      "type": "TEXT",
+      "name": "Time Stamp",
+      "text": "00:07",
+      "x": 1178,
+      "y": 332,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 181,
+      "type": "TEXT",
+      "name": "Time Stamp",
+      "text": "00:04",
+      "x": 1228,
+      "y": 332,
+      "w": 26,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 10,
+      "lh": 16,
+      "color": "rgb(148, 163, 184)",
+      "textStyleId": "S:8865e77106d0814300820e66ded4bff6cc834125,5747:51",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 182,
+      "type": "INSTANCE",
+      "name": "crv-tag-color",
+      "x": 1056,
+      "y": 365,
+      "w": 67,
+      "h": 20,
+      "backgroundColor": "rgb(224, 242, 254)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 2,
+      "paddingRight": 8,
+      "paddingBottom": 2,
+      "paddingLeft": 8,
+      "gap": 4,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "strokeTopWeight",
+        "strokeBottomWeight",
+        "strokeLeftWeight",
+        "strokeRightWeight",
+        "fills"
+      ]
+    },
+    {
+      "i": 183,
+      "type": "TEXT",
+      "name": "Label",
+      "text": "Playback",
+      "x": 1064,
+      "y": 367,
+      "w": 51,
+      "h": 16,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 12,
+      "lh": 16,
+      "color": "rgb(3, 105, 161)",
+      "textStyleId": "S:32f98d0debd9d896074b4e0f1062563664ec009f,5747:41",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    },
+    {
+      "i": 184,
+      "type": "TEXT",
+      "name": "Record Time",
+      "text": "00:05:01",
+      "x": 1015,
+      "y": 393,
+      "w": 150,
+      "h": 48,
+      "ff": "Malila",
+      "fw": "Medium",
+      "fs": 36,
+      "lh": 48,
+      "color": "rgb(2, 6, 24)",
+      "textStyleId": "S:46b4319a4580dbef2c7fd21a8e2a7ce61d8a55a5,5723:23",
+      "bound": [
+        "fills",
+        "lineHeight",
+        "fontFamily",
+        "fontSize"
+      ]
+    },
+    {
+      "i": 185,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1022,
+      "y": 463,
+      "w": 15.93,
+      "h": 19.3,
+      "backgroundColor": "rgb(15, 23, 42)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 186,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1084,
+      "y": 466,
+      "w": 12,
+      "h": 14,
+      "backgroundColor": "rgb(15, 23, 42)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 187,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1141,
+      "y": 463,
+      "w": 15.93,
+      "h": 19.29,
+      "backgroundColor": "rgb(15, 23, 42)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 188,
+      "type": "INSTANCE",
+      "name": "crv-button-decorative",
+      "x": 943,
+      "y": 517,
+      "w": 293,
+      "h": 36,
+      "backgroundColor": "rgb(25, 36, 80)",
+      "borderRadius": 9999,
+      "layout": "HORIZONTAL",
+      "paddingTop": 8,
+      "paddingRight": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "gap": 8,
+      "bound": [
+        "itemSpacing",
+        "paddingLeft",
+        "paddingTop",
+        "paddingRight",
+        "paddingBottom",
+        "topLeftRadius",
+        "topRightRadius",
+        "bottomLeftRadius",
+        "bottomRightRadius",
+        "fills"
+      ]
+    },
+    {
+      "i": 189,
+      "type": "VECTOR",
+      "name": "Vector",
+      "x": 1043,
+      "y": 526,
+      "w": 16.56,
+      "h": 17.15,
+      "backgroundColor": "rgb(255, 255, 255)",
+      "bound": [
+        "fills"
+      ]
+    },
+    {
+      "i": 190,
+      "type": "TEXT",
+      "name": "label",
+      "text": "Transcribe",
+      "x": 1069,
+      "y": 525,
+      "w": 69,
+      "h": 20,
+      "ff": "Aktiv Grotesk Thai",
+      "fw": "Medium",
+      "fs": 14,
+      "lh": 20,
+      "color": "rgb(255, 255, 255)",
+      "textStyleId": "S:0a0483a7f3da25bf6c7c5219f080f27bc80c9597,5747:37",
+      "bound": [
+        "fills",
+        "fontSize",
+        "fontFamily",
+        "lineHeight",
+        "fontWeight"
+      ]
+    }
+  ]
+}

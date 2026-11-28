@@ -1,0 +1,4 @@
+## Passing Stories
+
+- core-components-chart--trend-comparison
+- core-components-chart--trend-missing-data

@@ -1,0 +1,46 @@
+{
+  "widths": {
+    "Malila": 433.5478515625,
+    "Georgia": 436.2327880859375,
+    "\"Aktiv Grotesk Thai\"": 434.3398742675781,
+    "\"IBM Plex Sans Thai\"": 415.0511474609375,
+    "sans-serif": 443.2816162109375
+  },
+  "note": [
+    {
+      "text": "CC (Chief Complaint):",
+      "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+      "size": "14px",
+      "line": "22px",
+      "color": "rgb(15, 23, 42)"
+    },
+    {
+      "text": "แน่นหน้าอก 2 ชั่วโมงก่อนมาโรงพยาบาล",
+      "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+      "size": "14px",
+      "line": "22px",
+      "color": "rgb(15, 23, 42)"
+    },
+    {
+      "text": "HPI (History of Present Illness):",
+      "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+      "size": "14px",
+      "line": "22px",
+      "color": "rgb(15, 23, 42)"
+    },
+    {
+      "text": "A 58-year-old male with underlying HT, DM type 2 and DLP, on regular medication (amlodipine 10 mg OD, metformin 1000 mg BID, atorvastatin 40 mg HS).",
+      "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+      "size": "14px",
+      "line": "22px",
+      "color": "rgb(15, 23, 42)"
+    },
+    {
+      "text": "2 hours PTA, while climbing stairs, patient developed sudden onset of chest tightness at the retrosternal area, pain score 7/10, radiating to the left arm and jaw, lasting approximately 20 minutes. Associated with diaphoresis and mild dyspnea. Symptoms partially relieved with rest.",
+      "font": "\"Google Sans\", \"IBM Plex Sans Thai Looped\", sans-serif",
+      "size": "14px",
+      "line": "22px",
+      "color": "rgb(15, 23, 42)"
+    }
+  ]
+}

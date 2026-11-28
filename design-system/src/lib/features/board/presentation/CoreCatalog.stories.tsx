@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, waitFor, within } from "storybook/test";
 import { CoreCatalog } from "./CoreCatalog";
 const meta = {
-  title: "Core/Shadcn catalog",
+  id: "core-shadcn-catalog", title: "Design Systems/Core/Shadcn catalog",
   component: CoreCatalog,
   tags: ["autodocs"],
   parameters: { layout: "fullscreen" },

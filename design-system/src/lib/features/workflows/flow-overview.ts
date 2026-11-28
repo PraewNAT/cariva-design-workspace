@@ -3,7 +3,7 @@ import type { Flow } from "./types";
 /** ผังรวมแบบสั้น ตั้งแต่สั่งงานจนเปิด PR (ไม่อยู่ในตารางรายการ flow) */
 export const overviewFlow: Flow = {
   slug: "end-to-end",
-    skills: ["component-reuse-check — ขั้นค้นของที่มี", "shadcn + unslop — ขั้นทำงาน", "document — ขั้นเอกสาร", "component-audit — ขั้นทดสอบ + audit", "figma:figma-code-connect — ขั้นผูก Code Connect (ปลั๊กอิน)", "pr-checklist — ก่อนเปิด PR"],
+    skills: ["component-reuse-check — ขั้นค้นของที่มี", "shadcn + unslop — ขั้นทำงาน", "document — ขั้นเอกสาร", "component-audit — ขั้นทดสอบ + audit", "design-qa — เทียบภาพต้นแบบกับเว็บจริงเมื่อมี design อ้างอิง (external OpenAI)", "figma:figma-code-connect — ขั้นผูก Code Connect (ปลั๊กอิน)", "pr-checklist — ก่อนเปิด PR"],
   num: "00",
   title: "ผังรวม ตั้งแต่สั่งงานจนเปิด PR",
   prompts: ["(งานทุกชนิดในหน้า 01–16 ผ่านลำดับใหญ่นี้เหมือนกัน)"],

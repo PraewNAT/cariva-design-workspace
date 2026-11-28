@@ -4,7 +4,7 @@ import { Rating } from "./patterns";
 import { useState } from "react";
 import { Button } from "../ui/button";
 import { Dialog, DialogContent, DialogTitle, DialogDescription, DialogTrigger } from "../ui/dialog";
-const meta = { title: "Core/Components/Rating", component: Rating, tags: ["autodocs"], parameters: { docs: { description: { component: "Five-star rating with full/half values, three sizes, pointer preview and keyboard radio selection. Controlled/uncontrolled, disabled and readOnly; original Figma star assets. Product defines score meaning." } } }, decorators: [(Story) => <div className="max-w-lg p-6"><Story /></div>] } satisfies Meta<typeof Rating>;
+const meta = { id: "core-components-rating", title: "Design Systems/Core/Components/Rating", component: Rating, tags: ["autodocs"], parameters: { docs: { description: { component: "Five-star rating with full/half values, three sizes, pointer preview and keyboard radio selection. Controlled/uncontrolled, disabled and readOnly; original Figma star assets. Product defines score meaning." } } }, decorators: [(Story) => <div className="max-w-lg p-6"><Story /></div>] } satisfies Meta<typeof Rating>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 export const Score: Story = {

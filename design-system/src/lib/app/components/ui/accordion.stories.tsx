@@ -12,7 +12,7 @@ import {
   AccordionTrigger,
 } from "./accordion";
 const meta = {
-  title: "Core/Components/Accordion",
+  id: "core-components-accordion", title: "Design Systems/Core/Components/Accordion",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

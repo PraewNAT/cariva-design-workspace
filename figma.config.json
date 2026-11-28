@@ -4,12 +4,13 @@
     "importPaths": {
       "design-system/src/lib/app/components/ui/*": "@/lib/app/components/ui/*",
       "design-system/src/lib/app/components/app/*": "@/lib/app/components/app/*",
-      "design-system/src/lib/products/mock-mira/components/*": "@/lib/products/mock-mira/components/*"
+      "design-system/src/lib/design-systems/mira/components/*": "@/lib/design-systems/mira/components/*"
     },
     "include": [
       "design-system/code-connect/**/*.figma.tsx",
       "design-system/src/lib/app/components/**/*.tsx",
-      "design-system/src/lib/products/**/*.tsx"
+      "design-system/src/lib/products/**/*.tsx",
+      "design-system/src/lib/design-systems/**/*.tsx"
     ],
     "exclude": [
       "node_modules/**",

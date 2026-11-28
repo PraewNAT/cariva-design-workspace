@@ -11,7 +11,7 @@ import {
   BreadcrumbSeparator,
 } from "./breadcrumb";
 const meta = {
-  title: "Core/Components/Breadcrumb",
+  id: "core-components-breadcrumb", title: "Design Systems/Core/Components/Breadcrumb",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

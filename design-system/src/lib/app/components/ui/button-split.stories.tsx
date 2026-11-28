@@ -14,7 +14,7 @@ const sizes = ["lg", "default", "sm"] as const;
 const colors = ["primary", "destructive"] as const;
 
 const meta = {
-  title: "Core/Components/Button Split",
+  id: "core-components-button-split", title: "Design Systems/Core/Components/Button Split",
   component: ButtonSplit,
   tags: ["autodocs"],
   decorators: [

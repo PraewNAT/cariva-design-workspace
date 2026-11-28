@@ -29,7 +29,7 @@ Known source contrast gap: inactive note placeholders use content/disabled on su
 
 ## Mira Recorder integration — 2026-11-27
 
-User explicitly authorized HosXP to consume the Mira Product DS Recorder. Import its existing implementation from `@/lib/products/mock-mira/components/mira-recorder`; do not copy it into HosXP or promote it into Core. The component and its theme remain owned by Mira. No other cross-Product integration is implied.
+User explicitly authorized HosXP to consume the Mira Product DS Recorder. Import its existing implementation from `@/lib/design-systems/mira/components/mira-recorder`; do not copy it into HosXP or promote it into Core. The component and its theme remain owned by Mira. No other cross-Product integration is implied.
 
 Start Record mounts the real MiraRecorder in the note area and moves focus into it. HosXP owns elapsed time, playback position and state: recording→recording, paused→pause, stopped→ready-to-transcribe, playback→playback. Pause freezes the recording timer; stop retains elapsed duration and exposes the transport controls and editable note fields. Playback/seek are demo position changes, not an audio file. A zero-duration recording cannot play. Transcribe displays explicit local demo feedback and sends nothing. Discard requires a local confirmation then clears the demo session and returns to Start Record. The old duplicate header Pause/Resume/Stop buttons were removed.
 
@@ -58,3 +58,7 @@ Assumptions and demo behaviour: only the 3-second "Note saved!" time comes from 
 Not built yet (the screens say so when pressed): Bad feedback with reasons, "Replace this note?" before a new recording, edit results, empty results, the error dialogs, the Delete-recording and Back-to-HOSxP dialogs as drawn in Figma (the earlier Thai demo dialogs remain), and closing errors.
 
 Differences from Figma: the success check and loading spinner use DS icons (the Figma GIFs, 4.8 MB and 7.8 MB, were not downloaded); the logo stays visible on the Generating screen although that Figma frame hides it; Malila and Aktiv Grotesk Thai are not installed, so fallbacks render; a one-line "Prototype demo" note is added; there is no mobile Figma, so mobile is a responsive adaptation.
+
+## Product and Design System ownership — 2026-11-28
+
+HosXP is the Product; Mira is its Design System extending Core. See `workspace/catalog.json` and Products / Mock HosXP / Overview. Existing prototype remains Mock; DS source moved to `design-system/src/lib/design-systems/mira/`. This supersedes earlier cross-Product wording: MiraRecorder is DS consumption, not an import from another Product. Product state/fixtures stay here. Mira theme remains scoped. Existing Storybook IDs and Canvas links are preserved.

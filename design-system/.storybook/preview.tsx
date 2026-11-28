@@ -14,7 +14,7 @@ const preview: Preview = {
     options: {
       storySort: {
         method: "alphabetical",
-        order: ["Core", ["Foundations", "Components", ["Button", "Button Mic", "Button Split", "Fab", "*"]], "Workflows", "Products", "*"],
+        order: ["Design Systems", ["Core", ["Overview", "Foundations", "Components", ["Button", "Button Mic", "Button Split", "Fab", "*"]], "Mira", ["Overview", "Foundations", "Components"]], "Products", ["Mock HosXP", ["Overview", "Components", "Prototypes", "Canvas", "Claude Artifacts"]], "Workflows", "*"],
       },
     },
     viewport: {

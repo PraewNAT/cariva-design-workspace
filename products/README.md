@@ -1,14 +1,14 @@
 # Prototype index — Cariva Design Workspace
 
-**Mock Products (2026-11-27):** `Mock HosXP` and `Mock Mira` are sample work, not real Products. Real work creates its own Product ID and record (for example `hosxp` or `mira`); do not continue the mock folders as production work.
+**Ownership correction (2026-11-28):** HosXP is a Product; Mira is its Design System, extending Core. The current HosXP implementation remains **Mock HosXP** (`mock-hosxp`), not production work. Mira is no longer listed as a Product. [Registry](../workspace/catalog.json) records Product → DS relations.
 
-Updated 27 November 2026. The runtime list for the sidebar lives in [workspace/prototypes.json](../workspace/prototypes.json); it lists only real work, with no DS mock examples.
+Updated 27 November 2026. The runtime list for the sidebar lives in [workspace/prototypes.json](../workspace/prototypes.json); it lists registered Product work items, including explicitly labelled mocks, with no DS specimens masquerading as Products.
 
 | Product | Prototype / path | Status | Run from workspace root | Local URL | Storybook | Figma | Last checked |
 |---|---|---|---|---|---|---|---|
 | Mock HosXP (mock) | [Mock HosXP homepage](mock-hosxp/prototypes/mock-hosxp-home/README.md) | local prototype; not connected to backend/microphone | `npm --prefix products/mock-hosxp/prototypes/mock-hosxp-home run dev` | http://localhost:5174/ | Products/Mock HosXP/Prototypes/Home, port 6006 | [Homepage 812:34676](https://www.figma.com/design/cc5bDyHoQauXzugSwTH4Wd/CarivaSpace-for-HosXP?node-id=812-34676) | 2026-11-27 |
 
-Products that have a DS but no prototype yet: [Mock Mira](mock-mira/README.md) (mock)
+Design Systems are catalogued separately: [Mira DS](../design-system/docs/design-systems/mira/DESIGN-SYSTEM.md). Mock HosXP uses Mira + Core.
 
 Add new work following the [workspace rules](../rules/workspace-structure.md); do not create an app or fake data just to fill the index.
 

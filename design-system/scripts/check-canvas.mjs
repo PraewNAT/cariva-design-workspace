@@ -4,6 +4,7 @@
 // It checks files and layout data only; it does not render the screens or know which states a flow should have.
 import fs from "node:fs";
 import path from "node:path";
+import { boardSourceHash } from "./canvas-shared.mjs";
 
 const repo = path.resolve(import.meta.dirname, "../..");
 const errors = [];
@@ -53,6 +54,19 @@ for (const p of catalog) {
   for (const step of new Set(board.frames.map(f => f.title.replace(/ · (Desktop|Tablet|Mobile)$/, "")))) {
     if (step !== firstStep && !reached.has(step)) errors.push(`${file}: no line leads to "${step}"`);
   }
+  // still images: the board shows snapshots/<board>/ instead of live screens; they must match the current code
+  const board_ = name.replace(/\.json$/, "");
+  const manifestFile = `workspace/canvas/snapshots/${board_}/manifest.json`;
+  const fix = `run: npm run canvas:snapshots -- ${board_} (Storybook running)`;
+  if (!exists(manifestFile)) errors.push(`${file}: no still images, so the board loads every live screen and stutters; ${fix}`);
+  else {
+    const manifest = JSON.parse(read(manifestFile));
+    if (manifest.sourceHash !== boardSourceHash(repo, board_)) errors.push(`${file}: still images are older than the prototype code or the board; ${fix}`);
+    for (const f of board.frames) {
+      const shot = manifest.frames?.[f.id];
+      if (!shot || !exists(`workspace/canvas/snapshots/${board_}/${shot.file}`)) errors.push(`${file}: frame "${f.title}" has no still image; ${fix}`);
+    }
+  }
   if (!pages.length) errors.push(`${file}: no pages; use one Canvas page per flow`);
   for (const f of board.frames) if (!pages.some(g => g.id === f.page)) errors.push(`${file}: frame "${f.title}" has no flow page`);
   for (const page of pages) {
@@ -89,4 +103,4 @@ if (errors.length) {
   console.error(errors.map(e => "✗ " + e).join("\n"));
   process.exit(1);
 }
-console.log(`Canvas check passed: ${catalog.length} prototype(s), ${boards} board(s) arranged by flow. This does not check that every needed state is present or renders.`);
+console.log(`Canvas check passed: ${catalog.length} prototype(s), ${boards} board(s) arranged by flow. Still images are compared with the prototype src folder and the board, not with shared DS component changes. This does not check that every needed state is present or renders.`);

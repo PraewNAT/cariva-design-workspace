@@ -4,7 +4,7 @@ import { SwitchField } from "../app/switch-field";
 import { Label } from "./label";
 import { Switch } from "./switch";
 const meta = {
-  title: "Core/Components/Switch",
+  id: "core-components-switch", title: "Design Systems/Core/Components/Switch",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

@@ -1,0 +1,23 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import snapshot from './theme/tokens.json';
+
+<Meta title="Design Systems/Mira/Foundations" />
+
+# Mira Foundations
+
+**Design System: Mira** · พื้นฐานร่วม: **Core**
+
+ตารางนี้อ่านจาก token snapshot ที่ใช้อ้างอิงของ Mira Semantic โดยตรง ไม่ใช่สี Product HosXP ชุดใหม่ และไม่เปลี่ยน Core theme
+
+<table>
+  <thead><tr><th>Token</th><th>ค่าใน snapshot</th></tr></thead>
+  <tbody>
+{snapshot.tokens.map(token => <tr key={token.id}><td>{token.name}</td><td>{token.hex}</td></tr>)}
+  </tbody>
+</table>
+
+Source collection: **{snapshot.source.collection}** · Mode: **{snapshot.source.mode}** · Snapshot: **{snapshot.source.date}**
+
+Typography อ้างอิง Product Style roles ของ Mira: UI Aktiv Grotesk Thai และ Display Malila ตาม mapping ที่บันทึกไว้ การโหลดฟอนต์/ความตรงของ browser ต้องตรวจแยก ไม่รับรองจากชื่อ family เพียงอย่างเดียว
+
+Runtime scoped theme: `design-system/src/lib/design-systems/mira/theme/mira.css`

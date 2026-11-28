@@ -11,7 +11,7 @@ Resolve actual repo/branch/base from the task and Git configuration. Inspect the
 
 Reuse component-reuse-check and component-audit findings for the same final code revision. Run only missing checks or checks invalidated by new changes; do not duplicate reports. Check documentation/story updates and meaningful regression coverage proportional to the change. Do not require every component to have seven files, Code Connect or Figma output.
 
-Read package scripts before running required checks. For `shadcn/` code run its own scripts from that folder (`tokens:check`, `build`, `build-storybook`, `lint`, `workflows:check` when the workflow map, Workflows pages or skills changed, and `canvas:check` when anything under `products/` or `workspace/canvas/` changed); `legacy/mui/` is frozen, so run its tokens:check/export:check only if someone edits it. Never run another folder's scripts against this target. Report passed/failed/unavailable separately with evidence.
+Read package scripts before running required checks. For `shadcn/` code run its own scripts from that folder (`tokens:check`, `build`, `build-storybook`, `lint`, `workflows:check` when the workflow map, Workflows pages or skills changed, and `canvas:check` when anything under `products/` or `workspace/canvas/` changed; if it reports old or missing still images, run `canvas:snapshots -- <board>` with Storybook running and commit `workspace/canvas/snapshots/`); `legacy/mui/` is frozen, so run its tokens:check/export:check only if someone edits it. Never run another folder's scripts against this target. Report passed/failed/unavailable separately with evidence.
 
 Keep Draft without DS release numbers. Summarize readiness and remaining actions; do not merge, push, publish, generate release tabs or alter test rules to obtain a pass.
 
@@ -21,7 +21,7 @@ When a PR touches a Product prototype (anything under `products/<product>/protot
 
 1. List the prototypes from `products/README.md` / `workspace/prototypes.json` that the diff affects. Skip DS examples; they are not Product screens.
 2. Get the real story IDs from the running Storybook `/index.json` (entries whose title starts with `Products/<ProductName>/Prototypes/`) or from the stories file; never invent an ID.
-3. Take the Storybook preview base URL from the Vercel bot comment on the PR (the `cariva-ds-storybook` URL) and build `<base>/iframe.html?id=<story-id>&viewMode=story`. One line per key state (for example the default state and the mobile state), each labelled with the story name.
+3. Take the Storybook preview base URL from the Vercel bot comment on the PR (the `cariva-ds-storybook` URL) and build `<base>/?path=/story/<story-id>&nav=0&panel=0` (user decision 2026-11-28: the Storybook sidebar starts hidden but the ☰ button in the top bar brings it back; do not use `iframe.html`, which has no way back to Storybook). For the Prototype entry use the workspace story that renders `PrototypeShell` (Mock HosXP: `products-mock-hosxp-prototypes-home--workspace`). One line per key state (for example the default state and the mobile state), each labelled with the story name.
 4. State plainly that the Vercel preview needs a Vercel team login and that a link was not opened by the AI if it was not. If the base URL is not available yet, write "preview not ready" instead of guessing.
 5. A standalone deployment of the prototype app is not part of this step; mention it only if the user asks.
 
@@ -40,3 +40,7 @@ During Draft use a dated heading with an available commit/checkpoint reference. 
 Summarize only verified added/changed/removed behavior, fixes, token changes and migration impact. Use Thai prose with exact English component/token/prop names. Skip empty categories; do not invent rationale. When writing is requested, prepend to the existing changelog without changing older entries; if none exists use an appropriate package/project location and report it. A request only to summarize does not require creating a file.
 
 Once releases are explicitly enabled, follow the team's actual version policy and assigned version. Do not publish or push as a side effect of writing history.
+
+## Code–Design evidence
+
+When the task has an agreed visual design target, reuse the final `design-qa.md` result for that exact code revision (external OpenAI design-qa; see `rules/design-qa-integration.md`). Report `blocked` or missing evidence explicitly; do not substitute build/lint or component-audit for design parity. Requirements-only tasks without a visual target report parity not evaluated.

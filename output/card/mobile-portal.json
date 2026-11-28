@@ -1,0 +1,13 @@
+{
+  "page": {
+    "width": 256,
+    "parent": 256,
+    "viewport": 320,
+    "overflow": false
+  },
+  "portal": {
+    "width": 288,
+    "scrollWidth": 288,
+    "profile": 240
+  }
+}

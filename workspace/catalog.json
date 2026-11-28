@@ -1,0 +1,43 @@
+{
+  "designSystems": [
+    {
+      "id": "core",
+      "name": "Core",
+      "kind": "design-system",
+      "status": "draft",
+      "sourcePath": "design-system/src/lib/app/components",
+      "foundationsPath": "design-system/src/lib/core/design-system",
+      "storybookGroup": "Design Systems/Core",
+      "figmaDsUrl": "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System",
+      "extends": []
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "kind": "design-system",
+      "status": "draft",
+      "implementationStatus": "existing mock implementation; not a released DS",
+      "extends": [
+        "core"
+      ],
+      "sourcePath": "design-system/src/lib/design-systems/mira",
+      "docsPath": "design-system/docs/design-systems/mira",
+      "storybookGroup": "Design Systems/Mira",
+      "figmaDsUrl": "https://www.figma.com/design/37MSJL69dK206ouPp4F1xW/MIRA-Component-Library",
+      "additionalFigmaMappingPath": "design-system/docs/design-systems/mira/FIGMA-MAPPING.json"
+    }
+  ],
+  "products": [
+    {
+      "id": "mock-hosxp",
+      "name": "Mock HosXP",
+      "kind": "product",
+      "status": "mock",
+      "designSystemId": "mira",
+      "path": "products/mock-hosxp",
+      "storybookGroup": "Products/Mock HosXP",
+      "figmaDesignUrl": "https://www.figma.com/design/cc5bDyHoQauXzugSwTH4Wd/CarivaSpace-for-HosXP",
+      "integration": "Core primitives plus MiraRecorder; Mira theme remains scoped to its components, not applied globally to every HosXP control."
+    }
+  ]
+}

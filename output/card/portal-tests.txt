@@ -1,0 +1,36 @@
+## Passing Stories
+
+- core-patterns-content-card--page-and-dialog
+
+## Accessibility Violations
+
+### core-patterns-content-card--page-and-dialog - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-patterns-content-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-patterns-content-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 2.34 (foreground color: #94a3b8, background color: #fef2f2, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span class="text-[var(--cds-content-disabled)]">bpm</span>
+  **Inspect**: http://localhost:6006/?path=/story/core-patterns-content-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 4.41 (foreground color: #dc2626, background color: #fef2f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span class="text-[var(--cds-status-error-content-default)]">120</span>
+  **Inspect**: http://localhost:6006/?path=/story/core-patterns-content-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dialog-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_1_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-patterns-content-card--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.5

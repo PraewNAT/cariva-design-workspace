@@ -1,0 +1,62 @@
+[
+  {
+    "story": "ready",
+    "rows": 75,
+    "figmaRows": 96
+  },
+  {
+    "story": "recording",
+    "rows": 214,
+    "figmaRows": 237
+  },
+  {
+    "story": "paused",
+    "rows": 214,
+    "figmaRows": 237
+  },
+  {
+    "story": "stopped",
+    "rows": 95,
+    "figmaRows": 149
+  },
+  {
+    "story": "playback",
+    "rows": 95,
+    "figmaRows": 191
+  },
+  {
+    "story": "generating",
+    "rows": 76,
+    "figmaRows": 90
+  },
+  {
+    "story": "note-ready",
+    "rows": 102,
+    "figmaRows": 102
+  },
+  {
+    "story": "saving",
+    "rows": 6,
+    "figmaRows": 13
+  },
+  {
+    "story": "saved",
+    "rows": 6,
+    "figmaRows": 13
+  },
+  {
+    "story": "closing",
+    "rows": 6,
+    "figmaRows": 14
+  },
+  {
+    "story": "feedback-form",
+    "rows": 114,
+    "figmaRows": 104
+  },
+  {
+    "story": "feedback-sent",
+    "rows": 94,
+    "figmaRows": 99
+  }
+]

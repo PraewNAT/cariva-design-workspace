@@ -1,0 +1,840 @@
+## Passing Stories
+
+- core-components-calendar--default
+- core-components-calendar--range
+- core-components-calendar--disabled-days
+- core-components-date-picker--default
+- core-components-date-time-picker--appointment
+- core-components-date-picker--range
+- core-shadcn-catalog--form-keyboard
+- core-components-date-picker--birth
+- core-components-date-picker--states
+- core-components-time-picker--selected
+- core-components-time-picker--states
+- core-shadcn-catalog--navigation-and-overlays
+- core-components-time-picker--now-and-clear
+- core-components-date-picker--page-and-dialog
+- core-components-date-picker--mobile-thai
+- core-components-time-picker--keyboard-and-cancel
+- core-components-time-picker--disabled-options
+- core-components-time-picker--page-and-dialog
+- core-components-time-picker--mobile-thai
+
+## Failing Stories
+
+### core-components-time-picker--default
+
+expect(element).toHaveFocus()
+
+Expected element with focus:
+  <button
+  aria-expanded="false"
+  aria-haspopup="dialog"
+  aria-label="เวลา"
+  class="group/button inline-flex shrink-0 items-center bg-clip-padding whitespace-nowrap select-none focus-visible:border-ring active:not-aria-[haspopup]:translate-y-px aria-invalid:border-destructive dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-6 hover:bg-[var(--cds-neutral-on-surface-subtle)] active:bg-[var(--cds-neutral-on-surface-muted)] min-w-0 rounded-[var(--input-radius)] border-0 bg-[var(--cds-on-surface-default)] px-4 text-base leading-6 text-[var(--cds-content-primary)] ring-1 ring-inset ring-[var(--cds-border-default)] transition-colors outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-placeholder hover:ring-[var(--cds-border-strong)] focus-visible:ring-2 focus-visible:ring-[var(--cds-border-system)] aria-invalid:ring-2 aria-invalid:ring-[var(--cds-border-error)] disabled:pointer-events-none disabled:cursor-not-allowed disabled:text-[var(--cds-content-disabled)] disabled:ring-1 disabled:placeholder:text-[var(--cds-content-disabled)] py-2 w-full justify-start gap-2 font-normal disabled:bg-[var(--cds-on-surface-action-disabled)] disabled:ring-[var(--cds-border-disabled)] aria-expanded:bg-[var(--cds-on-surface-default)] aria-expanded:text-[var(--cds-content-primary)] aria-expanded:ring-2 aria-expanded:ring-[var(--cds-border-system)]"
+  data-base-ui-click-trigger=""
+  data-color="secondary"
+  data-picker-trigger="true"
+  data-size="default"
+  data-slot="popover-trigger"
+  data-ui="button"
+  data-variant="ghost"
+  id="_r_0_"
+  tabindex="0"
+  type="button"
+>
+  <span
+    class="min-w-0 flex-1 text-left"
+  >
+    08:15
+  </span>
+  <img
+    alt=""
+    height="20"
+    src="data:image/svg+xml,%3csvg%20preserveAspectRatio='none'%20overflow='visible'%20style='display:%20block;'%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20id='schedule'%3e%3cpath%20id='Vector'%20d='M9.99167%201.66667C5.39167%201.66667%201.66667%205.4%201.66667%2010C1.66667%2014.6%205.39167%2018.3333%209.99167%2018.3333C14.6%2018.3333%2018.3333%2014.6%2018.3333%2010C18.3333%205.4%2014.6%201.66667%209.99167%201.66667ZM10%2016.6667C6.31667%2016.6667%203.33333%2013.6833%203.33333%2010C3.33333%206.31667%206.31667%203.33333%2010%203.33333C13.6833%203.33333%2016.6667%206.31667%2016.6667%2010C16.6667%2013.6833%2013.6833%2016.6667%2010%2016.6667ZM9.81667%205.83333H9.76667C9.43333%205.83333%209.16667%206.1%209.16667%206.43333V10.3667C9.16667%2010.6583%209.31667%2010.9333%209.575%2011.0833L13.0333%2013.1583C13.3167%2013.325%2013.6833%2013.2417%2013.85%2012.9583C14.025%2012.675%2013.9333%2012.3%2013.6417%2012.1333L10.4167%2010.2167V6.43333C10.4167%206.1%2010.15%205.83333%209.81667%205.83333Z'%20fill='%23334155'/%3e%3c/g%3e%3c/svg%3e"
+    width="20"
+  />
+</button>
+Received element with focus:
+  <button
+  class="group/button inline-flex shrink-0 items-center justify-center rounded-[var(--button-radius,12px)] border-0 bg-clip-padding font-medium whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none aria-invalid:border-destructive aria-invalid:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 disabled:bg-[var(--cds-on-surface-action-disabled)] disabled:text-[var(--cds-content-disabled)] gap-1 px-3 py-2 text-xs leading-4 [&_svg:not([class*='size-'])]:size-4 bg-[var(--cds-brand-primary-on-surface-default)] text-[var(--cds-brand-primary-content-on-fill)] hover:bg-[var(--cds-brand-primary-on-surface-hover)] active:bg-[var(--cds-brand-primary-on-surface-pressed)]"
+  data-color="primary"
+  data-size="sm"
+  data-slot="button"
+  data-ui="button"
+  data-variant="default"
+  tabindex="0"
+  type="button"
+>
+  OK
+</button>
+    at Proxy.expectWrapper (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/test-TAGX0fTw.js?v=83ba2671:25518:49)
+    at Proxy.<anonymous> (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/test-TAGX0fTw.js?v=83ba2671:25060:101)
+    at Proxy.methodWrapper (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/test-TAGX0fTw.js?v=83ba2671:20663:23)
+    at Instrumenter.invoke (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/test-TAGX0fTw.js?v=83ba2671:2580:20)
+    at Instrumenter.intercept (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/test-TAGX0fTw.js?v=83ba2671:2483:138)
+    at Instrumenter.track (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/test-TAGX0fTw.js?v=83ba2671:2474:83)
+    at Proxy.toHaveFocus (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/test-TAGX0fTw.js?v=83ba2671:2452:151)
+    at play (/Users/natthaphorna/Cariva DS/shadcn/src/lib/app/components/app/time-picker.stories.tsx:111:9)
+    at runStory (/Users/natthaphorna/Cariva DS/shadcn/node_modules/.cache/storybook/10.6.8/5b6745b3dbbb5558a3be02a182c72b1e0da8e1991d09f3d4a225365d4fdbb140/sb-vitest/vitest/6bc0f3dc08b03ef74fce4bb744ac5e7d02d5f87d/deps/csf-uig7o4a7.js?v=83ba2671:9053:6)
+
+## Accessibility Violations
+
+### core-components-calendar--default - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/12/2024" data-selected-single="true" aria-label="12/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-components-calendar--default - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/1/2024" aria-label="01/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/2/2024" aria-label="02/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/3/2024" aria-label="03/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/4/2024" aria-label="04/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/5/2024" aria-label="05/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.5
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/6/2024" aria-label="06/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.6
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/7/2024" aria-label="07/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.7
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/8/2024" aria-label="08/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.8
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/9/2024" aria-label="09/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.9
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/1/2024" aria-label="01/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.10
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/2/2024" aria-label="02/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.11
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/3/2024" aria-label="03/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.12
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/4/2024" aria-label="04/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.13
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/5/2024" aria-label="05/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.14
+
+### core-components-calendar--range - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/1/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="01/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/2/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="02/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/3/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="03/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/4/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="04/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/5/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="05/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.5
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/6/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="06/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.6
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/7/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="07/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.7
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/8/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="08/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.8
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/9/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="09/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.9
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/1/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="01/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.10
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/2/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="02/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.11
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/3/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="03/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.12
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/4/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="04/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.13
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/5/2024" data-range-start="false" data-range-end="false" data-range-middle="false" aria-label="05/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.14
+
+### core-components-calendar--disabled-days - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/10/2024" data-selected-single="true" aria-label="10/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-components-calendar--disabled-days - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/1/2024" aria-label="01/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/2/2024" aria-label="02/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/3/2024" aria-label="03/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/4/2024" aria-label="04/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/5/2024" aria-label="05/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.5
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/6/2024" aria-label="06/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.6
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/7/2024" aria-label="07/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.7
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/8/2024" aria-label="08/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.8
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="-1" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="9/9/2024" aria-label="09/09/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.9
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" data-disabled="" tabindex="-1" disabled="" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/1/2024" aria-label="01/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.10
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" data-disabled="" tabindex="-1" disabled="" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/2/2024" aria-label="02/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.11
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" data-disabled="" tabindex="-1" disabled="" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/3/2024" aria-label="03/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.12
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" data-disabled="" tabindex="-1" disabled="" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/4/2024" aria-label="04/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.13
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" data-disabled="" tabindex="-1" disabled="" data-slot="button" data-ui="button" data-size="icon" data-variant="ghost" data-color="secondary" data-day="10/5/2024" aria-label="05/10/2024" class="group/button border-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-calendar--disabled-days&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.14
+
+### core-components-date-picker--default - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_0_" aria-label="วันที่" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--default&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-date-time-picker--appointment - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_0_" aria-label="เลือกวันที่" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-time-picker--appointment&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_3_" aria-label="เวลา" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-time-picker--appointment&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+
+### core-components-date-picker--range - aria-hidden-focus
+
+Ensure aria-hidden elements are not focusable nor contain focusable elements
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.1
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.2
+
+### core-components-date-picker--range - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_5_" aria-label="ช่วงวันที่" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--range&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-shadcn-catalog--form-keyboard - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <a data-slot="breadcrumb-link" class="inline-flex items-center gap-1 text-[var(--cds-brand-primary-on-surface-default)] transition-colors hover:text-[var(--cds-brand-primary-content-strong)]" href="#catalog">Core</a>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="outline" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="ghost" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 4.13 (foreground color: #dc2626, background color: #fce9e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="destructive" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.5
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="link" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.6
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.7
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.8
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="lg" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.9
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" aria-pressed="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.10
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.11
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dropdown-menu-trigge..." data-ui="button" data-size="default" data-variant="outline" data-color="primary" aria-haspopup="menu" aria-expanded="false" id="base-ui-_r_2o_" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.12
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span data-slot="badge" data-variant="default" class="group/badge inline-f...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.13
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.14
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span data-slot="badge" data-variant="default" class="group/badge inline-f...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.15
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.16
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dialog-trigger" data-ui="button" data-size="default" data-variant="default" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_4j_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.17
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="sheet-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_4l_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.18
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="sheet-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_4n_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.19
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="tooltip-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="primary" id="base-ui-_r_4p_" data-base-ui-tooltip...="" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.20
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span class="hidden sm:block">Next</span>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.21
+
+### core-shadcn-catalog--form-keyboard - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_3n_" aria-label="เลือกวันที่" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_3q_" aria-label="เวลา" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--form-keyboard&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+
+### core-components-date-picker--birth - aria-hidden-focus
+
+Ensure aria-hidden elements are not focusable nor contain focusable elements
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--birth&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.1
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--birth&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.2
+
+### core-components-date-picker--birth - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_a_" aria-label="วันเกิด" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--birth&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-date-picker--states - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" data-disabled="" tabindex="0" disabled="" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_f_" aria-label="วันที่ปิดใช้งาน" data-base-ui-click-t...="" aria-haspopup="dialog" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--states&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_i_" aria-label="วันที่ผิดพลาด" aria-invalid="true" aria-describedby="_r_i_-description" data-base-ui-click-t...="" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--states&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+
+### core-components-time-picker--selected - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_5_" aria-label="Shift start" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--selected&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-time-picker--states - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" data-disabled="" tabindex="0" disabled="" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_8_" aria-label="เวลาปิดใช้งาน" data-base-ui-click-t...="" aria-haspopup="dialog" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--states&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_b_" aria-label="เวลาผิดพลาด" aria-invalid="true" aria-describedby="_r_b_-description" data-base-ui-click-t...="" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--states&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+
+### core-shadcn-catalog--navigation-and-overlays - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <a data-slot="breadcrumb-link" class="inline-flex items-center gap-1 text-[var(--cds-brand-primary-on-surface-default)] transition-colors hover:text-[var(--cds-brand-primary-content-strong)]" href="#catalog">Core</a>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.2
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="outline" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.3
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="ghost" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.4
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 4.13 (foreground color: #dc2626, background color: #fce9e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="destructive" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.5
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="link" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.6
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="sm" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.7
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.8
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="lg" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.9
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" aria-pressed="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.10
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.11
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dropdown-menu-trigge..." data-ui="button" data-size="default" data-variant="outline" data-color="primary" aria-haspopup="menu" aria-expanded="false" id="base-ui-_r_58_" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.12
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span data-slot="badge" data-variant="default" class="group/badge inline-f...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.13
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.14
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span data-slot="badge" data-variant="default" class="group/badge inline-f...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.15
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="button" data-ui="button" data-size="default" data-variant="default" data-color="primary" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.16
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #ffffff, background color: #1789fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dialog-trigger" data-ui="button" data-size="default" data-variant="default" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_73_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.17
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="sheet-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_75_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.18
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="sheet-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_77_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.19
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="tooltip-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="primary" id="base-ui-_r_79_" data-base-ui-tooltip...="" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.20
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <span class="hidden sm:block">Next</span>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.21
+
+### core-shadcn-catalog--navigation-and-overlays - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_67_" aria-label="เลือกวันที่" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_6a_" aria-label="เวลา" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-shadcn-catalog--navigation-and-overlays&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.2
+
+### core-components-time-picker--now-and-clear - aria-hidden-focus
+
+Ensure aria-hidden elements are not focusable nor contain focusable elements
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--now-and-clear&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.1
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--now-and-clear&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.2
+
+### core-components-time-picker--now-and-clear - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_e_" aria-label="เวลา" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--now-and-clear&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-date-picker--page-and-dialog - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dialog-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_p_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-components-date-picker--page-and-dialog - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_l_" aria-label="วันที่บนหน้า" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-date-picker--mobile-thai - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_11_" aria-label="เลือกวันที่สำหรับการ..." aria-describedby="_r_11_-description" data-base-ui-click-t...="" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-date-picker--mobile-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-time-picker--keyboard-and-cancel - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_j_" aria-label="เวลา" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--keyboard-and-cancel&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-time-picker--disabled-options - aria-hidden-focus
+
+Ensure aria-hidden elements are not focusable nor contain focusable elements
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--disabled-options&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.1
+- **Impact**: serious
+  **Message**: Fix all of the following:
+  Focusable content should have tabindex="-1", be removed from the DOM, or not be hidden with aria-hidden
+  **Element**: <span data-type="inside" aria-hidden="true" tabindex="0" data-base-ui-focus-guard="" style="clip-path: inset(50%); overflow: hidden; white-space: nowrap; border: 0px; padding: 0px; width: 1px; height: 1px; margin: 0px; position: fixed; top: 0px; left: 0px;"></span>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--disabled-options&addonPanel=storybook/a11y/panel&a11ySelection=violations.aria-hidden-focus.2
+
+### core-components-time-picker--disabled-options - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_o_" aria-label="เวลาที่อนุญาต" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--disabled-options&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-time-picker--page-and-dialog - color-contrast
+
+Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Element has insufficient color contrast of 3.5 (foreground color: #1789fa, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1
+  **Element**: <button type="button" tabindex="0" data-slot="dialog-trigger" data-ui="button" data-size="default" data-variant="outline" data-color="primary" data-base-ui-click-t...="" id="base-ui-_r_11_" aria-haspopup="dialog" aria-expanded="false" class="group/button inline-...">
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.color-contrast.1
+
+### core-components-time-picker--page-and-dialog - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_t_" aria-label="เวลาบนหน้า" data-base-ui-click-t...="" aria-haspopup="dialog" aria-expanded="false" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--page-and-dialog&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1
+
+### core-components-time-picker--mobile-thai - label-content-name-mismatch
+
+Ensure that elements labelled through their content must have their visible text as part of their accessible name
+
+#### Affected Elements
+- **Impact**: serious
+  **Message**: Fix any of the following:
+  Text inside the element is not included in the accessible name
+  **Element**: <button type="button" tabindex="0" data-slot="popover-trigger" data-ui="button" data-size="default" data-variant="ghost" data-color="secondary" data-picker-trigger="true" id="_r_19_" aria-label="เลือกเวลาสำหรับการนั..." aria-describedby="_r_19_-description" data-base-ui-click-t...="" ...>
+  **Inspect**: http://localhost:6006/?path=/story/core-components-time-picker--mobile-thai&addonPanel=storybook/a11y/panel&a11ySelection=violations.label-content-name-mismatch.1

@@ -11,7 +11,7 @@ const STEPS = [
 const rgb = (e: Element) => getComputedStyle(e).backgroundColor;
 
 const meta = {
-  title: "Core/Components/Stepper",
+  id: "core-components-stepper", title: "Design Systems/Core/Components/Stepper",
   tags: ["autodocs"],
   component: Stepper,
   args: { steps: STEPS },

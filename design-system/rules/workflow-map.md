@@ -74,10 +74,10 @@ flowchart TD
 | Step | Skill | What to do | Outcome and condition to continue |
 |---|---|---|---|
 | U1 Read the task and constraints | — | Identify the Product, code/Figma/docs scope, visual authority and what must not change | Edit only what is permitted; sending to Figma is not automatic |
-| U2 Lay out the cases and find what already exists | component-reuse-check (case planning) | Separate confirmed/proposed/unresolved; check actual components and props | A case list and reuse plan exist; a missing component goes to the Component flow |
+| U2 Lay out the cases and find what already exists | component-reuse-check (case planning) | Separate confirmed/proposed/unresolved; review state/journey coverage and actual DS mappings; report proposed responses and coverage in one case inventory | A case list and reuse plan exist; a missing component goes to the Component flow |
 | U3 Write or change the UI | shadcn, unslop; emil-design-eng if motion | Use existing tokens/contracts; keep mock data separate from real business rules | A prototype exists for review; do not change Core beyond scope |
 | U4 Update the docs | document | Check the related Markdown, Storybook and Figma docs; update the destinations that are in scope | State what was updated and what is pending; a description does not replace an on-canvas doc |
-| U5 Test and audit | component-audit | Check render, states, keyboard, responsive, reuse and the actual checks | If an in-scope error is found, return to U3; if a decision is needed, ask |
+| U5 Test and audit | component-audit, design-qa (when a visual target exists) | Check render, states, keyboard, responsive, reuse and the actual checks | If an in-scope error is found, return to U3; if a decision is needed, ask |
 | U6 Send the result for review | — | Send the latest preview/review with the check results and limitations | Do not claim everything passed when there is a fail/unverified item; feedback returns to U1 |
 
 ## Add a component
@@ -129,8 +129,8 @@ flowchart TD
 | F1 Read the latest Figma | figma:figma-design-to-code + audit (binding evidence gate) | Check the node, main component/override, variants, bindings and layout | Know the actual source and scope; if access is not possible, report it; do not guess |
 | F2 Find the code mapping | component-reuse-check, audit (map) | Find the equivalent and compare role/variant/size/behavior | If the mapping is unclear, propose and ask; do not assume identical names mean a match |
 | F3 Change the agreed code | figma:figma-design-to-code, shadcn, unslop | Change the consumer or Core according to scope; do not push old code over Figma | Keep the approved API; a new API or an out-of-scope business rule needs agreement |
-| F4 Update docs and check | document, component-audit | Use U4/U5 to test and compare the render with the requested Figma | In-scope problems go back to F3; conflicts go back to F2 |
-| F5 Report parity | component-audit (report format) | State matches / still differs / cannot be checked, with evidence | Do not call it a complete sync while gaps remain |
+| F4 Update docs and check | document, component-audit, design-qa | Use U4/U5 to test and compare the render with the requested Figma | In-scope problems go back to F3; conflicts go back to F2 |
+| F5 Report parity | design-qa | State matches / still differs / cannot be checked, with evidence | Do not call it a complete sync while gaps remain |
 
 ## Code to Figma
 
@@ -219,7 +219,7 @@ Each flow table above has a **Skill** column: load that skill when the step star
 | C1 Search what already exists; U2 Lay out the cases | component-reuse-check (includes case planning) |
 | U3 / C4 / F3 Write or change the UI | shadcn, unslop (automatic); emil-design-eng when motion is involved |
 | U4 Update the docs | document |
-| U5 / F4 Test and audit (code) | component-audit |
+| U5 / F4 Test and audit (code) | component-audit; design-qa for visual comparison |
 | F1–F2 / D5 / V2 Check or fix the Figma side | audit (token binding, naming, screen QA, map/fix) |
 | D1–D6 Code to Figma | code-to-figma, then the installed Figma plugin skills |
 | F1–F5 Figma to Code | figma:figma-design-to-code (plugin), then shadcn |
@@ -237,8 +237,8 @@ Start by stating the flow name and the current step code (for example "Figma to 
 
 This section is not in the original bundle. It is this repo's own rules layered on top of the flows above, and it does not conflict with the step order:
 
-- **Prototype PRs:** when the diff touches a Product prototype, the PR description lists full-page Storybook links (`<storybook preview URL>/iframe.html?id=<story-id>&viewMode=story`, no sidebar) built from real story IDs; see `pr-checklist` (Full-page prototype links). The Vercel preview needs a Vercel team login; say so and do not claim a link was opened unless it was.
-- **Screens and Canvas are one deliverable (user decided 2026-11-27):** in U3 and F3, creating or changing a screen, page or flow also creates or updates its Canvas, one page per flow with frames in step order; U5 and F4 run `npm run canvas:check`. Component-only work is exempt. Detail: `create-project`, "Canvas is built together with the screens".
+- **Prototype PRs:** when the diff touches a Product prototype, the PR description lists full-page Storybook links (`<storybook preview URL>/?path=/story/<story-id>&nav=0&panel=0`: Storybook sidebar hidden, ☰ brings it back; changed from `iframe.html` on 2026-11-28) built from real story IDs; see `pr-checklist` (Full-page prototype links). The Vercel preview needs a Vercel team login; say so and do not claim a link was opened unless it was.
+- **Screens and Canvas are one deliverable (user decided 2026-11-27):** in U3 and F3, creating or changing a screen, page or flow also creates or updates its Canvas, one page per flow with frames in step order; U5 and F4 run `npm run canvas:snapshots -- <board>` (still images the board shows, added 2026-11-28) and then `npm run canvas:check`. Component-only work is exempt. Detail: `create-project`, "Canvas is built together with the screens".
 - **Other people's work in the same checkout:** before editing, renaming, moving or committing, check `git status`; leave changes you did not make untouched, report them and ask whether that work is finished; verify the staged file list before committing (see `agent-rules.md`).
 - **Before opening or updating a PR, run `pr-checklist`** (it reuses the component-reuse-check and component-audit results for the same code revision and records the changelog entry), then report readiness; do not merge
 - **Always ask the user before committing** and do not push until told to (after F4/F5, U6, D6 or V5 finish, before entering the commit step). See CLAUDE.md at the root
@@ -253,3 +253,7 @@ This section is not in the original bundle. It is this repo's own rules layered 
   - Our base is Base UI (`components.json`: base-maia). ReUI has both a Base UI and a Radix version; use the Base UI version, and do not add Radix.
   - **Always ask before running `npx shadcn add`** because some components pull in extra packages (for example `@tanstack/react-table`, `@dnd-kit`, `recharts`); adding a dependency requires permission
   - If ReUI does not have it either, or the look is still unclear, ask the user before creating it; do not guess
+
+## Code–Design QA — 2026-11-28
+
+Use the external OpenAI `design-qa` skill at F4/F5 and U5 when an approved visual target exists. Follow [integration rules](../../rules/design-qa-integration.md). Compare source and rendered screenshots at the same viewport/state; preserve evidence and iteration history in `design-qa.md`. Missing evidence or unresolved P0/P1/P2 blocks parity acceptance. Audit-only tasks do not authorize fixes. This is agent QA, not automatic sync.

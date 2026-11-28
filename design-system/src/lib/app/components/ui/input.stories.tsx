@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
 import { Input } from "./input";
 const meta = {
-  title: "Core/Components/Input", tags: ["autodocs"], decorators: [(Story) => <div className="max-w-xl p-6"><Story /></div>], parameters: { controls: { disable: true }, docs: { description: { component: "ตัวอย่างจาก Core จริง แสดง subcomponents ที่ต้องประกอบร่วมกัน; ดู source สำหรับวิธีใช้. ไม่ใช่การรับรองทุก variant/state หรือ Figma parity." }, source: { code: "<Input aria-label=\"ชื่อผู้ใช้\" placeholder=\"กรอกชื่อผู้ใช้\" />", language: "tsx" } } },
+  id: "core-components-input", title: "Design Systems/Core/Components/Input", tags: ["autodocs"], decorators: [(Story) => <div className="max-w-xl p-6"><Story /></div>], parameters: { controls: { disable: true }, docs: { description: { component: "ตัวอย่างจาก Core จริง แสดง subcomponents ที่ต้องประกอบร่วมกัน; ดู source สำหรับวิธีใช้. ไม่ใช่การรับรองทุก variant/state หรือ Figma parity." }, source: { code: "<Input aria-label=\"ชื่อผู้ใช้\" placeholder=\"กรอกชื่อผู้ใช้\" />", language: "tsx" } } },
   component: Input
 } satisfies Meta;
 export default meta;

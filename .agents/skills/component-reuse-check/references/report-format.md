@@ -22,3 +22,7 @@ Use this same compact format for all three Cariva skills. Default to Thai; use t
 - Cite observed evidence: clickable absolute local file links with verified line numbers where possible; real story URLs/IDs or requirement sections otherwise. Never invent paths, IDs, test results or line numbers. A proposed case may cite its rationale as a proposal, not fabricate a requirement.
 - An unknown check is ตรวจไม่ได้ (cannot check), not a failure or a pass. Mixed results must name the important gap in ขอบเขต (scope). No score or claim of complete coverage from static inspection alone.
 - If multiple skills run together, give each the same short block and avoid reporting the same finding twice; cross-reference its owner skill. Integrate tool-mandated review links compactly where required.
+
+## Case-planning mode — 2026-11-28
+
+For screen/flow case discovery, the detailed inventory/coverage tables in [case-coverage-review.md](case-coverage-review.md) supersede the fixed five-column and eight-row limits above. Preserve overall result, scope, counts and next step; keep every case in the linked full inventory. Chat summaries use a table with case, certainty, gap/evidence, proposed response and decision needed. Never omit the proposed response or imply undisplayed cases passed. Certainty, implementation existence and executed QA outcomes remain separate. Pure reuse/duplicate reports retain the compact contract above.

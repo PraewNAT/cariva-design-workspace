@@ -24,6 +24,9 @@ Read `rules/agent-rules.md` for the project rules, `DESIGN.md` for visual guidan
 - Define an observable expected result and a way to open each case through stories/preview. Use existing IDs when they exist. Do not claim there is a board covering every case if one has not been built
 - If a business rule must be asked about, continue with the parts that do not depend on the answer, but do not guess the answer or treat silence as approval
 
+- Use the [case coverage review](../../.agents/skills/component-reuse-check/references/case-coverage-review.md) for relevant state coverage (including partial data), entry/result/recovery journeys, DS mapping, responsive/accessibility behavior and unresolved decisions. Keep one case inventory, with proposed responses in a table. Report confirmed/proposed/unanswered counts separately from implementation and actual QA coverage. Review only affected cases for small fixes.
+- For branched or consequential flows, use a fresh case reviewer when available and authorized; merge suggestions into that same inventory. Batch related decisions and preserve approved design choices. This adopts selected review ideas, not gstack's full workflow or automatic routing.
+
 ## 3. Find existing things before creating
 
 - Use `component-reuse-check` to search Core → current Product → other Products that are reachable according to ownership, including sub-parts such as sidebar, field, modal, pagination and icons. Capture the planned control-to-DS map before implementation and recheck native interactive JSX afterward; a raw HTML control with no DS comparison is an incomplete reuse check.
@@ -39,7 +42,7 @@ Read `rules/agent-rules.md` for the project rules, `DESIGN.md` for visual guidan
 - If Figma variables are changed, follow `rules/figma-variable-change-flow.md` for reading/comparing/updating, then continue with this workflow's check and report steps without re-running the same audit
 - Use Figma output only for the destination and direction that are part of the task. The default when a sync is requested is code → Figma, but a UI code change does not mean Figma must be written every time. Figma-first work does not force writing code unless asked. Check the relevant Figma skill before using the tools
 
-**Screens come with their Canvas (user decided 2026-11-27):** when this step creates or changes a screen, page or flow, create or update the Canvas in the same step, one Canvas page per flow with frames in step order (details and exceptions: `.agents/skills/create-project/SKILL.md`, "Canvas is built together with the screens"). Run `npm run canvas:check` in step 6.
+**Screens come with their Canvas (user decided 2026-11-27):** when this step creates or changes a screen, page or flow, create or update the Canvas in the same step, one Canvas page per flow with frames in step order (details and exceptions: `.agents/skills/create-project/SKILL.md`, "Canvas is built together with the screens"). In step 6 run `npm run canvas:snapshots -- <board>` (the board shows still images of the screens) and then `npm run canvas:check`.
 
 ## 5. Update stories and docs
 
@@ -297,3 +300,7 @@ This is a document of instructions and diagrams; it does not install a watcher, 
 ### Diagram review record
 
 Author: Codex following the mermaid-diagrams skill / Date: 25 November 2026 / Readers: DS team and both AIs / Goal: Markdown that supports Mermaid / Format: flowchart TD split into three questions / Alternative text: the tables and steps in the same section / Sources: the workflow and requirements in this workspace / Uncertainty: Product A/B and example paths are templates, not an implemented system / Check status: structure and paths checked by reading; parser or render in the target renderer not yet confirmed. Do not claim the rendered diagram passes until it has actually been tested
+
+## Code–Design parity gate — 2026-11-28
+
+At F4/F5, and U5 when an agreed visual target exists, load external `design-qa` alongside component-audit. Follow [integration rules](../../rules/design-qa-integration.md): paired screenshots, identical state/viewport, five fidelity surfaces, evidence and `passed`/`blocked` result. Recompare after authorized fixes; missing evidence cannot pass. No design target means report parity as unverified rather than invent a target.

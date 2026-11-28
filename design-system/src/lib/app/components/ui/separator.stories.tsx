@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
 import { Separator } from "./separator";
 const meta = {
-  title: "Core/Components/Separator",
+  id: "core-components-separator", title: "Design Systems/Core/Components/Separator",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

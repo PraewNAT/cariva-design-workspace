@@ -1,0 +1,1667 @@
+{
+  "docs": [
+    {
+      "id": "4648:15632",
+      "name": "📄 Avatar — Code contract & audit",
+      "pageId": "4315:9628",
+      "width": 1440,
+      "height": 2140,
+      "overflow": [],
+      "refs": [
+        {
+          "id": "4648:16013",
+          "name": "crv-avatar",
+          "mainId": "4315:10054"
+        },
+        {
+          "id": "4648:16018",
+          "name": "crv-avatar",
+          "mainId": "4315:10050"
+        },
+        {
+          "id": "4648:16024",
+          "name": "crv-avatar",
+          "mainId": "4315:10047"
+        },
+        {
+          "id": "4648:16032",
+          "name": "crv-avatar",
+          "mainId": "4315:10053"
+        },
+        {
+          "id": "4648:16037",
+          "name": "crv-avatar",
+          "mainId": "4315:10045"
+        },
+        {
+          "id": "4648:16042",
+          "name": "crv-avatar",
+          "mainId": "4315:10056"
+        },
+        {
+          "id": "4648:16047",
+          "name": "crv-avatar",
+          "mainId": "4315:10038"
+        },
+        {
+          "id": "4648:16052",
+          "name": "crv-avatar",
+          "mainId": "4315:10041"
+        },
+        {
+          "id": "6165:47",
+          "name": "crv-avatar",
+          "mainId": "4315:10044"
+        },
+        {
+          "id": "4648:16058",
+          "name": "crv-avatar-group",
+          "mainId": "4457:63655"
+        },
+        {
+          "id": "4648:16068",
+          "name": "crv-avatar-group",
+          "mainId": "4457:63671"
+        },
+        {
+          "id": "4648:16084",
+          "name": "crv-avatar-group",
+          "mainId": "4457:63693"
+        },
+        {
+          "id": "4648:16106",
+          "name": "crv-avatar-group",
+          "mainId": "4457:63721"
+        },
+        {
+          "id": "4648:15954",
+          "name": "message",
+          "mainId": "4537:130422"
+        }
+      ]
+    },
+    {
+      "id": "4537:146774",
+      "name": "📄 Combobox — Code contract & audit",
+      "pageId": "4453:12569",
+      "width": 1440,
+      "height": 1464,
+      "overflow": [],
+      "refs": [
+        {
+          "id": "4537:146795",
+          "name": "combobox",
+          "mainId": "4454:12709"
+        },
+        {
+          "id": "4537:146804",
+          "name": "combobox",
+          "mainId": "4454:12727"
+        },
+        {
+          "id": "4537:146813",
+          "name": "combobox",
+          "mainId": "4454:12739"
+        },
+        {
+          "id": "4537:146822",
+          "name": "combobox",
+          "mainId": "4454:12733"
+        },
+        {
+          "id": "4537:146847",
+          "name": "combobox",
+          "mainId": "6831:31311"
+        },
+        {
+          "id": "4537:146857",
+          "name": "crv-menu-item",
+          "mainId": "4454:12749"
+        },
+        {
+          "id": "4537:146862",
+          "name": "crv-menu-item",
+          "mainId": "4454:12746"
+        },
+        {
+          "id": "4537:146870",
+          "name": "crv-menu-item",
+          "mainId": "4454:12746"
+        },
+        {
+          "id": "4537:146878",
+          "name": "crv-menu-item",
+          "mainId": "4454:12752"
+        }
+      ]
+    },
+    {
+      "id": "4716:57628",
+      "name": "📄 Badge — Code contract & audit",
+      "pageId": "4518:82928",
+      "width": 1440,
+      "height": 2420,
+      "overflow": [],
+      "refs": [
+        {
+          "id": "4716:57960",
+          "name": "crv-badge",
+          "mainId": "4518:82970"
+        },
+        {
+          "id": "4716:57961",
+          "name": "crv-badge",
+          "mainId": "4518:82956"
+        },
+        {
+          "id": "4716:57962",
+          "name": "crv-badge",
+          "mainId": "4518:82957"
+        },
+        {
+          "id": "4716:57963",
+          "name": "crv-badge",
+          "mainId": "4518:82958"
+        },
+        {
+          "id": "4716:57964",
+          "name": "crv-badge",
+          "mainId": "4518:82959"
+        },
+        {
+          "id": "4716:57965",
+          "name": "crv-badge",
+          "mainId": "4518:82960"
+        },
+        {
+          "id": "4716:57984",
+          "name": "crv-badge",
+          "mainId": "4518:82961"
+        },
+        {
+          "id": "4716:57986",
+          "name": "crv-badge",
+          "mainId": "4518:82962"
+        },
+        {
+          "id": "4716:57988",
+          "name": "crv-badge",
+          "mainId": "4518:82963"
+        },
+        {
+          "id": "4716:57990",
+          "name": "crv-badge",
+          "mainId": "4518:82964"
+        },
+        {
+          "id": "4716:57992",
+          "name": "crv-badge",
+          "mainId": "4518:82965"
+        },
+        {
+          "id": "4716:57994",
+          "name": "crv-badge",
+          "mainId": "4518:82966"
+        }
+      ]
+    },
+    {
+      "id": "4716:45214",
+      "name": "📄 Bottom Sheet — Code contract & audit",
+      "pageId": "4481:19038",
+      "width": 1958,
+      "height": 2867,
+      "overflow": [],
+      "refs": [
+        {
+          "id": "4716:46029",
+          "name": "crv-bottom-sheet-header",
+          "mainId": "4485:31730"
+        },
+        {
+          "id": "4736:147143",
+          "name": "crv-bottom-sheet-header",
+          "mainId": "4485:31730"
+        },
+        {
+          "id": "4716:46042",
+          "name": "crv-bottom-sheet-header",
+          "mainId": "4485:31718"
+        },
+        {
+          "id": "4716:46098",
+          "name": "crv-bottom-sheet-content",
+          "mainId": "4485:31743"
+        },
+        {
+          "id": "4716:46282",
+          "name": "crv-bottom-sheet-content",
+          "mainId": "4485:31811"
+        },
+        {
+          "id": "4716:46626",
+          "name": "crv-bottom-sheet-header",
+          "mainId": "4485:31730"
+        }
+      ]
+    },
+    {
+      "id": "4713:2014",
+      "name": "📄 Card — Code contract & audit",
+      "pageId": "4536:123342",
+      "width": 1440,
+      "height": 4712,
+      "overflow": [],
+      "refs": [
+        {
+          "id": "4713:3003",
+          "name": "card-horizontal",
+          "mainId": "4657:29039"
+        },
+        {
+          "id": "4713:3006",
+          "name": "card-horizontal",
+          "mainId": "4570:20529"
+        },
+        {
+          "id": "6166:146",
+          "name": "card-horizontal",
+          "mainId": "4657:29040"
+        },
+        {
+          "id": "4713:3129",
+          "name": "card-vertical",
+          "mainId": "4570:20743"
+        },
+        {
+          "id": "6166:189",
+          "name": "card-vertical",
+          "mainId": "4657:31021"
+        },
+        {
+          "id": "4713:3148",
+          "name": "card-small-horizontal",
+          "mainId": "4570:20655"
+        },
+        {
+          "id": "7228:60",
+          "name": "card-profile",
+          "mainId": "6552:31195"
+        },
+        {
+          "id": "7228:77",
+          "name": "card-profile",
+          "mainId": "6550:55334"
+        },
+        {
+          "id": "7228:94",
+          "name": "card-profile",
+          "mainId": "6550:55380"
+        },
+        {
+          "id": "7228:112",
+          "name": "card-metric",
+          "mainId": "6557:320"
+        },
+        {
+          "id": "7228:119",
+          "name": "card-metric",
+          "mainId": "6557:329"
+        }
+      ]
+    },
+    {
+      "id": "7228:128",
+      "name": "📄 Date / Time — Code contract & audit",
+      "pageId": "4294:5594",
+      "width": 1440,
+      "height": 2505,
+      "overflow": [],
+      "refs": [
+        {
+          "id": "7228:143",
+          "name": "Date Picker",
+          "mainId": "7204:61102"
+        },
+        {
+          "id": "7228:161",
+          "name": "Date Picker",
+          "mainId": "7204:61108"
+        },
+        {
+          "id": "7228:807",
+          "name": "Date Picker",
+          "mainId": "7204:61112"
+        },
+        {
+          "id": "7228:1380",
+          "name": "crv-time-picker",
+          "mainId": "7204:61365"
+        },
+        {
+          "id": "7228:1402",
+          "name": "crv-time-picker",
+          "mainId": "7204:61362"
+        },
+        {
+          "id": "7228:1663",
+          "name": "crv-time-picker",
+          "mainId": "7204:61360"
+        }
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "id": "4315:10055",
+      "name": "crv-avatar",
+      "properties": {
+        "initials#4315:20": {
+          "type": "TEXT",
+          "defaultValue": "OP"
+        },
+        "variant": {
+          "type": "VARIANT",
+          "defaultValue": "circular",
+          "variantOptions": [
+            "circular"
+          ]
+        },
+        "content": {
+          "type": "VARIANT",
+          "defaultValue": "text",
+          "variantOptions": [
+            "image",
+            "text",
+            "icon"
+          ]
+        },
+        "size": {
+          "type": "VARIANT",
+          "defaultValue": "large",
+          "variantOptions": [
+            "large",
+            "medium",
+            "small",
+            "xSmall"
+          ]
+        },
+        "badge": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4315:10054",
+          "name": "variant=circular, content=image, size=large, badge=false",
+          "w": 40,
+          "h": 40,
+          "r": 9999
+        },
+        {
+          "id": "4315:10053",
+          "name": "variant=circular, content=image, size=medium, badge=false",
+          "w": 32,
+          "h": 32,
+          "r": 9999
+        },
+        {
+          "id": "4315:10045",
+          "name": "variant=circular, content=image, size=small, badge=false",
+          "w": 24,
+          "h": 24,
+          "r": 9999
+        },
+        {
+          "id": "4315:10050",
+          "name": "variant=circular, content=text, size=large, badge=false",
+          "w": 40,
+          "h": 40,
+          "r": 9999
+        },
+        {
+          "id": "4315:10048",
+          "name": "variant=circular, content=text, size=medium, badge=false",
+          "w": 32,
+          "h": 32,
+          "r": 9999
+        },
+        {
+          "id": "4315:10043",
+          "name": "variant=circular, content=text, size=small, badge=false",
+          "w": 24,
+          "h": 24,
+          "r": 9999
+        },
+        {
+          "id": "4315:10047",
+          "name": "variant=circular, content=icon, size=large, badge=false",
+          "w": 40,
+          "h": 40,
+          "r": 9999
+        },
+        {
+          "id": "4315:10051",
+          "name": "variant=circular, content=icon, size=medium, badge=false",
+          "w": 32,
+          "h": 32,
+          "r": 9999
+        },
+        {
+          "id": "4315:10042",
+          "name": "variant=circular, content=icon, size=small, badge=false",
+          "w": 24,
+          "h": 24,
+          "r": 9999
+        },
+        {
+          "id": "4315:10049",
+          "name": "variant=circular, content=text, size=small, badge=true",
+          "w": 24,
+          "h": 24,
+          "r": 9999
+        },
+        {
+          "id": "4315:10046",
+          "name": "variant=circular, content=text, size=medium, badge=true",
+          "w": 32,
+          "h": 32,
+          "r": 9999
+        },
+        {
+          "id": "4315:10041",
+          "name": "variant=circular, content=text, size=large, badge=true",
+          "w": 40,
+          "h": 40,
+          "r": 9999
+        },
+        {
+          "id": "4315:10044",
+          "name": "variant=circular, content=icon, size=large, badge=true",
+          "w": 40,
+          "h": 40,
+          "r": 9999
+        },
+        {
+          "id": "4315:10039",
+          "name": "variant=circular, content=icon, size=medium, badge=true",
+          "w": 32,
+          "h": 32,
+          "r": 9999
+        },
+        {
+          "id": "4315:10040",
+          "name": "variant=circular, content=icon, size=small, badge=true",
+          "w": 24,
+          "h": 24,
+          "r": 9999
+        },
+        {
+          "id": "4315:10038",
+          "name": "variant=circular, content=image, size=large, badge=true",
+          "w": 40,
+          "h": 40,
+          "r": 9999
+        },
+        {
+          "id": "4315:10037",
+          "name": "variant=circular, content=image, size=medium, badge=true",
+          "w": 32,
+          "h": 32,
+          "r": 9999
+        },
+        {
+          "id": "4315:10052",
+          "name": "variant=circular, content=image, size=small, badge=true",
+          "w": 24,
+          "h": 24,
+          "r": 9999
+        },
+        {
+          "id": "4315:10056",
+          "name": "variant=circular, content=image, size=xSmall, badge=false",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4315:10060",
+          "name": "variant=circular, content=icon, size=xSmall, badge=false",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4315:10065",
+          "name": "variant=circular, content=text, size=xSmall, badge=false",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4315:10131",
+          "name": "variant=circular, content=text, size=xSmall, badge=true",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4315:10130",
+          "name": "variant=circular, content=icon, size=xSmall, badge=true",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4315:10129",
+          "name": "variant=circular, content=image, size=xSmall, badge=true",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        }
+      ]
+    },
+    {
+      "id": "4457:63950",
+      "name": "crv-avatar-group",
+      "properties": {
+        "size": {
+          "type": "VARIANT",
+          "defaultValue": "large",
+          "variantOptions": [
+            "large",
+            "medium",
+            "small",
+            "xSmall"
+          ]
+        },
+        "max": {
+          "type": "VARIANT",
+          "defaultValue": "2",
+          "variantOptions": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4457:63655",
+          "name": "size=large, max=2",
+          "w": 72,
+          "h": 44,
+          "r": 0
+        },
+        {
+          "id": "4457:63671",
+          "name": "size=large, max=3",
+          "w": 100,
+          "h": 44,
+          "r": 0
+        },
+        {
+          "id": "4457:63693",
+          "name": "size=large, max=4",
+          "w": 124,
+          "h": 44,
+          "r": 0
+        },
+        {
+          "id": "4457:63721",
+          "name": "size=large, max=5",
+          "w": 156,
+          "h": 44,
+          "r": 0
+        },
+        {
+          "id": "4457:63731",
+          "name": "size=medium, max=2",
+          "w": 58,
+          "h": 36,
+          "r": 0
+        },
+        {
+          "id": "4457:63747",
+          "name": "size=medium, max=3",
+          "w": 80,
+          "h": 36,
+          "r": 0
+        },
+        {
+          "id": "4457:63769",
+          "name": "size=medium, max=4",
+          "w": 102,
+          "h": 36,
+          "r": 0
+        },
+        {
+          "id": "4457:63797",
+          "name": "size=medium, max=5",
+          "w": 124,
+          "h": 36,
+          "r": 0
+        },
+        {
+          "id": "4457:63807",
+          "name": "size=small, max=2",
+          "w": 44,
+          "h": 28,
+          "r": 0
+        },
+        {
+          "id": "4457:63823",
+          "name": "size=small, max=3",
+          "w": 60,
+          "h": 28,
+          "r": 0
+        },
+        {
+          "id": "4457:63845",
+          "name": "size=small, max=4",
+          "w": 76,
+          "h": 28,
+          "r": 0
+        },
+        {
+          "id": "4457:63873",
+          "name": "size=small, max=5",
+          "w": 92,
+          "h": 28,
+          "r": 0
+        },
+        {
+          "id": "4457:63883",
+          "name": "size=xSmall, max=2",
+          "w": 34,
+          "h": 22,
+          "r": 0
+        },
+        {
+          "id": "4457:63899",
+          "name": "size=xSmall, max=3",
+          "w": 46,
+          "h": 22,
+          "r": 0
+        },
+        {
+          "id": "4457:63921",
+          "name": "size=xSmall, max=4",
+          "w": 58,
+          "h": 22,
+          "r": 0
+        },
+        {
+          "id": "4457:63949",
+          "name": "size=xSmall, max=5",
+          "w": 70,
+          "h": 22,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": "4454:12745",
+      "name": "combobox",
+      "properties": {
+        "helperTextVisible#4537:157": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "errorMessageVisible#6856:79": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "helperText#6856:98": {
+          "type": "TEXT",
+          "defaultValue": "Help text"
+        },
+        "errorMessage#6856:117": {
+          "type": "TEXT",
+          "defaultValue": "Error message"
+        },
+        "label#6875:99": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "labelVisible#6875:118": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "placeholder#6875:137": {
+          "type": "TEXT",
+          "defaultValue": "Search or select..."
+        },
+        "value#6875:156": {
+          "type": "TEXT",
+          "defaultValue": "Selected value"
+        },
+        "size": {
+          "type": "VARIANT",
+          "defaultValue": "lg",
+          "variantOptions": [
+            "default",
+            "lg"
+          ]
+        },
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "focused"
+          ]
+        },
+        "filled": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        },
+        "disabled": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        },
+        "error": {
+          "type": "VARIANT",
+          "defaultValue": "false",
+          "variantOptions": [
+            "false",
+            "true"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4454:12673",
+          "name": "size=default, state=default, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "4454:12679",
+          "name": "size=default, state=hover, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "4454:12685",
+          "name": "size=default, state=focused, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "4454:12691",
+          "name": "size=default, state=default, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "4454:12697",
+          "name": "size=default, state=default, filled=false, disabled=true, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "4454:12703",
+          "name": "size=default, state=default, filled=false, disabled=false, error=true",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "4454:12709",
+          "name": "size=lg, state=default, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "4454:12715",
+          "name": "size=lg, state=hover, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "4454:12721",
+          "name": "size=lg, state=focused, filled=false, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "4454:12727",
+          "name": "size=lg, state=default, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "4454:12733",
+          "name": "size=lg, state=default, filled=false, disabled=true, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "4454:12739",
+          "name": "size=lg, state=default, filled=false, disabled=false, error=true",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "6831:31303",
+          "name": "size=lg, state=hover, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "6831:31311",
+          "name": "size=lg, state=focused, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "6831:31319",
+          "name": "size=lg, state=default, filled=true, disabled=false, error=true",
+          "w": 320,
+          "h": 92,
+          "r": 0
+        },
+        {
+          "id": "6831:31335",
+          "name": "size=default, state=hover, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "6831:31343",
+          "name": "size=default, state=focused, filled=true, disabled=false, error=false",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        },
+        {
+          "id": "6831:31351",
+          "name": "size=default, state=default, filled=true, disabled=false, error=true",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": "4518:82967",
+      "name": "crv-badge",
+      "properties": {
+        "badgeContent#4518:51": {
+          "type": "TEXT",
+          "defaultValue": "1"
+        },
+        "Glow#5466:0": {
+          "type": "BOOLEAN",
+          "defaultValue": false
+        },
+        "variant": {
+          "type": "VARIANT",
+          "defaultValue": "dot",
+          "variantOptions": [
+            "dot",
+            "standard"
+          ]
+        },
+        "color": {
+          "type": "VARIANT",
+          "defaultValue": "primary",
+          "variantOptions": [
+            "primary",
+            "error",
+            "success",
+            "warning",
+            "info",
+            "default"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4518:82956",
+          "name": "variant=dot, color=error",
+          "w": 8,
+          "h": 8,
+          "r": 9999
+        },
+        {
+          "id": "4518:82970",
+          "name": "variant=dot, color=primary",
+          "w": 8,
+          "h": 8,
+          "r": 9999
+        },
+        {
+          "id": "4518:82957",
+          "name": "variant=dot, color=success",
+          "w": 8,
+          "h": 8,
+          "r": 9999
+        },
+        {
+          "id": "4518:82958",
+          "name": "variant=dot, color=warning",
+          "w": 8,
+          "h": 8,
+          "r": 9999
+        },
+        {
+          "id": "4518:82959",
+          "name": "variant=dot, color=info",
+          "w": 8,
+          "h": 8,
+          "r": 9999
+        },
+        {
+          "id": "4518:82960",
+          "name": "variant=dot, color=default",
+          "w": 8,
+          "h": 8,
+          "r": 9999
+        },
+        {
+          "id": "4518:82961",
+          "name": "variant=standard, color=primary",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4518:82962",
+          "name": "variant=standard, color=error",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4518:82963",
+          "name": "variant=standard, color=success",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4518:82964",
+          "name": "variant=standard, color=warning",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4518:82965",
+          "name": "variant=standard, color=info",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        },
+        {
+          "id": "4518:82966",
+          "name": "variant=standard, color=default",
+          "w": 20,
+          "h": 20,
+          "r": 9999
+        }
+      ]
+    },
+    {
+      "id": "4485:31705",
+      "name": "crv-bottom-sheet-header",
+      "properties": {
+        "showTopColor#4485:9": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showIcon#4485:12": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Icon#4485:15": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "3646:17368",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "130d92f977abe8cd1b002eb8a08885d22d82ce95"
+            }
+          ]
+        },
+        "type": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Search"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4485:31718",
+          "name": "type=Search",
+          "w": 375,
+          "h": 152
+        },
+        {
+          "id": "4485:31730",
+          "name": "type=Default",
+          "w": 375,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "id": "4485:31742",
+      "name": "crv-bottom-sheet-content",
+      "properties": {
+        "showKeyboard#4488:30": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showScrollBar#4488:33": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "contentSlot#4488:36": {
+          "type": "SLOT",
+          "description": "",
+          "slotSettings": {
+            "stretchChildOnInsert": true,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": []
+        },
+        "type": {
+          "type": "VARIANT",
+          "defaultValue": "single choice",
+          "variantOptions": [
+            "single choice"
+          ]
+        },
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "selected"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4485:31743",
+          "name": "type=single choice, state=default",
+          "w": 375,
+          "h": 747
+        },
+        {
+          "id": "4485:31811",
+          "name": "type=single choice, state=selected",
+          "w": 375,
+          "h": 747
+        }
+      ]
+    },
+    {
+      "id": "4570:20745",
+      "name": "card-horizontal",
+      "properties": {
+        "slot#4570:8": {
+          "type": "SLOT",
+          "description": "",
+          "slotSettings": {
+            "stretchChildOnInsert": false,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": []
+        },
+        "showDescription#4570:9": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showTopMessage#4570:10": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showTag#4657:10": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "ShowImg#4713:0": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "imagePosition": {
+          "type": "VARIANT",
+          "defaultValue": "right",
+          "variantOptions": [
+            "absolute",
+            "right",
+            "left"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4570:20529",
+          "name": "imagePosition=absolute",
+          "w": 420,
+          "h": 190,
+          "r": 16
+        },
+        {
+          "id": "4657:29039",
+          "name": "imagePosition=right",
+          "w": 420,
+          "h": 190,
+          "r": 16
+        },
+        {
+          "id": "4657:29040",
+          "name": "imagePosition=left",
+          "w": 420,
+          "h": 190,
+          "r": 16
+        }
+      ]
+    },
+    {
+      "id": "4657:31022",
+      "name": "card-vertical",
+      "properties": {
+        "showTag#4657:18": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "slot#4657:19": {
+          "type": "SLOT",
+          "description": "",
+          "slotSettings": {
+            "stretchChildOnInsert": false,
+            "displayEmptyByDefault": false,
+            "minChildren": null,
+            "maxChildren": null,
+            "allowPreferredValuesOnly": false
+          },
+          "preferredValues": []
+        },
+        "showButton#4657:22": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "showImg#4657:25": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "button": {
+          "type": "VARIANT",
+          "defaultValue": "1",
+          "variantOptions": [
+            "2",
+            "1"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "4570:20743",
+          "name": "button=1",
+          "w": 330,
+          "h": 370.66668701171875,
+          "r": 16
+        },
+        {
+          "id": "4657:31021",
+          "name": "button=2",
+          "w": 330,
+          "h": 370.66668701171875,
+          "r": 16
+        }
+      ]
+    },
+    {
+      "id": "6550:55333",
+      "name": "card-profile",
+      "properties": {
+        "name#6550:0": {
+          "type": "TEXT",
+          "defaultValue": "Name"
+        },
+        "identifier#6550:1": {
+          "type": "TEXT",
+          "defaultValue": "Identifier"
+        },
+        "showDetails#6550:2": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "label1#6550:3": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "value1#6550:4": {
+          "type": "TEXT",
+          "defaultValue": "Value"
+        },
+        "label2#6550:5": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "value2#6550:6": {
+          "type": "TEXT",
+          "defaultValue": "Value"
+        },
+        "showAvatar#6553:4": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "style": {
+          "type": "VARIANT",
+          "defaultValue": "subtle",
+          "variantOptions": [
+            "subtle",
+            "white",
+            "outlined"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "6552:31195",
+          "name": "style=subtle",
+          "w": 320,
+          "h": 116,
+          "r": 12
+        },
+        {
+          "id": "6550:55334",
+          "name": "style=white",
+          "w": 320,
+          "h": 116,
+          "r": 12
+        },
+        {
+          "id": "6550:55380",
+          "name": "style=outlined",
+          "w": 320,
+          "h": 116,
+          "r": 12
+        }
+      ]
+    },
+    {
+      "id": "6557:330",
+      "name": "card-metric",
+      "properties": {
+        "label#6557:0": {
+          "type": "TEXT",
+          "defaultValue": "Label"
+        },
+        "unit#6557:3": {
+          "type": "TEXT",
+          "defaultValue": "Unit"
+        },
+        "value#6557:6": {
+          "type": "TEXT",
+          "defaultValue": "Value"
+        },
+        "status": {
+          "type": "VARIANT",
+          "defaultValue": "normal",
+          "variantOptions": [
+            "normal",
+            "abnormal"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "6557:320",
+          "name": "status=normal",
+          "w": 90,
+          "h": 56,
+          "r": 12
+        },
+        {
+          "id": "6557:329",
+          "name": "status=abnormal",
+          "w": 90,
+          "h": 56,
+          "r": 12
+        }
+      ]
+    },
+    {
+      "id": "7204:61101",
+      "name": "Date Picker",
+      "properties": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "focussed",
+            "Date Range",
+            "Birth"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61102",
+          "name": "State=default",
+          "w": 320,
+          "h": 40,
+          "r": 0
+        },
+        {
+          "id": "7204:61104",
+          "name": "State=focussed",
+          "w": 320,
+          "h": 374,
+          "r": 0
+        },
+        {
+          "id": "7204:61108",
+          "name": "State=Date Range",
+          "w": 320,
+          "h": 374,
+          "r": 0
+        },
+        {
+          "id": "7204:61112",
+          "name": "State=Birth",
+          "w": 320,
+          "h": 374,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61116",
+      "name": "crv-calendar-day",
+      "properties": {
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Default",
+          "variantOptions": [
+            "Default",
+            "Hover",
+            "Active",
+            "Disabled",
+            "Range",
+            "Range start",
+            "Range end"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61117",
+          "name": "State=Default",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0
+        },
+        {
+          "id": "7204:61119",
+          "name": "State=Hover",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0
+        },
+        {
+          "id": "7204:61121",
+          "name": "State=Active",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0
+        },
+        {
+          "id": "7204:61123",
+          "name": "State=Disabled",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0
+        },
+        {
+          "id": "7204:61125",
+          "name": "State=Range",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0
+        },
+        {
+          "id": "7204:61128",
+          "name": "State=Range start",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0
+        },
+        {
+          "id": "7204:61131",
+          "name": "State=Range end",
+          "w": 42.28571319580078,
+          "h": 40,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61134",
+      "name": "crv-calendar",
+      "properties": {
+        "Selection": {
+          "type": "VARIANT",
+          "defaultValue": "Single",
+          "variantOptions": [
+            "Single",
+            "Range",
+            "Birth"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61135",
+          "name": "Selection=Single",
+          "w": 296,
+          "h": 300,
+          "r": 0
+        },
+        {
+          "id": "7204:61198",
+          "name": "Selection=Range",
+          "w": 296,
+          "h": 300,
+          "r": 0
+        },
+        {
+          "id": "7204:61261",
+          "name": "Selection=Birth",
+          "w": 296,
+          "h": 300,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61325",
+      "name": "crv-time-option",
+      "properties": {
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "disabled",
+            "hover",
+            "selected"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61326",
+          "name": "state=default",
+          "w": 80,
+          "h": 32,
+          "r": 0
+        },
+        {
+          "id": "7204:61328",
+          "name": "state=hover",
+          "w": 80,
+          "h": 32,
+          "r": 0
+        },
+        {
+          "id": "7204:61330",
+          "name": "state=selected",
+          "w": 80,
+          "h": 32,
+          "r": 0
+        },
+        {
+          "id": "7204:61332",
+          "name": "state=disabled",
+          "w": 80,
+          "h": 32,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61334",
+      "name": "crv-time-column",
+      "properties": {
+        "type": {
+          "type": "VARIANT",
+          "defaultValue": "hour",
+          "variantOptions": [
+            "hour",
+            "minute"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61335",
+          "name": "type=hour",
+          "w": 96,
+          "h": 236,
+          "r": 0
+        },
+        {
+          "id": "7204:61342",
+          "name": "type=minute",
+          "w": 96,
+          "h": 196,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "id": "7204:61359",
+      "name": "crv-time-picker",
+      "properties": {
+        "state": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "selected",
+            "focus",
+            "default",
+            "disabled",
+            "error"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "id": "7204:61360",
+          "name": "state=selected",
+          "w": 320,
+          "h": 60,
+          "r": 0
+        },
+        {
+          "id": "7204:61362",
+          "name": "state=focus",
+          "w": 320,
+          "h": 363,
+          "r": 0
+        },
+        {
+          "id": "7204:61365",
+          "name": "state=default",
+          "w": 320,
+          "h": 60,
+          "r": 0
+        },
+        {
+          "id": "7204:61367",
+          "name": "state=disabled",
+          "w": 320,
+          "h": 60,
+          "r": 0
+        },
+        {
+          "id": "7204:61369",
+          "name": "state=error",
+          "w": 320,
+          "h": 80,
+          "r": 0
+        }
+      ]
+    }
+  ],
+  "keyboard": [
+    {
+      "id": "4716:46098",
+      "showKeyboard": false
+    },
+    {
+      "id": "4716:46282",
+      "showKeyboard": false
+    }
+  ],
+  "unchangedContractSets": 16,
+  "componentApiOrGeometryChanges": [],
+  "verifiedInstanceCount": 58
+}

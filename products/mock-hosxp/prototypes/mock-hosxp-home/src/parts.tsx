@@ -6,7 +6,7 @@ import micIcon from "@material-symbols/svg-400/rounded/mic-fill.svg";
 import thumbUpIcon from "@material-symbols/svg-400/rounded/thumb_up.svg";
 import thumbUpFilledIcon from "@material-symbols/svg-400/rounded/thumb_up-fill.svg";
 import thumbDownIcon from "@material-symbols/svg-400/rounded/thumb_down.svg";
-import sparkleIcon from "@/lib/products/mock-mira/components/assets/recorder/transcribe-icon.svg";
+import sparkleIcon from "@/lib/design-systems/mira/components/assets/recorder/transcribe-icon.svg";
 import { Button } from "@/lib/app/components/ui/button";
 import { Chip } from "@/lib/app/components/ui/chip";
 import { Textarea } from "@/lib/app/components/ui/textarea";

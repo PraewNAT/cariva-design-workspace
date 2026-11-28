@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
 import { ScrollArea } from "./scroll-area";
 const meta = {
-  title: "Core/Components/Scroll Area",
+  id: "core-components-scroll-area", title: "Design Systems/Core/Components/Scroll Area",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

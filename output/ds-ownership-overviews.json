@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "id": "design-systems-core-overview--docs",
+      "content": "Core Design System\n\nประเภท: Design System · สถานะ Draft\n\nพื้นฐานและ component ที่ใช้ร่วมกันหลาย Design System เช่น Button, Input และ Dialog\n\nDesign Systems ที่ต่อยอด Core\nDesign System\tสถานะ\nMira\tdraft\n\nCore ไม่ import component จาก Mira หรือหน้าจอ Product ส่วน Mira และ Product ใช้ Core ได้\n\nSource ของ primitive ปัจจุบันยังอยู่ที่ design-system/src/lib/app/components/ และ foundations ที่ design-system/src/lib/core/design-system/; การจัดกลุ่ม Storybook ไม่ได้เปลี่ยน API หรือ token ของ Core",
+      "metrics": {
+        "minFont": 13,
+        "rows": 1
+      }
+    },
+    {
+      "id": "design-systems-mira-overview--docs",
+      "content": "Mira Design System\n\nประเภท: Design System · Extends Core · สถานะ Draft / mock implementation\n\nMira รวม component และ theme สำหรับ Product ที่เลือกใช้ ไม่ใช่ชื่อโปรเจกต์หน้าจอ\n\nProduct ที่ใช้ DS นี้\nProduct\tสถานะ\tการใช้งาน\nMock HosXP\tmock\tCore primitives plus MiraRecorder; Mira theme remains scoped to its components, not applied globally to every HosXP control.\nส่วนประกอบ\nFoundations: Mira Semantic tokens สำหรับ Workflow Card แยกจาก Core tokens\nComponents: Recorder, Workflow Card, Credit Badge และ Credit Tooltip\nProduct เป็นเจ้าของหน้าจอ ข้อมูลและ flow; Mira DS ไม่จัดการ API, HIS หรือ routing ของ HosXP\n\nSource: design-system/src/lib/design-systems/mira/ · Registry: workspace/catalog.json\n\nการจัดประเภทนี้คง implementation เดิมไว้ ไม่ได้ประกาศ release หรือยืนยัน production readiness",
+      "metrics": {
+        "minFont": 13,
+        "rows": 1
+      }
+    },
+    {
+      "id": "design-systems-mira-foundations--docs",
+      "content": "Mira Foundations\n\nDesign System: Mira · พื้นฐานร่วม: Core\n\nตารางนี้อ่านจาก token snapshot ที่ใช้อ้างอิงของ Mira Semantic โดยตรง ไม่ใช่สี Product HosXP ชุดใหม่ และไม่เปลี่ยน Core theme\n\nToken\tค่าใน snapshot\ncolor/card/blue/background/start\t#eef9ff\ncolor/card/blue/background/end\t#d8f0ff\ncolor/card/blue/icon-bg\t#bae6ff\ncolor/card/blue/content/strong\t#164e92\ncolor/card/blue/content/subtle\t#2da4ff\ncolor/card/emerald/background/start\t#ecfdf5\ncolor/card/emerald/background/end\t#d1fae5\ncolor/card/emerald/icon-bg\t#a7f3d0\ncolor/card/emerald/content/strong\t#064e3b\ncolor/card/emerald/content/subtle\t#10b981\ncolor/card/cyan/background/start\t#ebfeff\ncolor/card/cyan/background/end\t#cdfbff\ncolor/card/cyan/icon-bg\t#a1f5ff\ncolor/card/cyan/content/strong\t#134f66\ncolor/card/cyan/content/subtle\t#00bcdc\ncolor/card/pink/background/start\t#fdf2f8\ncolor/card/pink/background/end\t#fce7f3\ncolor/card/pink/icon-bg\t#fbcfe8\ncolor/card/pink/content/strong\t#831843\ncolor/card/pink/content/subtle\t#ec4899\ncolor/card/purple/background/start\t#faf5ff\ncolor/card/purple/background/end\t#f3e8ff\ncolor/card/purple/icon-bg\t#e9d5ff\ncolor/card/purple/content/strong\t#581c87\ncolor/card/purple/content/subtle\t#a855f7\n\nSource collection: Mira Semantic · Mode: Mode 1 · Snapshot: 2026-11-27\n\nTypography อ้างอิง Product Style roles ของ Mira: UI Aktiv Grotesk Thai และ Display Malila ตาม mapping ที่บันทึกไว้ การโหลดฟอนต์/ความตรงของ browser ต้องตรวจแยก ไม่รับรองจากชื่อ family เพียงอย่างเดียว\n\nRuntime scoped theme: design-system/src/lib/design-systems/mira/theme/mira.css",
+      "metrics": {
+        "minFont": 13,
+        "rows": 25
+      }
+    },
+    {
+      "id": "products-mock-hosxp-overview--docs",
+      "content": "HosXP — Product Overview\n\nประเภท: Product · งานตัวอย่างปัจจุบัน: Mock HosXP\n\nใช้ Design System: Mira → Core\n\nHosXP คือโปรเจกต์หน้าจอและ flow ส่วน Mira คือชื่อ Design System ที่ใช้ ไม่ใช่ Product อีกตัว\n\nProduct ID\tDesign System\tสถานะ\nmock-hosxp\tMira + Core\tmock\nเปิดดูงาน\nPrototypes: หน้าจอและสถานะที่กดใช้งานได้ พร้อม sidebar เลือกงาน\nCanvas: เฟรมตาม flow จอหลักคู่ Mobile และเส้นโยง\nClaude Artifacts: ลิงก์งาน artifact ที่เก็บแยก\nขอบเขต DS ที่ใช้จริง\n\nใช้ Core primitives และ MiraRecorder; Mira theme ยัง scope อยู่กับ component ของ Mira ไม่ได้เปลี่ยน theme ของทุก control ใน HosXP ทั้งระบบ\n\nPrototype เป็น mock: ไม่เชื่อม backend, HIS หรือไมโครโฟนจริง การจัดกลุ่มใหม่นี้ไม่เปลี่ยนสถานะเป็น production\n\nRegistry: workspace/catalog.json · Prototype registry: workspace/prototypes.json",
+      "metrics": {
+        "minFont": 13,
+        "rows": 1
+      }
+    }
+  ],
+  "errors": []
+}

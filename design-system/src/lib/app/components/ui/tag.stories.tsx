@@ -4,7 +4,7 @@ import { CheckRounded } from "../app/icons";
 import { Tag, TagColor, tagColors } from "./tag";
 
 const meta = {
-  title: "Core/Components/Tag",
+  id: "core-components-tag", title: "Design Systems/Core/Components/Tag",
   tags: ["autodocs"],
   component: Tag,
   parameters: {

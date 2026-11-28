@@ -1,0 +1,29 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import catalog from '../../../../../workspace/catalog.json';
+
+<Meta title="Design Systems/Mira/Overview" />
+
+# Mira Design System
+
+**ประเภท: Design System** · Extends **Core** · สถานะ **Draft / mock implementation**
+
+Mira รวม component และ theme สำหรับ Product ที่เลือกใช้ ไม่ใช่ชื่อโปรเจกต์หน้าจอ
+
+## Product ที่ใช้ DS นี้
+
+<table>
+  <thead><tr><th>Product</th><th>สถานะ</th><th>การใช้งาน</th></tr></thead>
+  <tbody>
+{catalog.products.filter(product => product.designSystemId === 'mira').map(product => <tr key={product.id}><td>{product.name}</td><td>{product.status}</td><td>{product.integration}</td></tr>)}
+  </tbody>
+</table>
+
+## ส่วนประกอบ
+
+- **Foundations**: Mira Semantic tokens สำหรับ Workflow Card แยกจาก Core tokens
+- **Components**: Recorder, Workflow Card, Credit Badge และ Credit Tooltip
+- Product เป็นเจ้าของหน้าจอ ข้อมูลและ flow; Mira DS ไม่จัดการ API, HIS หรือ routing ของ HosXP
+
+Source: `design-system/src/lib/design-systems/mira/` · Registry: `workspace/catalog.json`
+
+การจัดประเภทนี้คง implementation เดิมไว้ ไม่ได้ประกาศ release หรือยืนยัน production readiness

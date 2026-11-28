@@ -1,0 +1,346 @@
+[
+  {
+    "kind": "time",
+    "geometry": {
+      "popup": {
+        "x": 32,
+        "y": 100,
+        "w": 192,
+        "h": 293,
+        "font": "\"IBM Plex Sans Thai\", sans-serif",
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "radius": "32px",
+        "padding": "0px",
+        "color": "rgb(15, 23, 42)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "trigger": {
+        "x": 32,
+        "y": 52,
+        "w": 320,
+        "h": 40,
+        "font": "\"IBM Plex Sans Thai\", sans-serif",
+        "size": "16px",
+        "line": "24px",
+        "weight": "400",
+        "radius": "9999px",
+        "padding": "8px 16px",
+        "color": "rgb(15, 23, 42)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "buttons": [
+        {
+          "x": 40,
+          "y": -24,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 40,
+          "y": 16,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 40,
+          "y": 56,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 40,
+          "y": 96,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 40,
+          "y": 136,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 40,
+          "y": 176,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 40,
+          "y": 216,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 40,
+          "y": 256,
+          "w": 79.5,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "8px 12px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "minFont": 12,
+      "images": [],
+      "pageOverflow": false
+    }
+  },
+  {
+    "keyboardHour23": "true",
+    "keyboardMinute15": "true"
+  },
+  {
+    "focusAfterClose": true,
+    "timeText": "23:15"
+  },
+  {
+    "kind": "date",
+    "geometry": {
+      "popup": {
+        "x": 19,
+        "y": 100,
+        "w": 296,
+        "h": 324,
+        "font": "\"IBM Plex Sans Thai\", sans-serif",
+        "size": "14px",
+        "line": "20px",
+        "weight": "400",
+        "radius": "32px",
+        "padding": "0px",
+        "color": "rgb(15, 23, 42)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "trigger": {
+        "x": 32,
+        "y": 52,
+        "w": 256,
+        "h": 40,
+        "font": "\"IBM Plex Sans Thai\", sans-serif",
+        "size": "16px",
+        "line": "24px",
+        "weight": "400",
+        "radius": "9999px",
+        "padding": "8px 16px",
+        "color": "rgb(15, 23, 42)",
+        "bg": "rgb(255, 255, 255)"
+      },
+      "buttons": [
+        {
+          "x": 31,
+          "y": 112,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 271,
+          "y": 112,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "weight": "500",
+          "radius": "9999px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 34.421875,
+          "y": 184,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "3.35544e+07px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 73.265625,
+          "y": 184,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "3.35544e+07px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 112.125,
+          "y": 184,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "3.35544e+07px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 150.984375,
+          "y": 184,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "3.35544e+07px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 189.84375,
+          "y": 184,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "3.35544e+07px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 228.703125,
+          "y": 184,
+          "w": 32,
+          "h": 32,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "12px",
+          "line": "16px",
+          "weight": "500",
+          "radius": "3.35544e+07px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "minFont": 12,
+      "images": [
+        {
+          "x": 39,
+          "y": 120,
+          "w": 16,
+          "h": 16,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "weight": "500",
+          "radius": "0px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "x": 279,
+          "y": 120,
+          "w": 16,
+          "h": 16,
+          "font": "\"IBM Plex Sans Thai\", sans-serif",
+          "size": "16px",
+          "line": "24px",
+          "weight": "500",
+          "radius": "0px",
+          "padding": "0px",
+          "color": "rgb(15, 23, 42)",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "pageOverflow": false
+    }
+  },
+  {
+    "calendarActiveElement": {
+      "tag": "BUTTON",
+      "role": null,
+      "slot": null
+    }
+  }
+]

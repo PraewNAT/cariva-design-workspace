@@ -4,7 +4,7 @@ import { AddRounded } from "../app/icons";
 import { LanguageSwitcher } from "../app/language-switcher";
 import { SegmentedControl, ToggleGroup, ToggleGroupItem } from "./toggle-group";
 const meta = {
-  title: "Core/Components/Toggle Group",
+  id: "core-components-toggle-group", title: "Design Systems/Core/Components/Toggle Group",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

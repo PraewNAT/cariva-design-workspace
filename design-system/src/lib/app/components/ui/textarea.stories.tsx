@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect } from "storybook/test";
 import { Textarea } from "./textarea";
 const meta = {
-  title: "Core/Components/Textarea",
+  id: "core-components-textarea", title: "Design Systems/Core/Components/Textarea",
   tags: ["autodocs"],
   decorators: [
     (Story) => (

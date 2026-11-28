@@ -1,0 +1,33 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import catalog from '../../workspace/catalog.json';
+
+<Meta title="Products/Mock HosXP/Overview" />
+
+# HosXP — Product Overview
+
+**ประเภท: Product** · งานตัวอย่างปัจจุบัน: **Mock HosXP**
+
+**ใช้ Design System: Mira → Core**
+
+HosXP คือโปรเจกต์หน้าจอและ flow ส่วน Mira คือชื่อ Design System ที่ใช้ ไม่ใช่ Product อีกตัว
+
+<table>
+  <thead><tr><th>Product ID</th><th>Design System</th><th>สถานะ</th></tr></thead>
+  <tbody>
+{catalog.products.filter(product => product.id === 'mock-hosxp').map(product => <tr key={product.id}><td>{product.id}</td><td>{catalog.designSystems.find(ds => ds.id === product.designSystemId)?.name} + Core</td><td>{product.status}</td></tr>)}
+  </tbody>
+</table>
+
+## เปิดดูงาน
+
+- **Prototypes**: หน้าจอและสถานะที่กดใช้งานได้ พร้อม sidebar เลือกงาน
+- **Canvas**: เฟรมตาม flow จอหลักคู่ Mobile และเส้นโยง
+- **Claude Artifacts**: ลิงก์งาน artifact ที่เก็บแยก
+
+## ขอบเขต DS ที่ใช้จริง
+
+ใช้ Core primitives และ MiraRecorder; Mira theme ยัง scope อยู่กับ component ของ Mira ไม่ได้เปลี่ยน theme ของทุก control ใน HosXP ทั้งระบบ
+
+Prototype เป็น mock: ไม่เชื่อม backend, HIS หรือไมโครโฟนจริง การจัดกลุ่มใหม่นี้ไม่เปลี่ยนสถานะเป็น production
+
+Registry: `workspace/catalog.json` · Prototype registry: `workspace/prototypes.json`

@@ -11,7 +11,7 @@ import {
 } from "../app/icons";
 import { Button } from "./button";
 const meta = {
-  title: "Core/Components/Button",
+  title: "Design Systems/Core/Components/Button",
   id: "core-button",
   component: Button,
   tags: ["autodocs"],

@@ -35,7 +35,7 @@ const skillDir = path.resolve(root, "../.agents/skills");
 const projectSkills = new Set(fs.readdirSync(skillDir).filter(n => fs.existsSync(path.join(skillDir, n, "SKILL.md"))));
 const claudeDir = path.resolve(root, "../.claude/skills");
 if (fs.existsSync(claudeDir)) for (const n of fs.readdirSync(claudeDir)) if (fs.existsSync(path.join(claudeDir, n, "SKILL.md"))) projectSkills.add(n);
-const isKnownSkill = name => projectSkills.has(name) || name.includes(":") || name === "artifact-diagramming" || name === "artifact-design";
+const isKnownSkill = name => projectSkills.has(name) || name === "design-qa" || name.includes(":") || name === "artifact-diagramming" || name === "artifact-design";
 const namesIn = text => text.replace(/\([^)]*\)/g, "").split(/[,;]| และ | or /).map(x => x.trim().split(/\s+/)[0]).filter(x => /^[a-z][a-z0-9:-]+$/.test(x));
 
 // 4. Per-flow checks.

@@ -22,7 +22,7 @@ import {
   SidebarProvider,
 } from "./sidebar";
 const meta = {
-  title: "Core/Components/Sidebar",
+  id: "core-components-sidebar", title: "Design Systems/Core/Components/Sidebar",
   tags: ["autodocs"],
   decorators: [
     (Story) => (
