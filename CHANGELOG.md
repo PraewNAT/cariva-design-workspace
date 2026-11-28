@@ -580,3 +580,7 @@ Follows the "Colorful Buttons" (fluid aurora backdrop) concept from freefrontend
 - Start Record now mounts the real Mira Product DS Recorder in HosXP; the user authorized this cross-Product dependency. HosXP owns pause/resume/stop, demo playback/seek, local discard confirmation and transcription feedback.
 - Added recording-only waveform animation with reduced-motion support; paused and transport states remain static. Removed duplicate HosXP header recording controls and the old microphone pulse.
 - Updated HosXP/Mira contracts and stories for recording, pause, stopped, playback, mobile and discard. No real microphone, audio upload or transcription API added.
+
+### 2026-11-29 — Storybook deployment module resolution
+
+แก้ Vercel build ที่ resolve `@storybook/addon-docs/blocks` จาก Product Overview MDX นอก package ไม่ได้ โดยผูก alias กับ dependency ของ `design-system` ผ่าน `import.meta.resolve` เช่นเดียวกับ Storybook test integration.
