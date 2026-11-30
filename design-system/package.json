@@ -17,7 +17,9 @@
     "storybook:coverage": "node scripts/check-story-coverage.js",
     "workflows:check": "node scripts/check-workflows.mjs",
     "canvas:check": "node scripts/check-canvas.mjs",
-    "canvas:snapshots": "node scripts/canvas-snapshots.mjs"
+    "canvas:snapshots": "node scripts/canvas-snapshots.mjs",
+    "sync:status": "node scripts/sync-status.mjs",
+    "sync:check": "node scripts/sync-status.mjs --check"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

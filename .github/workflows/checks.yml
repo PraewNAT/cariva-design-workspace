@@ -1,0 +1,49 @@
+# Runs the workspace's own checks on every pull request into main and on every push to main,
+# so a broken rule is caught whoever made the change (a person, Claude, Codex or another tool).
+# Vercel still builds and publishes the Storybook preview; this workflow only checks and never deploys.
+# Idea adapted from christinevall/ds-base-ui (MIT), .github/workflows/ci.yml.
+name: checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  design-system:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: design-system
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: design-system/package-lock.json
+      - run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Generated tokens match tokens.json
+        run: npm run tokens:check
+      - name: No MUI, Emotion or legacy imports
+        run: npm run migration:check
+      - name: Every Core component has a story file
+        run: npm run storybook:coverage
+      - name: Workflows pages match the workflow map and skills
+        run: npm run workflows:check
+      - name: Canvas boards and still images are up to date
+        run: npm run canvas:check
+      - name: Figma sync status report matches the Code Connect maps and Figma snapshot
+        run: npm run sync:check
+      - name: Build (type check included)
+        run: npm run build
+      - name: Build Storybook (includes Product prototypes)
+        run: npm run build-storybook -- --quiet

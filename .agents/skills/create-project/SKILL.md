@@ -94,6 +94,8 @@ The user confirmed on 27 November 2026: when creating or arranging a Canvas, pai
 
 Use the case-planning section of component-reuse-check for agreed cases; separate confirmed/proposed/unresolved; do not invent business rules to fill the board. Update stories/docs/mappings per what is actually implemented, then run component-audit on the final result and the affected consumers
 
+**"Components used" page (added 2026-11-30):** every prototype gets a docs page generated from its own source by `workspace/presentation/prototypeComponents.ts`: a `componentsUsed.ts` that globs the prototype's `*.tsx` files with `?raw` (leave out stories and the standalone entry) and a `ComponentsUsed.mdx` with `<Meta of={<Screen>Stories} name="Components used" />` that renders it with `<Markdown>`. Mock HosXP is the example (`products/mock-hosxp/prototypes/mock-hosxp-home/src/`). The page lists Core / named-DS components, components made inside the prototype (candidate DS gaps), `// DS gap:` notes, and plain HTML, with ⚠️ on tags the DS already covers (`button`, `input`, `textarea`, `select`, `dialog`, `table`). Read it in U5/F4 and before sending screens to Figma; it reads the code with simple text matching, so it does not judge props or compare with Figma. Adding these files changes the Canvas source fingerprint, so rerun `canvas:snapshots` afterwards.
+
 Criteria before delivering each prototype:
 
 - Storybook opens for real, switches Canvas / Preview by mouse and keyboard, and keeps the selection

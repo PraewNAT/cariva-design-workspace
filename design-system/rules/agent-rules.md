@@ -86,11 +86,23 @@ Use Figma semantic colors through tokens.json and the generators, minimum font 1
 
 After UI changes update relevant docs/stories, run Component Reuse Check + Component Audit, token checks, build and Storybook interaction tests. `npm run migration:check` prohibits imports from legacy/MUI/Emotion in active src and Storybook. Do not claim every old prop/variant or Figma node has parity merely because the stack has migrated.
 
+## Storybook MCP — check real components first (user decided 2026-11-30)
+
+The repo's `.mcp.json` connects the server `cariva-storybook` (`@storybook/addon-mcp`, `http://localhost:6006/mcp`). It answers only while Storybook runs (`cd design-system && npm run storybook`); if its tools do not answer, start Storybook and reconnect instead of skipping it. Claude Code asks once to approve a project MCP server; Codex reads MCP servers from its own config, so add the same URL there if Codex needs it.
+
+- Before UI work, call `docs-list` once, then `docs-show` for each component you will use. Use only props and stories it documents; never infer a prop from a similar component or another library. If it lists nothing that fits, say so and treat it as a DS gap (see "Entry points and workflow").
+- Before writing or changing a story, call `get-storybook-story-instructions`.
+- After a visual change, call `stories-preview` and give the user the preview links; `test-run` is the Storybook interaction test runner.
+- The server's own instructions say to fix failing tests straight away. In this workspace "Notify before fixing" above still applies: report the failure, its impact and the proposed fix, then wait for confirmation.
+- The server reads the running Storybook, so it reflects the code on disk. It does not read Figma; Figma remains the visual source.
+
 ## Required checks and docs
+
+- **Figma ↔ code sync status (2026-11-30):** after changing a Code Connect map, or when Figma components changed, run `npm run sync:status` and read `docs/SYNC-STATUS.md` (Storybook: Design Systems/Core/Sync status). The snapshot is read-only Figma data; refresh it with `scripts/figma/components-snapshot.figma.js`. Fix 🔴 rows before publishing Code Connect; list 🟠 rows for the DS team and ask before changing Figma or maps.
 
 Spacing rule (user confirmed 2026-11-25): padding, margin, gap and layout spacing must use `0, 2, 4, 8, 12, 16, 20, 24, 28, 32, ...px`. Values from 4px upward must be multiples of 4; 2px is the explicit exception. Prefer existing tokens within this scale. Apply on mobile and desktop, allowing different steps per viewport. Do not introduce intermediate values such as 6/10/14/18px, including optical nudges suggested by external skills. This rule governs spacing, not border widths, radii, typography or automatic changes to approved control dimensions. Check changed spacing in Component Audit; this instruction does not claim existing UI has already been migrated.
 
-After component changes, update the related Markdown/Storybook docs and stories, then run Component Audit before finishing. Main checks: `npm run build`, `npm run tokens:check`, `npm run build-storybook`, and the installed Storybook test-run workflow. When `rules/workflow-map.md`, the Storybook Workflows pages (`src/lib/features/workflows/`) or the skills change, also run `npm run workflows:check`: it verifies step codes, skill names, back arrows and pages match; it does not judge whether the wording of a step is still right, so read both sides after a change. Passing interaction tests is not full accessibility conformance; report approved Figma contrast limitations. Keep reports in the shared concise format. No DS release numbering yet.
+After component changes, update the related Markdown/Storybook docs and stories, then run Component Audit before finishing. Main checks: `npm run build`, `npm run tokens:check`, `npm run build-storybook`, and the installed Storybook test-run workflow. GitHub runs the same quick checks on every pull request into main (`.github/workflows/checks.yml`, added 2026-11-30): lint, tokens:check, migration:check, storybook:coverage, workflows:check, canvas:check, build and build-storybook. It does not run the Storybook interaction tests, Code Connect or the colour guard hook, and a green result is not a design or accessibility review. When `rules/workflow-map.md`, the Storybook Workflows pages (`src/lib/features/workflows/`) or the skills change, also run `npm run workflows:check`: it verifies step codes, skill names, back arrows and pages match; it does not judge whether the wording of a step is still right, so read both sides after a change. Passing interaction tests is not full accessibility conformance; report approved Figma contrast limitations. Keep reports in the shared concise format. No DS release numbering yet.
 
 ## Color authority — 2026-11-24
 
