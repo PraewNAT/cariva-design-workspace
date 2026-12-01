@@ -20,4 +20,10 @@ Updated 27 November 2026. Nothing here has been changed on the code side; per th
 
 - **Where:** MIRA Component Library (`37MSJL69dK206ouPp4F1xW`), Product Style font modes `cariva app` and `back office`, as read on 27 November 2026 (`docs/design-systems/mira/FIGMA-SOURCE-2026-11-27.json`).
 - **Code today:** the back office theme was removed from code on 27 November 2026 because the user confirmed that it does not exist.
-- **Decision needed:** remove or rename the mode in Figma. After that, update `docs/design-systems/mira/DESIGN.md` and the HosXP / Mira font note in `DESIGN.md`.
+- **Decision needed:** remove or rename the mode in Figma. After that, update `docs/design-systems/mira/DESIGN-SYSTEM.md` and the HosXP / Mira font note in `docs/FONT-OBSERVATIONS.md`.
+
+## 4. On-fill text for secondary, warning and active is awaiting a contrast fix
+
+- **Where:** `content/on-fill` of the secondary, warning and active families (read live from the Cariva Core Design System file on 26 November 2026). All on-fill values render white, and Figma notes that these three are awaiting a contrast fix.
+- **Code today:** follows the tokens as they are.
+- **Decision needed:** the corrected on-fill (or fill) colour for each family.

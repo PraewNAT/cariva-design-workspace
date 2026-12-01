@@ -36,7 +36,7 @@ export const otherFlows: Flow[] = [
       { id: "a", lane: "you", label: "บอกว่าจะเริ่ม Product / prototype ใหม่", detail: "ถ้าไม่รู้ว่าต้องให้ข้อมูลอะไร ให้บอกแค่นี้ AI จะนำ" },
       { id: "b", lane: "ai", code: "S1", label: "อ่าน workspace และกฎที่มี", detail: "ดูว่ามีบันทึก Product อยู่แล้วไหม ไม่เขียนทับของเดิม" },
       { id: "c", lane: "you", label: "ตอบ 4 ข้อ", kind: "ask", code: "S2", detail: "ชื่อ Product, ลิงก์ Figma DS กลาง, ลิงก์ Figma DS ของ Product (หรือ “ยังไม่สร้าง” / “ใช้กลางอย่างเดียว”), ลิงก์ Figma หน้าจอ (หรือ “ยังไม่สร้าง”)" },
-      { id: "d", lane: "ai", code: "S3", label: "ตรวจรากฐาน", detail: "ตรวจโค้ด, DESIGN.md, token, เอกสาร, story, mapping และเครื่องมือ แยก มี / ขาด / เข้าถึงไม่ได้" },
+      { id: "d", lane: "ai", code: "S3", label: "ตรวจรากฐาน", detail: "ตรวจโค้ด, กฎการออกแบบ, token, เอกสาร, story, mapping และเครื่องมือ แยก มี / ขาด / เข้าถึงไม่ได้" },
       { id: "e", lane: "ai", code: "S4", label: "เตรียมเท่าที่จำเป็น + สรุปความพร้อม", detail: "เตรียมโครงสร้างที่อนุญาต ไม่สร้างทั้งชุด component และไม่สร้าง repo/push/deploy เอง" },
       { id: "f", lane: "you", label: "เลือกหน้าหรือ flow แรก", kind: "ask", code: "S5", detail: "AI ถามตอนท้ายหลังสรุปความพร้อม ถ้าเคยตอบแล้วใช้คำตอบเดิม" },
       { id: "g", lane: "ai", label: "บันทึก Product + ทางเข้า", detail: "เขียน `docs/products/<id>/PRODUCT.md` และอัปเดต `products/README.md` (path, คำสั่งรัน, พอร์ต, Storybook, สถานะ Figma)" },

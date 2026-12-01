@@ -22,7 +22,7 @@ Scope: 5 card colors, 4 recorder states, callbacks/controlled interactions, keyb
 | Medium | Needs fix | Source subtle card text/badge and recorder timeline have low contrast | /tmp/mira-tests.txt; timeline 2.56:1; source colors unchanged | Wait for a Product design decision; do not silently change the central palette |
 | — | Could not check | Font parity | Source Aktiv Grotesk Thai / Malila has no local font files; scoped fallback | Add licensed font assets when available |
 | — | Could not check | Figma docs and Code Connect | no mapped doc frame; discovery: No published components found in this selection | Use the Document Template when writing to Figma; publish the library before CC |
-| — | Pass | Geometry/typography/assets | Browser card 180×180/icon 24, recorder 325×364, transport 325×438; mobile 288px root in 320px viewport, fonts 12/16/36; local SVGs loaded | Differences of badge/ruler 10→12px and transport +6px are recorded in DESIGN.md |
+| — | Pass | Geometry/typography/assets | Browser card 180×180/icon 24, recorder 325×364, transport 325×438; mobile 288px root in 320px viewport, fonts 12/16/36; local SVGs loaded | Differences of badge/ruler 10→12px and transport +6px are recorded in DESIGN-SYSTEM.md |
 | — | Pass | Interactions and portal | test-run 17/17; focused reruns after fixes; Interaction, PageAndDialog, MobileThai, Callbacks | Parent owns real media APIs |
 | — | Pass | Product isolation/build | npm run build and active-stack check pass; no added dependencies; Core recipe files unchanged | Keep Product styling scoped |
 

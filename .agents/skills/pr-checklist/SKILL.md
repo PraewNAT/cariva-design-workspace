@@ -15,6 +15,12 @@ Read package scripts before running required checks. For `shadcn/` code run its 
 
 Keep Draft without DS release numbers. Summarize readiness and remaining actions; do not merge, push, publish, generate release tabs or alter test rules to obtain a pass.
 
+## GitHub checks (added 2026-11-30)
+
+After pushing, read the `checks` result on the PR (`gh pr checks <number>`). Report it plainly: passed, failed (name the step and the first error, with the proposed fix) or still running. A failed or missing result means the PR is not ready; do not fix it without the user's go-ahead. The checks cover lint, tokens, migration, story coverage, workflows, canvas, the Figma sync status report and both builds; they do not replace the component-reuse-check, component-audit or design-qa evidence above.
+
+When the PR touches `design-system/code-connect/`, run `npm run sync:status` and put its summary line (mapped / 🔴 / 🟠) in the PR description. Any 🔴 row blocks `code-connect:publish`.
+
 ## Full-page prototype links in the PR description (user decided 2026-11-27)
 
 When a PR touches a Product prototype (anything under `products/<product>/prototypes/` or its Storybook stories), the PR description must include a "Full-page prototype links" section so reviewers can open the prototype without the Storybook sidebar:

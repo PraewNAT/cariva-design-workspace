@@ -48,4 +48,4 @@ Merge reviewer suggestions into the same inventory, deduplicating by trigger/out
 
 Batch related questions into one concise decision table and ask only choices that change scope/business behavior or lack required authority. Continue independent work while answers are pending. Existing authorization remains valid; a proposal alone is not approval.
 
-Once cases are agreed, use the same IDs in actual stories/fixtures and Canvas where applicable. Hand the agreed inventory to prototype-qa/component-audit; design-qa uses the agreed visual targets. These are task steps, not installed background automation. Do not install gstack, replace current routing, auto-commit, or introduce new DESIGN.md/token choices as a side effect.
+Once cases are agreed, use the same IDs in actual stories/fixtures and Canvas where applicable. Hand the agreed inventory to prototype-qa/component-audit; design-qa uses the agreed visual targets. These are task steps, not installed background automation. Do not install gstack, replace current routing, auto-commit, or introduce new design rules or token choices as a side effect.

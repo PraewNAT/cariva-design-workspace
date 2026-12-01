@@ -17,7 +17,7 @@ Read [workflow-map](../design-system/rules/workflow-map.md) and state the flow/c
 
 ## Current implementation and authority
 
-The active stack is React + shadcn/ui on Base UI + Tailwind v4 in `design-system/`; `shadcn/` is a compatibility link. Read [DESIGN.md](../design-system/DESIGN.md), [tokens.json](../design-system/tokens.json) and [agent rules](../design-system/rules/agent-rules.md). Discover actual component source and documentation rather than assuming a per-component rules file or mandatory barrel export exists.
+The active stack is React + shadcn/ui on Base UI + Tailwind v4 in `design-system/`; `shadcn/` is a compatibility link. Read [core rules](../design-system/rules/core-rules.md), [screen design](../design-system/rules/screen-design.md), [tokens.json](../design-system/tokens.json) and [agent rules](../design-system/rules/agent-rules.md). Discover actual component source and documentation rather than assuming a per-component rules file or mandatory barrel export exists.
 
 - Implemented props, variants and behavior come from code. Agreed tokens/specifications define visual rules. A Figma-to-Code task selects Figma as its design input; surface conflicts with shared contracts before overwriting them.
 - Use existing component APIs and actual names. Do not impose legacy prefixes, MUI props, `sx`, `.ai.md` files or MUI size values on the active stack. Follow [Figma naming and mapping](../design-system/docs/components/FIGMA-NAMING.md).

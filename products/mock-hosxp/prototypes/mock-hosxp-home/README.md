@@ -59,6 +59,10 @@ Not built yet (the screens say so when pressed): Bad feedback with reasons, "Rep
 
 Differences from Figma: the success check and loading spinner use DS icons (the Figma GIFs, 4.8 MB and 7.8 MB, were not downloaded); the logo stays visible on the Generating screen although that Figma frame hides it; Malila and Aktiv Grotesk Thai are not installed, so fallbacks render; a one-line "Prototype demo" note is added; there is no mobile Figma, so mobile is a responsive adaptation.
 
+## Components used page — 2026-11-30
+
+Storybook → Products / Mock HosXP / Prototypes / Home → **Components used** (`products-mock-hosxp-prototypes-home--components-used`) lists what the screen is built from, generated from `src/*.tsx` on every build by `componentsUsed.ts` and `workspace/presentation/prototypeComponents.ts`. First result: 21 DS components (20 Core, 1 Mira), 11 components made in `parts.tsx`, one `// DS gap:` note (FeedbackPanel), and one plain `<input>` (the mock microphone picker in `HosxpHome.tsx`).
+
 ## Product and Design System ownership — 2026-11-28
 
 HosXP is the Product; Mira is its Design System extending Core. See `workspace/catalog.json` and Products / Mock HosXP / Overview. Existing prototype remains Mock; DS source moved to `design-system/src/lib/design-systems/mira/`. This supersedes earlier cross-Product wording: MiraRecorder is DS consumption, not an import from another Product. Product state/fixtures stay here. Mira theme remains scoped. Existing Storybook IDs and Canvas links are preserved.

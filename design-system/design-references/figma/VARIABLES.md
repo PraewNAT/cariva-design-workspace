@@ -23,7 +23,7 @@ Latest confirmed values: content/secondary = Slate 700; border/default = Slate 2
 |---|---|
 | content/secondary and border/default/strong/disabled | Local token mapping and generated code have been updated to the current values |
 | Other Semantic colors | Many mappings already exist; some on-fill entries and the alias structure are incomplete, so parity for the whole collection is not claimed |
-| Product Style fonts | Values for all 3 modes have been recorded; Core legacy carivaApp/HosXP does not fully match yet, see DESIGN.md |
+| Product Style fonts | Values for all 3 modes have been recorded; Core legacy carivaApp/HosXP does not fully match yet, see ../../docs/FONT-OBSERVATIONS.md |
 | Foundation / Typography | Every value/alias/mode is recorded; the code mapping of every item has not been audited and geometry has not been migrated |
 
 ## Complete list of every variable

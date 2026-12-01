@@ -8,7 +8,7 @@ The flows and document locations are collected in the [Workflow index](../docs/U
 
 Use when creating a screen/component, composing a screen from the DS, fixing a design or UI bug, changing styles/tokens, or refactoring UI code, even when the intent is to keep the current look. Do not use for documentation-only work or backend work that does not affect the UI
 
-Read `rules/agent-rules.md` for the project rules, `DESIGN.md` for visual guidance and `rules/core-rules.md` for implementation rules. Do not copy design values here to create a new set in this workflow
+Read `rules/agent-rules.md` for the project rules, `rules/screen-design.md` for screen layout guidance and `rules/core-rules.md` for colour, font, date and implementation rules. Do not copy design values here to create a new set in this workflow
 
 ## 1. Understand the work and check the current state
 
@@ -88,7 +88,7 @@ If a skill or tool is not found, state what is missing, do the parts that can be
 
 ## Maintaining the rules going forward
 
-Fix project constraints in `rules/agent-rules.md`, order and decision gates in `rules/workflow-map.md`, UI step details in this file, the look in `DESIGN.md` and specialist-flow details in the file that owns them. Update by cross-referencing files; do not copy them as another set of rules in AGENTS.md or CLAUDE.md. This is an instruction for the AI to follow, not background automation, a hook, or evidence that both AIs have run and tested this workflow
+Fix project constraints in `rules/agent-rules.md`, order and decision gates in `rules/workflow-map.md`, UI step details in this file, the look in `screen-design.md` and `core-rules.md` and specialist-flow details in the file that owns them. Update by cross-referencing files; do not copy them as another set of rules in AGENTS.md or CLAUDE.md. This is an instruction for the AI to follow, not background automation, a hook, or evidence that both AIs have run and tested this workflow
 
 ## Practical guide: choosing work and projects
 

@@ -1,0 +1,132 @@
+{
+  "board": "frames.mock-dashboard",
+  "scale": 1,
+  "sourceHash": "62ef8093d540d874",
+  "takenAt": "2026-12-01T08:12:08.025Z",
+  "frames": {
+    "dashboard-loading": {
+      "file": "dashboard-loading.webp",
+      "story": "products-mock-dashboard-prototypes-overview--loading",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "cd7aeaf325206404",
+      "takenAt": "2026-12-01T08:11:53.867Z",
+      "controls": {}
+    },
+    "dashboard-loading-mobile": {
+      "file": "dashboard-loading-mobile.webp",
+      "story": "products-mock-dashboard-prototypes-overview--loading",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "82680a2b46fc1cef",
+      "takenAt": "2026-12-01T08:11:55.156Z",
+      "controls": {}
+    },
+    "dashboard-ready": {
+      "file": "dashboard-ready.webp",
+      "story": "products-mock-dashboard-prototypes-overview--ready",
+      "w": 1280,
+      "h": 1504,
+      "pixelHash": "50dd470d97680822",
+      "takenAt": "2026-12-01T08:11:56.897Z",
+      "controls": {
+        "7 วัน": [
+          962,
+          34,
+          64,
+          32
+        ],
+        "ดูคิวฉุกเฉิน": [
+          932,
+          368,
+          79,
+          32
+        ]
+      }
+    },
+    "dashboard-ready-mobile": {
+      "file": "dashboard-ready-mobile.webp",
+      "story": "products-mock-dashboard-prototypes-overview--ready",
+      "w": 320,
+      "h": 3164,
+      "pixelHash": "1a2fa022bee1fa3f",
+      "takenAt": "2026-12-01T08:11:58.533Z",
+      "controls": {}
+    },
+    "dashboard-week": {
+      "file": "dashboard-week.webp",
+      "story": "products-mock-dashboard-prototypes-overview--week-view",
+      "w": 1280,
+      "h": 800,
+      "pixelHash": "c0e7faed02b9ff68",
+      "takenAt": "2026-12-01T08:12:00.097Z",
+      "controls": {
+        "วันนี้": [
+          894,
+          34,
+          64,
+          32
+        ]
+      }
+    },
+    "dashboard-week-mobile": {
+      "file": "dashboard-week-mobile.webp",
+      "story": "products-mock-dashboard-prototypes-overview--week-view",
+      "w": 320,
+      "h": 1120,
+      "pixelHash": "5f9ffeef018041d8",
+      "takenAt": "2026-12-01T08:12:01.599Z",
+      "controls": {}
+    },
+    "dashboard-er-queue": {
+      "file": "dashboard-er-queue.webp",
+      "story": "products-mock-dashboard-prototypes-overview--er-queue",
+      "w": 1280,
+      "h": 1504,
+      "pixelHash": "f928d37ceffb06af",
+      "takenAt": "2026-12-01T08:12:03.211Z",
+      "controls": {
+        "ทันตกรรม": [
+          336,
+          700,
+          66,
+          32
+        ]
+      }
+    },
+    "dashboard-er-queue-mobile": {
+      "file": "dashboard-er-queue-mobile.webp",
+      "story": "products-mock-dashboard-prototypes-overview--er-queue",
+      "w": 320,
+      "h": 1840,
+      "pixelHash": "ab77f8e32b4b6545",
+      "takenAt": "2026-12-01T08:12:04.721Z",
+      "controls": {}
+    },
+    "dashboard-empty-queue": {
+      "file": "dashboard-empty-queue.webp",
+      "story": "products-mock-dashboard-prototypes-overview--empty-queue",
+      "w": 1280,
+      "h": 1504,
+      "pixelHash": "6f0513e8bc59db62",
+      "takenAt": "2026-12-01T08:12:06.350Z",
+      "controls": {
+        "ทั้งหมด": [
+          104,
+          700,
+          52,
+          32
+        ]
+      }
+    },
+    "dashboard-empty-queue-mobile": {
+      "file": "dashboard-empty-queue-mobile.webp",
+      "story": "products-mock-dashboard-prototypes-overview--empty-queue",
+      "w": 320,
+      "h": 1712,
+      "pixelHash": "356908fac2aafb31",
+      "takenAt": "2026-12-01T08:12:07.960Z",
+      "controls": {}
+    }
+  }
+}

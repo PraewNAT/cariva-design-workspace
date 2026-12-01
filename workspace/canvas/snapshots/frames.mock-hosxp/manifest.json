@@ -1,8 +1,8 @@
 {
   "board": "frames.mock-hosxp",
   "scale": 1,
-  "sourceHash": "60f64516ea408d4c",
-  "takenAt": "2026-11-28T11:53:38.358Z",
+  "sourceHash": "30a0891099e67956",
+  "takenAt": "2026-12-01T08:20:16.747Z",
   "frames": {
     "mock-hosxp-home": {
       "file": "mock-hosxp-home.webp",
@@ -10,7 +10,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "2399696c8f8479f8",
-      "takenAt": "2026-11-28T11:14:33.893Z",
+      "takenAt": "2026-12-01T08:19:47.800Z",
       "controls": {
         "Start Record": [
           1133,
@@ -25,8 +25,8 @@
       "story": "products-mock-hosxp-prototypes-home--ready",
       "w": 320,
       "h": 1120,
-      "pixelHash": "a707c45752d153ea",
-      "takenAt": "2026-11-28T11:53:11.033Z",
+      "pixelHash": "cc53424670ab350b",
+      "takenAt": "2026-12-01T08:19:49.123Z",
       "controls": {}
     },
     "hosxp-recording": {
@@ -35,7 +35,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "23d2a17632da8fed",
-      "takenAt": "2026-11-28T11:14:36.441Z",
+      "takenAt": "2026-12-01T08:19:50.445Z",
       "controls": {
         "หยุดบันทึก": [
           1066,
@@ -57,7 +57,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "3cbf27e971b28708",
-      "takenAt": "2026-11-28T11:14:37.657Z",
+      "takenAt": "2026-12-01T08:19:51.802Z",
       "controls": {}
     },
     "hosxp-paused": {
@@ -66,7 +66,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "458ed3f480a6cf2d",
-      "takenAt": "2026-11-28T11:10:15.222Z",
+      "takenAt": "2026-12-01T08:19:53.135Z",
       "controls": {
         "ลบเสียงบันทึก": [
           1018,
@@ -94,7 +94,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "40dc0e08ee7bbae4",
-      "takenAt": "2026-11-28T11:10:16.443Z",
+      "takenAt": "2026-12-01T08:19:54.358Z",
       "controls": {}
     },
     "hosxp-stopped": {
@@ -103,7 +103,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "d549d24171ec23cc",
-      "takenAt": "2026-11-28T11:14:41.331Z",
+      "takenAt": "2026-12-01T08:19:55.699Z",
       "controls": {
         "Transcribe": [
           1114,
@@ -125,7 +125,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "81d07938de31e0cb",
-      "takenAt": "2026-11-28T11:10:18.973Z",
+      "takenAt": "2026-12-01T08:19:56.921Z",
       "controls": {}
     },
     "hosxp-playback": {
@@ -134,7 +134,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "8b957cb4c7083f05",
-      "takenAt": "2026-11-28T11:14:43.824Z",
+      "takenAt": "2026-12-01T08:19:58.218Z",
       "controls": {
         "พักการเล่น": [
           1066,
@@ -150,7 +150,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "7514562ca6a127cd",
-      "takenAt": "2026-11-28T11:10:21.523Z",
+      "takenAt": "2026-12-01T08:19:59.465Z",
       "controls": {}
     },
     "hosxp-generating": {
@@ -159,7 +159,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "dadbae42cce3ab7f",
-      "takenAt": "2026-11-28T11:14:46.280Z",
+      "takenAt": "2026-12-01T08:20:00.766Z",
       "controls": {}
     },
     "hosxp-generating-mobile": {
@@ -168,7 +168,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "334edffaad92b812",
-      "takenAt": "2026-11-28T11:10:24.021Z",
+      "takenAt": "2026-12-01T08:20:01.998Z",
       "controls": {}
     },
     "hosxp-result": {
@@ -177,7 +177,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "8feaf7a7689005aa",
-      "takenAt": "2026-11-28T11:10:25.315Z",
+      "takenAt": "2026-12-01T08:20:03.367Z",
       "controls": {
         "Save to HIS": [
           1140,
@@ -199,7 +199,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "1a3bc15238591817",
-      "takenAt": "2026-11-28T11:10:26.518Z",
+      "takenAt": "2026-12-01T08:20:04.611Z",
       "controls": {}
     },
     "hosxp-saving": {
@@ -262,7 +262,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "01b4547dcc0db5d2",
-      "takenAt": "2026-11-28T11:10:34.945Z",
+      "takenAt": "2026-12-01T08:20:13.019Z",
       "controls": {
         "Not now": [
           993,
@@ -284,7 +284,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "5d74f944cf175e4d",
-      "takenAt": "2026-11-28T11:10:36.177Z",
+      "takenAt": "2026-12-01T08:20:14.271Z",
       "controls": {}
     },
     "hosxp-feedback-sent": {
@@ -293,7 +293,7 @@
       "w": 1280,
       "h": 800,
       "pixelHash": "3203095128b0dc5e",
-      "takenAt": "2026-11-28T11:10:37.835Z",
+      "takenAt": "2026-12-01T08:20:15.521Z",
       "controls": {
         "Save to HIS": [
           1140,
@@ -309,7 +309,7 @@
       "w": 320,
       "h": 1120,
       "pixelHash": "517bf8502b58cd46",
-      "takenAt": "2026-11-28T11:10:38.970Z",
+      "takenAt": "2026-12-01T08:20:16.686Z",
       "controls": {}
     }
   }

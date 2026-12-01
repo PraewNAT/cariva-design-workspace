@@ -44,7 +44,7 @@ Board Maintenance, Apply Playground Changes, Catalog Maintenance and automatic D
 ## Stack switch record — 2026-11-26
 
 - The user switched the design system from MUI to shadcn. `shadcn/` is the active DS (components, tokens, theme, Storybook, Canvas stories); the old MUI system, its tokens, rules, export bundle and generator scripts moved to `legacy/mui/` unchanged.
-- Skills that read DESIGN.md, tokens or component specs now point at `shadcn/`. `crv-component-code` and the create-project export step stay legacy and point into `legacy/mui/`. There is no shadcn dev export yet.
+- Skills that read design rules, tokens or component specs now point at `shadcn/`. `crv-component-code` and the create-project export step stay legacy and point into `legacy/mui/`. There is no shadcn dev export yet.
 - Root `package.json` now holds only the peer bridge and Code Connect tooling; the MUI dependencies and scripts live in `legacy/mui/package.json`.
 
 ## Prototype setup update — 2026-11-27

@@ -1,6 +1,6 @@
 # Mira Workflow Card and Recorder
 
-Implemented from MIRA Component Library, not promoted into Core. See [Product visual specification](DESIGN.md) and [source snapshot](FIGMA-SOURCE-2026-11-27.json).
+Implemented from MIRA Component Library, not promoted into Core. See [Visual specification](DESIGN-SYSTEM.md#visual-specification) and [source snapshot](FIGMA-SOURCE-2026-11-27.json).
 
 ## WorkflowCard
 

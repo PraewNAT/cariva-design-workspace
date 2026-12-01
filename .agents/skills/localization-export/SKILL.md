@@ -133,7 +133,7 @@ Check each text layer found:
 
 1. Ask for the Product name → open the existing `localization/localization-[product].xlsx` file (no file → say it has never been exported and export first)
 2. Find rows where the TH or EN column is still empty (Status = empty/`Not Translated`)
-3. Translate with AI following the tone from `shadcn/DESIGN.md` — fill the missing column
+3. Translate with AI following the tone of the product's existing UI text (there is no separate tone-of-voice guide; ask if the tone is unclear) — fill the missing column
 4. Always change that row's Status to **`AI Draft — Needs Review`** — **never set it to `Confirmed`** because no one has reviewed it
 5. Final summary report: how many rows were translated, with a warning that "this set of translations comes from AI and must be reviewed by a person before real use"
 

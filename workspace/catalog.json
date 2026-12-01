@@ -38,6 +38,16 @@
       "storybookGroup": "Products/Mock HosXP",
       "figmaDesignUrl": "https://www.figma.com/design/cc5bDyHoQauXzugSwTH4Wd/CarivaSpace-for-HosXP",
       "integration": "Core primitives plus MiraRecorder; Mira theme remains scoped to its components, not applied globally to every HosXP control."
+    },
+    {
+      "id": "mock-dashboard",
+      "name": "Mock Dashboard",
+      "kind": "product",
+      "status": "mock",
+      "designSystemId": "core",
+      "path": "products/mock-dashboard",
+      "storybookGroup": "Products/Mock Dashboard",
+      "integration": "Core components and tokens only; no Figma source. Mock data."
     }
   ]
 }

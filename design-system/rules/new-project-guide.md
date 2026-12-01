@@ -49,7 +49,7 @@ Result: know what the first task can do and what blockers there are
 
 ## Step 3 — Prepare the base and structure before starting design
 
-After checking readiness and confirming the component base, check/prepare the DESIGN.md rules and the tokens/theme structure from the selected DS, including the component, docs, Storybook and mapping structure, reusing existing items first. Do not yet create the whole component set and do not copy another company's values as defaults
+After checking readiness and confirming the component base, check/prepare the design rules and the tokens/theme structure from the selected DS, including the component, docs, Storybook and mapping structure, reusing existing items first. Do not yet create the whole component set and do not copy another company's values as defaults
 
 Ask for necessary base requirements, such as theme/font that conflicts or is unclear, at this step; do not guess and then wait to fix it during screen work. For setup-only work, proposing scaffold/dependencies that are needed must fall within the permitted scope, and state what has not actually been installed
 
@@ -110,7 +110,7 @@ This structure is a bootstrap for having the AI help adapt the rules to a new wo
 
 The existing workflow can be used with another company's DS, but Cariva's components/tokens/fonts are not used automatically. In the readiness check after receiving the 4 fields, check existing code/config first; if unclear, ask whether an existing code DS exists and whether it uses MUI, shadcn, Ant Design, custom, or whether the AI should recommend one. Record the result separately from the 4 fields, do not add a mandatory field to setup, and do not migrate existing code on your own
 
-Then choose the first page, check what is needed, and only then prepare DESIGN.md, tokens/theme, component code, docs/Storybook, mapping and the prototype with check results according to scope; do not create the whole library in advance. The portable structure has details in rules/ds-foundation.md, rules/ui-workflow.md, rules/figma-workflows.md and rules/skills-and-reporting.md inside the structure itself, with no dependency referring back to this workspace
+Then choose the first page, check what is needed, and only then prepare the design rules, tokens/theme, component code, docs/Storybook, mapping and the prototype with check results according to scope; do not create the whole library in advance. The portable structure has details in rules/ds-foundation.md, rules/ui-workflow.md, rules/figma-workflows.md and rules/skills-and-reporting.md inside the structure itself, with no dependency referring back to this workspace
 
 ## New prototype standard — 27 November 2026
 
