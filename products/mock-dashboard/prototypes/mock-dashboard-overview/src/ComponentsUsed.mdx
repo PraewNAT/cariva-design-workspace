@@ -1,0 +1,11 @@
+import { Meta, Markdown } from '@storybook/addon-docs/blocks';
+import * as DashboardStories from './Dashboard.stories';
+import { componentsUsed } from './componentsUsed';
+
+<Meta of={DashboardStories} name="Components used" />
+
+# Mock Dashboard — Components used
+
+หน้านี้บอกว่า prototype Overview สร้างจาก component ของ DS ตัวไหน และส่วนไหนทำขึ้นเอง ใช้ตอนรีวิวหรือก่อนส่งงานเข้า Figma
+
+<Markdown>{componentsUsed}</Markdown>

@@ -1,0 +1,213 @@
+{
+  "view": {
+    "x": 24,
+    "y": 140,
+    "zoom": 0.3
+  },
+  "title": "Mock Dashboard · ดูภาพรวม → ติดตามคิว",
+  "frames": [
+    {
+      "id": "dashboard-loading",
+      "title": "01 · Loading · Desktop",
+      "story": "products-mock-dashboard-prototypes-overview--loading",
+      "previewUrl": "http://localhost:5178/?case=dashboard-loading",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 800,
+      "props": {
+        "initialState": "loading"
+      },
+      "page": "overview"
+    },
+    {
+      "id": "dashboard-loading-mobile",
+      "title": "01 · Loading · Mobile",
+      "story": "products-mock-dashboard-prototypes-overview--loading",
+      "previewUrl": "http://localhost:5178/?case=dashboard-loading-mobile",
+      "x": 1312,
+      "y": 0,
+      "w": 320,
+      "h": 1120,
+      "props": {
+        "initialState": "loading"
+      },
+      "page": "overview"
+    },
+    {
+      "id": "dashboard-ready",
+      "title": "02 · Today · Desktop",
+      "story": "products-mock-dashboard-prototypes-overview--ready",
+      "previewUrl": "http://localhost:5178/?case=dashboard-ready",
+      "x": 2272,
+      "y": 0,
+      "w": 1280,
+      "h": 1504,
+      "props": {
+        "initialPeriod": "today"
+      },
+      "page": "overview"
+    },
+    {
+      "id": "dashboard-ready-mobile",
+      "title": "02 · Today · Mobile",
+      "story": "products-mock-dashboard-prototypes-overview--ready",
+      "previewUrl": "http://localhost:5178/?case=dashboard-ready-mobile",
+      "x": 3584,
+      "y": 0,
+      "w": 320,
+      "h": 3164,
+      "props": {
+        "initialPeriod": "today"
+      },
+      "page": "overview"
+    },
+    {
+      "id": "dashboard-week",
+      "title": "03 · 7 days · Desktop",
+      "story": "products-mock-dashboard-prototypes-overview--week-view",
+      "previewUrl": "http://localhost:5178/?case=dashboard-week",
+      "x": 4544,
+      "y": 0,
+      "w": 1280,
+      "h": 800,
+      "props": {
+        "initialPeriod": "week"
+      },
+      "page": "overview"
+    },
+    {
+      "id": "dashboard-week-mobile",
+      "title": "03 · 7 days · Mobile",
+      "story": "products-mock-dashboard-prototypes-overview--week-view",
+      "previewUrl": "http://localhost:5178/?case=dashboard-week-mobile",
+      "x": 5856,
+      "y": 0,
+      "w": 320,
+      "h": 1120,
+      "props": {
+        "initialPeriod": "week"
+      },
+      "page": "overview"
+    },
+    {
+      "id": "dashboard-er-queue",
+      "title": "04 · ER queue · Desktop",
+      "story": "products-mock-dashboard-prototypes-overview--er-queue",
+      "previewUrl": "http://localhost:5178/?case=dashboard-er-queue",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 1504,
+      "props": {
+        "initialDepartment": "er"
+      },
+      "page": "queue"
+    },
+    {
+      "id": "dashboard-er-queue-mobile",
+      "title": "04 · ER queue · Mobile",
+      "story": "products-mock-dashboard-prototypes-overview--er-queue",
+      "previewUrl": "http://localhost:5178/?case=dashboard-er-queue-mobile",
+      "x": 1312,
+      "y": 0,
+      "w": 320,
+      "h": 1840,
+      "props": {
+        "initialDepartment": "er"
+      },
+      "page": "queue"
+    },
+    {
+      "id": "dashboard-empty-queue",
+      "title": "05 · Empty queue · Desktop",
+      "story": "products-mock-dashboard-prototypes-overview--empty-queue",
+      "previewUrl": "http://localhost:5178/?case=dashboard-empty-queue",
+      "x": 2272,
+      "y": 0,
+      "w": 1280,
+      "h": 1504,
+      "props": {
+        "initialDepartment": "dent"
+      },
+      "page": "queue"
+    },
+    {
+      "id": "dashboard-empty-queue-mobile",
+      "title": "05 · Empty queue · Mobile",
+      "story": "products-mock-dashboard-prototypes-overview--empty-queue",
+      "previewUrl": "http://localhost:5178/?case=dashboard-empty-queue-mobile",
+      "x": 3584,
+      "y": 0,
+      "w": 320,
+      "h": 1712,
+      "props": {
+        "initialDepartment": "dent"
+      },
+      "page": "queue"
+    }
+  ],
+  "pages": [
+    {
+      "id": "overview",
+      "title": "ดูภาพรวม",
+      "view": {
+        "x": 200,
+        "y": 220,
+        "zoom": 0.12
+      }
+    },
+    {
+      "id": "queue",
+      "title": "ติดตามคิว",
+      "view": {
+        "x": 200,
+        "y": 220,
+        "zoom": 0.12
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "dashboard-loading",
+      "to": "dashboard-ready",
+      "label": "อัตโนมัติ 1.2 วิ (จำลอง)",
+      "kind": "main"
+    },
+    {
+      "from": "dashboard-ready",
+      "to": "dashboard-week",
+      "label": "กด 7 วัน",
+      "kind": "main",
+      "sourceLabel": "7 วัน"
+    },
+    {
+      "from": "dashboard-week",
+      "to": "dashboard-ready",
+      "label": "กด วันนี้",
+      "kind": "alt",
+      "sourceLabel": "วันนี้"
+    },
+    {
+      "from": "dashboard-ready",
+      "to": "dashboard-er-queue",
+      "label": "กด ดูคิวฉุกเฉิน",
+      "kind": "main",
+      "sourceLabel": "ดูคิวฉุกเฉิน"
+    },
+    {
+      "from": "dashboard-er-queue",
+      "to": "dashboard-empty-queue",
+      "label": "เลือกแท็บ ทันตกรรม",
+      "kind": "main",
+      "sourceLabel": "ทันตกรรม"
+    },
+    {
+      "from": "dashboard-empty-queue",
+      "to": "dashboard-ready",
+      "label": "เลือกแท็บ ทั้งหมด",
+      "kind": "alt",
+      "sourceLabel": "ทั้งหมด"
+    }
+  ]
+}

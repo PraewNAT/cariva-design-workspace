@@ -11,6 +11,18 @@
       "canvasPath": "products/mock-hosxp/canvas/mock-hosxp-home",
       "storybookCanvasTitle": "Products/Mock HosXP/Canvas/Home",
       "productId": "mock-hosxp"
+    },
+    {
+      "id": "mock-dashboard-overview",
+      "product": "Mock Dashboard",
+      "title": "Mock Dashboard · Overview",
+      "url": "http://localhost:5178/",
+      "path": "products/mock-dashboard/prototypes/mock-dashboard-overview",
+      "port": 5178,
+      "prototypeMode": "workspace-canvas",
+      "canvasPath": "products/mock-dashboard/canvas/mock-dashboard-overview",
+      "storybookCanvasTitle": "Products/Mock Dashboard/Canvas/Overview",
+      "productId": "mock-dashboard"
     }
   ]
 }

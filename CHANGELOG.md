@@ -2,6 +2,10 @@
 
 ---
 
+### 2026-12-01 — Mock Dashboard prototype (hospital overview)
+
+New mock Product `mock-dashboard` (Core DS) with one prototype: key numbers, hourly patient flow against yesterday, an "act now" list, a waiting queue with department tabs and search, ward occupancy and visit types; loading, period, filtered and empty states; desktop and 320px mobile; Canvas with two flows. All data is invented. Run on port 5178.
+
 ### 2026-12-01 — Core and Mira DESIGN.md removed
 
 At the user's request, `design-system/DESIGN.md` was removed and its lasting content moved: colour roles, font roles, type-size rules and the DD/MM/YYYY date format into `design-system/rules/core-rules.md`; surfaces, density, hierarchy, controls and chart guidance into the new `design-system/rules/screen-design.md`; font observations (including the not yet committed BWC note) into `design-system/docs/FONT-OBSERVATIONS.md`; the waiting on-fill contrast fix into `docs/DS-TEAM-DECISIONS.md`. Dropped: colour value tables (tokens and Figma hold them), adoption history, and per-component notes that the component docs already record. CLAUDE.md, AGENTS.md, rules, five skills, two Workflows pages and the DS upstream profile now point to the new files. The Mira `DESIGN.md` was removed the same day: its whole content (card colour families, fonts, geometry, deliberate deviations, recording motion) is now the Visual specification section of `docs/design-systems/mira/DESIGN-SYSTEM.md`. The portable project template under `design-system/deliverables/` is unchanged.
@@ -20,7 +24,7 @@ Added `npm run sync:status` (`design-system/scripts/sync-status.mjs`). It compar
 
 ### 2026-11-30 — "Components used" page for prototypes
 
-Added `workspace/presentation/prototypeComponents.ts`, which reads a prototype's source and writes a Storybook docs page: Core / named-DS components with counts, components made inside the prototype (candidate DS gaps) and what each is built from, `// DS gap:` notes, and plain HTML with ⚠️ on tags the DS already covers. First page: Mock HosXP Home → Components used. The `create-project` skill now asks for this page in every prototype. Mock HosXP still images were retaken because the prototype folder changed. 18 of 24 changed slightly (the Stop button width in the header), which suggests the previous set was taken from a working copy that was not clean. Idea adapted from christinevall/ds-base-ui (MIT). Text matching only: it does not check props or compare with Figma.
+Added `workspace/presentation/prototypeComponents.ts`, which reads a prototype's source and writes a Storybook docs page: Core / named-DS components with counts, components made inside the prototype (candidate DS gaps) and what each is built from, `// DS gap:` notes, and plain HTML with ⚠️ on tags the DS already covers. First page: Mock HosXP Home → Components used. The `create-project` skill now asks for this page in every prototype. Mock HosXP still images were retaken because the prototype folder changed. 18 of 24 changed slightly (the Stop button width in the header). Correction, 2026-12-01: the cause was in that retake, not in the previous set. It ran in a separate worktree whose linked `node_modules` made the DS fonts fail to load, so screens used a fallback font. The images were retaken on 2026-12-01 with fonts loading; 23 of 24 are identical to the set from before this change. Idea adapted from christinevall/ds-base-ui (MIT). Text matching only: it does not check props or compare with Figma.
 
 ### 2026-11-30 — GitHub checks and Storybook MCP
 
