@@ -108,11 +108,13 @@ npm run build-storybook
 
 ## ขอบเขตที่รับอัปเดต
 
-Core: components + colocated stories/assets, hooks/utils, generated foundations, globals.css, tokens.json, DESIGN.md, token generators และ component docs. Mira: source/theme และ DS docs ของ Mira
+Core: components + colocated stories/assets, hooks/utils, generated foundations, globals.css, tokens.json, rules/core-rules.md, rules/screen-design.md, token generators และ component docs. Mira: source/theme และ DS docs ของ Mira
 
 ไม่รวม Product, catalog/overview เฉพาะ workspace, Canvas, workflows/skills, package/lockfiles, build config, Code Connect หรือ Figma publication ต้องตรวจและปรับ integration เหล่านี้แยกตามงานจริง เอกสาร DS ที่รับมาอาจมีลิงก์ Figma ต้นทาง นั่นคือ provenance ไม่ใช่การอนุญาตให้เขียนกลับไฟล์ Cariva
 
 ไฟล์ต้นทางที่อยู่นอก path ที่กำหนดหรือ DS ที่ย้าย path ในอนาคตต้องปรับ mapping โดยผู้ดูแล ไม่มีระบบค้นและย้ายขอบเขตให้เอง
+
+ตั้งแต่ 1 ธ.ค. 2026 ต้นทางไม่มี `design-system/DESIGN.md` แล้ว โปรเจกต์ที่ `init` ไว้ก่อนหน้านั้นจะเห็นการลบไฟล์นี้ใน `check` และยังไม่ได้รับ `rules/core-rules.md` กับ `rules/screen-design.md` จนกว่าจะเพิ่มสอง path นี้ใน `paths` ของ `workspace/ds-upstream.json` และนำไฟล์เข้ามาครั้งแรกเอง
 
 ## ตรวจเครื่องมือ
 

@@ -34,7 +34,7 @@ Shared by Codex and Claude via the central rules. Read together with [UI workflo
 | Variable / alias / mode | Enter the variable-change flow and trace consumers |
 | New variant / property | Check composition with the existing API first; if a prop must be added, notify first per our constraints |
 | Interaction / prototype | Confirm observable behavior and business rules separately from visual state |
-| Figma conflicts with DESIGN.md or the latest prohibition | Report the conflict; do not silently override another rule |
+| Figma conflicts with the design rules or the latest prohibition | Report the conflict; do not silently override another rule |
 | Some Product's Figma or consumer is not accessible | State the limitation and check what can be done; do not claim to have read or synced everything |
 
 ## Overview

@@ -2,6 +2,14 @@
 
 ---
 
+### 2026-12-01 — Core and Mira DESIGN.md removed
+
+At the user's request, `design-system/DESIGN.md` was removed and its lasting content moved: colour roles, font roles, type-size rules and the DD/MM/YYYY date format into `design-system/rules/core-rules.md`; surfaces, density, hierarchy, controls and chart guidance into the new `design-system/rules/screen-design.md`; font observations (including the not yet committed BWC note) into `design-system/docs/FONT-OBSERVATIONS.md`; the waiting on-fill contrast fix into `docs/DS-TEAM-DECISIONS.md`. Dropped: colour value tables (tokens and Figma hold them), adoption history, and per-component notes that the component docs already record. CLAUDE.md, AGENTS.md, rules, five skills, two Workflows pages and the DS upstream profile now point to the new files. The Mira `DESIGN.md` was removed the same day: its whole content (card colour families, fonts, geometry, deliberate deviations, recording motion) is now the Visual specification section of `docs/design-systems/mira/DESIGN-SYSTEM.md`. The portable project template under `design-system/deliverables/` is unchanged.
+
+### 2026-11-30 — Refero references before designing from a brief
+
+Screens designed from a text brief came out bare and wireframe-like, because DESIGN.md mostly lists what to avoid and gives no picture of a good screen. Added Refero MCP (`https://api.refero.design/mcp`, read-only) to `.mcp.json` and a rule in `agent-rules.md`: before designing from a brief, look at 3–5 shipped screens that solve the same problem, take only their composition, build with Cariva tokens and components, use realistic content, then screenshot and fix one round. Needs a Refero Pro sign-in by the user. The Refero skill was not installed.
+
 ### 2026-11-30 — Figma ↔ code sync status
 
 Added `npm run sync:status` (`design-system/scripts/sync-status.mjs`). It compares the 171 Code Connect maps with a read-only snapshot of the Figma Core file (`design-references/figma/components.snapshot.json`, 158 components, taken with `scripts/figma/components-snapshot.figma.js` through the official Figma MCP) and with the code, and writes `docs/SYNC-STATUS.md`, shown in Storybook at Design Systems/Core/Sync status. First run: 153 of 158 Figma components mapped, 0 broken maps, 10 to check (non-camelCase property names such as "Label text" and "Case", duplicate options "depleted2" / "depleted 2" in credit-badge-usage, mixed-case "Default" / "hover" in tabs-pills-trigger), 5 info (Component Base and 4 G-Board keyboard components have no map). `sync:check` was added to the GitHub checks so the report cannot fall out of date. The 2 Mira-file maps are not compared yet. Idea adapted from christinevall/ds-base-ui (MIT). Names and options only; it does not compare visuals. Nothing in Figma or the maps was changed.

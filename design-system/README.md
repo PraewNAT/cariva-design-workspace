@@ -4,7 +4,7 @@ Active stack: React19, Vite8, Tailwind4, shadcn Base UI, Storybook10 and Chart.j
 
 - Getting started and handoff to Dev: [SHADCN-START](docs/handoff/SHADCN-START.md)
 - Actual structure, mappings and limitations: [SHADCN-MIGRATION](SHADCN-MIGRATION.md)
-- Design rules: [DESIGN.md](DESIGN.md)
+- Design rules: [Core rules](rules/core-rules.md) and [Screen design principles](rules/screen-design.md)
 - Shared AI rules: [Shared agent rules](rules/agent-rules.md); [AGENTS.md](AGENTS.md) for Codex and [CLAUDE.md](CLAUDE.md) for Claude Code read the same single set of rules
 - Order of work for building/editing UI: [UI workflow](rules/ui-workflow.md)
 - Order of steps and decision gates for every flow: [Workflow map](rules/workflow-map.md)

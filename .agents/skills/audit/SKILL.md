@@ -22,7 +22,7 @@ check component [name]   (Thai: "เช็ค component [ชื่อ]")
 
 ## Required Context
 
-- Read `shadcn/DESIGN.md` — token names, typography scale
+- Read `shadcn/rules/core-rules.md` — colour and font roles, type sizes, date format
 - Read `shadcn/tokens.json` — hex values and token mapping
 - Read `shadcn/rules/components/{name}.md` if it exists
 - Use Figma inspection tools for the target node/page.
@@ -120,7 +120,7 @@ Can it be handed off yet?  (Thai: "handoff ได้ยัง")
 
 #### Required Context
 
-- Read `shadcn/DESIGN.md` — tone of voice and brand principles
+- Read `shadcn/rules/screen-design.md` — visual direction and screen principles
 - Read `shadcn/tokens.json`
 - Inspect the target node in Figma before starting
 
@@ -307,7 +307,7 @@ map-fix [name] node-id=[id]
 #### Required Context
 
 Before every map, read:
-- `shadcn/DESIGN.md` — token names, typography scale
+- `shadcn/rules/core-rules.md` — colour and font roles, type sizes, date format
 - `shadcn/tokens.json` — hex values and token mapping
 - `shadcn/rules/components/{component name}.md` if it exists — source of truth for properties and variants
 - The actual component code at `shadcn/src/lib/app/components/ui/{code-name}.tsx` and its stories — the props, variants and sizes that really exist

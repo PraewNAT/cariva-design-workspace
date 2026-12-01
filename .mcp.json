@@ -3,6 +3,10 @@
     "cariva-storybook": {
       "type": "http",
       "url": "http://localhost:6006/mcp"
+    },
+    "refero": {
+      "type": "http",
+      "url": "https://api.refero.design/mcp"
     }
   }
 }

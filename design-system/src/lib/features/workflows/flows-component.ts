@@ -62,7 +62,7 @@ export const componentFlows: Flow[] = [
     summary: "คุณสั่งให้ทำโค้ดก่อน Figma ยังไม่ถูกแตะ จนกว่าคุณจะสั่งเอง (flow UI U1–U6 ร่วมกับ Add a component C1–C4)",
     steps: [
       { id: "a", lane: "you", label: "สั่งว่าต้องการ component อะไร", detail: "บอกหน้าตา/พฤติกรรมที่ต้องการ ถ้ามีภาพหรือลิงก์อ้างอิง ใช้ก่อน" },
-      { id: "b", lane: "ai", code: "U1", label: "อ่านงานและข้อจำกัด", detail: "อ่านกฎ DS, DESIGN.md, token และบันทึกของ Product" },
+      { id: "b", lane: "ai", code: "U1", label: "อ่านงานและข้อจำกัด", detail: "อ่านกฎ DS, หลักจัดจอ, token และบันทึกของ Product" },
       { id: "c", lane: "ai", code: "C1", label: "ค้นของที่มีอยู่แล้ว", detail: "Core → Product → shadcn ทางการ → ReUI ถ้ามีอยู่แล้วจะใช้ซ้ำและบอกคุณ" },
       { id: "d", lane: "ai", code: "C2", label: "เสนอ Core หรือ Product + props", detail: "พร้อมเหตุผล (ใช้ซ้ำหลายที่ = Core, เฉพาะงานเดียว = Product) และรายการ props/variants" },
       { id: "e", lane: "you", label: "ยืนยันขอบเขตและที่อยู่", kind: "ask", detail: "AI หยุดรอ รวมถึงขออนุญาต `npx shadcn add` ถ้ามี dependency เพิ่ม" },

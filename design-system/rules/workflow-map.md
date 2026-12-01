@@ -47,7 +47,7 @@ flowchart TD
 |---|---|---|---|
 | S1 Read the workspace and existing rules | — | Check the source, working changes, Product records and the latest instruction | Know whether the project is existing or new; do not scaffold over existing work |
 | S2 Collect Product information | — | Ask only for the Product name and any missing central DS / Product DS / design file URLs | Record separately per Product; "not yet created" and "central only" are valid answers |
-| S3 Check the foundation | component-reuse-check | Read ds-foundation.md; check the code base, DESIGN.md, tokens, docs, stories, mapping and tools | Separate into present / missing / inaccessible; if the stack is unclear, propose and ask |
+| S3 Check the foundation | component-reuse-check | Read ds-foundation.md; check the code base, design rules, tokens, docs, stories, mapping and tools | Separate into present / missing / inaccessible; if the stack is unclear, propose and ask |
 | S4 Prepare what is missing | create-project (when a prototype is needed) | Do only the scaffolding that is permitted; do not build the whole component set | A readiness summary and clearly stated blockers exist |
 | S5 Choose the first task | — | After the readiness summary, ask which page or flow and the design/code direction; use an existing answer if there is one | Ready to enter the UI or Figma flow; pause only the work that depends on a blocker |
 

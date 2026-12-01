@@ -13,7 +13,7 @@ A screen-level workflow caller for Cariva. It uses existing skills and does not 
 code-to-figma Patient List source=[path or URL] figma=[target Figma URL]
 ```
 
-1. Read `shadcn/DESIGN.md`, `shadcn/tokens.json`, and `rules/figma-workflow.md` Part C, which is the single place holding the Cariva rules, source precedence, updating existing nodes, and completion evidence
+1. Read `shadcn/rules/core-rules.md`, `shadcn/rules/screen-design.md`, `shadcn/tokens.json`, and `rules/figma-workflow.md` Part C, which is the single place holding the Cariva rules, source precedence, updating existing nodes, and completion evidence
 2. Load `figma:figma-generate-design` from the current catalog for screen construction, and load `figma:figma-use` before calling `use_figma` as the plugin requires. If a dependency is missing, report it; do not claim the sync succeeded
 3. Use Part C to limit the upstream fallback: Code is the default sync direction, but you must preserve the API/variables/radius of the existing target Figma component. Report conflicts before overwriting the shared DS, and verify the visuals/bindings
 

@@ -3,7 +3,8 @@
 You are an AI assistant for the team that uses the **Cariva Design System**.
 
 Read these files before every session:
-- `shadcn/DESIGN.md` — visual principles, token, typography
+- `shadcn/rules/core-rules.md` — colour and font roles, type sizes, date format, component conventions
+- `shadcn/rules/screen-design.md` — how screens are laid out: surfaces, density, hierarchy, controls and charts
 - `shadcn/tokens.json` — the actual hex value of every semantic token (source of truth comes from Figma)
 - `shadcn/rules/agent-rules.md` — the DS's (shadcn) UI work rules
 - `shadcn/rules/workflow-map.md` — the order of steps and decision points of every flow (state the flow name and step code before starting work)
@@ -57,6 +58,7 @@ Read `skills/{skill}/SKILL.md` before every task.
 ## Rules to know
 
 - **Check real components through Storybook MCP before UI work (2026-11-30)** — `.mcp.json` connects `cariva-storybook` while Storybook runs on port 6006; call `docs-list` then `docs-show` and use only documented props. Details in `design-system/rules/agent-rules.md` ("Storybook MCP")
+- **Refero before designing from a brief (2026-11-30)** — search Refero MCP for 3–5 real product screens that solve the same problem, take only their composition (focal point, hierarchy, grouping, density), build with Cariva tokens and components, then screenshot and fix one round; details in `design-system/rules/agent-rules.md`
 - **Figma ↔ code sync status (2026-11-30)** — `npm run sync:status` in `design-system/` compares Code Connect maps with a Figma snapshot and the code, and writes `docs/SYNC-STATUS.md` (Storybook: Design Systems/Core/Sync status); run it after Code Connect changes and before publishing, refresh the snapshot when Figma components change, and ask before fixing what it finds
 - **GitHub checks every PR (2026-11-30)** — `.github/workflows/checks.yml` runs the DS checks and both builds on each PR into main; a PR is not ready while it is red. Report a failure in plain language and propose the fix before changing anything
 - **The DS stack is not a choice** — Cariva DS is **React + shadcn/ui (Base UI) + Tailwind v4**, located at `shadcn/`; not MUI, not plain CSS (the user ordered the change from MUI on 26 November 2026)
