@@ -9,6 +9,16 @@ description: Creates a new prototype with React/shadcn and a Storybook that swit
 
 The user confirmed on 27 November 2026: every new prototype project uses React + TypeScript + shadcn/ui on Base UI + Tailwind and a Storybook that switches between Canvas / Preview and can open full page, replacing the old MUI/Crv workflow. This skill defines the delivery steps; it is not an automatic generator. Check the tooling that actually exists before starting: this workspace already has PrototypeShell and the Canvas viewer, but scaffolding a new app is still work the AI must do
 
+
+
+## Contrast scope — user decision 2026-11-30
+
+Do not run manual or automated color-contrast checks, calculate contrast ratios, or include contrast findings in routine design/audit work unless the user explicitly requests contrast evaluation for the task. Do not alter primary colors, semantic tokens, component variants or action hierarchy to obtain a contrast pass. Preserve the selected DS and design intent. When a combined accessibility tool supports individual rules, exclude only contrast checks; retain keyboard, focus, names, semantics and other relevant checks. If it cannot separate rules, use focused non-contrast checks and state the coverage limitation rather than claiming a full accessibility pass. Unsolicited contrast output from a tool does not authorize a visual change and is outside this audit scope. A later explicit request to check contrast overrides this default for that task.
+
+## Design authority reading gate — 2026-11-30
+
+Before every design/UI task, read the applicable design authority documents in full (Core: `design-system/rules/core-rules.md` and `screen-design.md`; Product: its own `DESIGN.md` when present) before any UI file write, including repeat tasks and follow-up visual corrections. Read the active DS document and any selected Product document; discover additional Product documents without automatically adopting experiments. Verify the read succeeded and was not truncated; read remaining sections if needed. Summarize the concrete layout, surfaces, typography, spacing, controls and date/content constraints for the task. Resolve conflicting authorities using the user-selected DS and record differences before applying values. A redirected file, failed command, source import or previous-session memory is not evidence of having read it. Audit the final implementation against these constraints, update stories/docs and Canvas when relevant, and report gaps honestly.
+
 ## Starting work and finding the target
 
 1. Read AGENTS.md, DESIGN-SYSTEM-PLAN.md and rules/skill-routing.md; name the Setup flow and steps S1–S5 per design-system/rules/workflow-map.md before working; screen work continues with U1–U6
@@ -139,3 +149,5 @@ The user insisted that this skill be read before creating every new project/prot
 ## Product and Design System identity — 2026-11-28
 
 Resolve Product and selected Design System separately from `workspace/catalog.json`; prototype records reference `productId`. Mira is a DS extending Core; HosXP is a Product using it. Named DS source/theme belongs in `design-system/src/lib/design-systems/<ds-id>/`, Storybook `Design Systems/<DS>/Foundations|Components`; Product screens/flows belong in `Products/<Product>/Prototypes|Canvas|Claude Artifacts` with an Overview showing the DS relation. Keep mock status and stable IDs. Read `rules/workspace-structure.md` for boundaries; do not create a Product merely because a DS exists. Reuse an existing DS selection; ask only when absent or ambiguous.
+
+Before every UI write and before delivery, apply component-reuse-check’s Required completion evidence gate across every applicable visible role, including Sidebar, status, Avatar and Chart. An import list or passing build is insufficient. Record justified Product compositions and unchecked gaps; do not claim full reuse when a role was skipped.

@@ -10,7 +10,8 @@
       "prototypeMode": "workspace-canvas",
       "canvasPath": "products/mock-hosxp/canvas/mock-hosxp-home",
       "storybookCanvasTitle": "Products/Mock HosXP/Canvas/Home",
-      "productId": "mock-hosxp"
+      "productId": "mock-hosxp",
+      "previewStoryId": "products-mock-hosxp-prototypes-home--workspace"
     },
     {
       "id": "mock-dashboard-overview",
@@ -22,7 +23,57 @@
       "prototypeMode": "workspace-canvas",
       "canvasPath": "products/mock-dashboard/canvas/mock-dashboard-overview",
       "storybookCanvasTitle": "Products/Mock Dashboard/Canvas/Overview",
-      "productId": "mock-dashboard"
+      "productId": "mock-dashboard",
+      "previewStoryId": "products-mock-dashboard-prototypes-overview--workspace"
+    },
+    {
+      "id": "bwc-physician",
+      "product": "Mock BWC",
+      "title": "Mock BWC · เส้นทางแพทย์",
+      "url": "http://localhost:5175/",
+      "path": "products/bwc/prototypes/physician",
+      "port": 5175,
+      "prototypeMode": "workspace-canvas",
+      "canvasPath": "products/bwc/canvas/physician",
+      "storybookCanvasTitle": "Products/Mock BWC/Canvas/Physician",
+      "productId": "bwc",
+      "previewStoryId": "products-mock-bwc-prototypes-physician--prototype"
+    },
+    {
+      "id": "bwc-physician-v2",
+      "product": "Mock BWC",
+      "title": "Mock BWC · เส้นทางแพทย์ v2",
+      "url": "http://localhost:5176/",
+      "path": "products/bwc/prototypes/physician-v2",
+      "port": 5176,
+      "prototypeMode": "workspace-canvas",
+      "canvasPath": "products/bwc/canvas/physician",
+      "storybookCanvasTitle": "Products/Mock BWC/Canvas/Physician",
+      "productId": "bwc",
+      "previewStoryId": "products-mock-bwc-prototypes-physician-v2--prototype"
+    },
+    {
+      "id": "asr",
+      "productId": "asr",
+      "product": "Cariva Space Extension",
+      "title": "Cariva Space Extension",
+      "url": "https://claude.ai/artifact/PvN3DtCTpJwzceH9nNbpyU",
+      "prototypeMode": "claude-artifact",
+      "artifactPath": "products/asr/claude-artifacts/asr",
+      "storybookArtifactTitle": "Products/Cariva Space Extension/Claude Artifacts/Cariva Space Extension",
+      "storybookStatus": "created",
+      "sourceRepoUrl": "https://github.com/kawinkw/crv-prototype-playground",
+      "uiStack": "MUI (user-reported; source not verified)",
+      "claudeArtifacts": [
+        {
+          "id": "asr-main",
+          "title": "Cariva Space Extension",
+          "url": "https://claude.ai/artifact/PvN3DtCTpJwzceH9nNbpyU",
+          "addedOn": "2026-12-04",
+          "status": "provided"
+        }
+      ],
+      "accessStatus": "not-verified"
     }
   ]
 }

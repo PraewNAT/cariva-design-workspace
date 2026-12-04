@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { ChevronDown, ChevronRight, PanelLeftClose, PanelLeftOpen, LayoutDashboard } from "lucide-react";
+import { ChevronDown, ChevronRight, PanelLeftClose, PanelLeftOpen } from "lucide-react";
 import { Sidebar, SidebarProvider, SidebarHeader, SidebarContent, SidebarFooter, SidebarMenu, SidebarMenuItem, SidebarMenuButton } from "@/lib/app/components/ui/sidebar";
 import { Button } from "@/lib/app/components/ui/button";
+import { prototypeLink } from "./prototype-link";
 import catalog from "../prototypes.json";
 import "./prototype-shell.css";
 
-type PrototypeEntry = { id: string; product: string; title: string; url: string };
+type PrototypeEntry = { id: string; product: string; productId?: string; previewStoryId?: string; title: string; url: string };
 export function PrototypeShell({ currentId, children, prototypes = catalog.prototypes }: { currentId: string; children: ReactNode; prototypes?: PrototypeEntry[] }) {
   const [hidden, setHidden] = useState(false);
   const [collapsed, setCollapsed] = useState(() => window.matchMedia("(max-width: 760px)").matches);
@@ -13,7 +14,11 @@ export function PrototypeShell({ currentId, children, prototypes = catalog.proto
   const content = useRef<HTMLDivElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
   const previousFocus = useRef<HTMLElement | null>(null);
-  const groups = [...new Set(prototypes.map(item => item.product))];
+  const current = prototypes.find(item => item.id === currentId);
+  const visiblePrototypes = current ? prototypes.filter(item => current.productId
+    ? item.productId === current.productId
+    : item.product === current.product) : [];
+  const groups = [...new Set(visiblePrototypes.map(item => item.product))];
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       if ((event.metaKey || event.ctrlKey) && event.code === "Backslash") {
@@ -38,7 +43,7 @@ export function PrototypeShell({ currentId, children, prototypes = catalog.proto
       <SidebarContent>
         <nav aria-label="Prototype projects">{groups.map(group => <section key={group} className="prototype-shell-group">
           {!collapsed && <button className="prototype-shell-group-toggle" aria-expanded={!closedGroups.includes(group)} onClick={() => setClosedGroups(value => value.includes(group) ? value.filter(item => item !== group) : [...value, group])}>{closedGroups.includes(group) ? <ChevronRight size={16} /> : <ChevronDown size={16} />}{group}</button>}
-          {(collapsed || !closedGroups.includes(group)) && <SidebarMenu>{prototypes.filter(item => item.product === group).map(item => <SidebarMenuItem key={item.id}><SidebarMenuButton isActive={item.id === currentId} render={<a href={item.url} aria-current={item.id === currentId ? "page" : undefined} aria-label={item.title} title={item.title} />}><LayoutDashboard aria-hidden />{!collapsed && <span>{item.title}</span>}</SidebarMenuButton></SidebarMenuItem>)}</SidebarMenu>}
+          {(collapsed || !closedGroups.includes(group)) && <SidebarMenu>{visiblePrototypes.filter(item => item.product === group).map((item, index) => <SidebarMenuItem key={item.id}><SidebarMenuButton isActive={item.id === currentId} render={<a {...prototypeLink(item, window.location.href)} aria-disabled={!prototypeLink(item, window.location.href).href || undefined} aria-current={item.id === currentId ? "page" : undefined} aria-label={item.title} title={item.title} />}><span>{collapsed ? index + 1 : item.title}</span></SidebarMenuButton></SidebarMenuItem>)}</SidebarMenu>}
         </section>)}</nav>
       </SidebarContent>
       {!collapsed && <SidebarFooter className="prototype-shell-footer">⌘ / Ctrl + \ · ซ่อนหรือแสดงแถบเลือกงาน</SidebarFooter>}

@@ -13,6 +13,16 @@ A framework for building ui, components and design systems. Components are added
 
 > **IMPORTANT:** Run all CLI commands using the project's package runner: `npx shadcn@latest`, `pnpm dlx shadcn@latest`, or `bunx --bun shadcn@latest` — based on the project's `packageManager`. Examples below use `npx shadcn@latest` but substitute the correct runner for the project.
 
+
+
+## Contrast scope — user decision 2026-11-30
+
+Do not run manual or automated color-contrast checks, calculate contrast ratios, or include contrast findings in routine design/audit work unless the user explicitly requests contrast evaluation for the task. Do not alter primary colors, semantic tokens, component variants or action hierarchy to obtain a contrast pass. Preserve the selected DS and design intent. When a combined accessibility tool supports individual rules, exclude only contrast checks; retain keyboard, focus, names, semantics and other relevant checks. If it cannot separate rules, use focused non-contrast checks and state the coverage limitation rather than claiming a full accessibility pass. Unsolicited contrast output from a tool does not authorize a visual change and is outside this audit scope. A later explicit request to check contrast overrides this default for that task.
+
+## Design authority reading gate — 2026-11-30
+
+Before every design/UI task, read the applicable design authority documents in full (Core: `design-system/rules/core-rules.md` and `screen-design.md`; Product: its own `DESIGN.md` when present) before any UI file write, including repeat tasks and follow-up visual corrections. Read the active DS document and any selected Product document; discover additional Product documents without automatically adopting experiments. Verify the read succeeded and was not truncated; read remaining sections if needed. Summarize the concrete layout, surfaces, typography, spacing, controls and date/content constraints for the task. Resolve conflicting authorities using the user-selected DS and record differences before applying values. A redirected file, failed command, source import or previous-session memory is not evidence of having read it. Audit the final implementation against these constraints, update stories/docs and Canvas when relevant, and report gaps honestly.
+
 ## Current Project Context
 
 ```json
@@ -296,3 +306,5 @@ npx shadcn@latest view owner/repo/item
 - [customization.md](./customization.md) — Theming, CSS variables, extending components
 - [design-system.md](./design-system.md): DESIGN.md (with or without a preset) to a themed app: style picking, token mapping, radius, fonts, type scale, control heights, showcase traps, verification
 - [design-system-page.md](./design-system-page.md): What goes on a design system page and how: foundations, component tiers, pinned state matrices, contrast pairs, edge cases, do/don't, recipes
+
+Before every UI write and before delivery, apply component-reuse-check’s Required completion evidence gate across every applicable visible role, including Sidebar, status, Avatar and Chart. An import list or passing build is insufficient. Record justified Product compositions and unchecked gaps; do not claim full reuse when a role was skipped.
