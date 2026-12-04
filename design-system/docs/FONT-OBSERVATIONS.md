@@ -24,6 +24,6 @@ HosXP Homepage 812:34676 (file cc5bDyHoQauXzugSwTH4Wd): UI Aktiv Grotesk Thai, p
 
 ## BWC Core prototype observation — 2026-11-30
 
-Recorded by the BWC prototype work, which was not yet committed when this file was written.
+Recorded by the BWC prototype work; included with the Product prototype PR on 4 December 2026.
 
 BWC physician prototype explicitly selects Core DS. Core UI role uses IBM Plex Sans Thai via --font-ui; no BWC-specific Figma Product Style mode was supplied or verified. External BWC DESIGN.md documents use conflicting font/color directions and are not adopted as Core overrides. Code remains on the existing Core UI font provisionally; this is not a claim of BWC Figma font parity. Product-level visual review is recorded in products/bwc/AUDIT.md at workspace root.

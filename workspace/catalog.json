@@ -48,6 +48,29 @@
       "path": "products/mock-dashboard",
       "storybookGroup": "Products/Mock Dashboard",
       "integration": "Core components and tokens only; no Figma source. Mock data."
+    },
+    {
+      "id": "bwc",
+      "name": "Mock BWC",
+      "kind": "product",
+      "status": "prototype",
+      "designSystemId": "core",
+      "path": "products/bwc",
+      "storybookGroup": "Products/Mock BWC",
+      "figmaDesignUrl": null,
+      "integration": "Core DS; requirements from transfer documents, synthetic fixtures; no backend integration"
+    },
+    {
+      "id": "asr",
+      "name": "Cariva Space Extension",
+      "kind": "product",
+      "status": "external-prototype",
+      "designSystemId": null,
+      "path": "products/asr",
+      "storybookGroup": "Products/Cariva Space Extension",
+      "figmaDesignUrl": null,
+      "sourceRepoUrl": "https://github.com/kawinkw/crv-prototype-playground",
+      "integration": "External Claude artifact and GitHub source links only. Existing MUI DS reported by user; no Core/shadcn adoption or automatic GitHub-to-artifact sync. External source and access not verified."
     }
   ]
 }

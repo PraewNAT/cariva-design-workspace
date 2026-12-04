@@ -1,0 +1,149 @@
+{
+  "title": "Mock BWC · เส้นทางแพทย์",
+  "storybook": "",
+  "view": {
+    "x": 24,
+    "y": 140,
+    "zoom": 0.25
+  },
+  "pages": [
+    {
+      "id": "physician",
+      "title": "เส้นทางแพทย์"
+    }
+  ],
+  "frames": [
+    {
+      "id": "bwc-overview",
+      "title": "01 · ภาพรวมรายวัน · Desktop",
+      "story": "products-bwc-prototypes-physician--overview",
+      "previewUrl": "http://localhost:5175/?screen=overview",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 900,
+      "page": "physician"
+    },
+    {
+      "id": "bwc-overview-mobile",
+      "title": "01 · ภาพรวมรายวัน · Mobile",
+      "story": "products-bwc-prototypes-physician--overview",
+      "previewUrl": "http://localhost:5175/?screen=overview",
+      "x": 1312,
+      "y": 0,
+      "w": 390,
+      "h": 1080,
+      "page": "physician"
+    },
+    {
+      "id": "bwc-patient",
+      "title": "02 · ข้อมูลผู้รับบริการ · Desktop",
+      "story": "products-bwc-prototypes-physician--patient",
+      "previewUrl": "http://localhost:5175/?screen=patient",
+      "x": 2302,
+      "y": 0,
+      "w": 1280,
+      "h": 900,
+      "page": "physician"
+    },
+    {
+      "id": "bwc-patient-mobile",
+      "title": "02 · ข้อมูลผู้รับบริการ · Mobile",
+      "story": "products-bwc-prototypes-physician--patient",
+      "previewUrl": "http://localhost:5175/?screen=patient",
+      "x": 3614,
+      "y": 0,
+      "w": 390,
+      "h": 1080,
+      "page": "physician"
+    },
+    {
+      "id": "bwc-results",
+      "title": "03 · ผลตรวจ · Desktop",
+      "story": "products-bwc-prototypes-physician--results",
+      "previewUrl": "http://localhost:5175/?screen=results",
+      "x": 4604,
+      "y": 0,
+      "w": 1280,
+      "h": 900,
+      "page": "physician"
+    },
+    {
+      "id": "bwc-results-mobile",
+      "title": "03 · ผลตรวจ · Mobile",
+      "story": "products-bwc-prototypes-physician--results",
+      "previewUrl": "http://localhost:5175/?screen=results",
+      "x": 5916,
+      "y": 0,
+      "w": 390,
+      "h": 1080,
+      "page": "physician"
+    },
+    {
+      "id": "bwc-trends",
+      "title": "04 · แนวโน้ม · Desktop",
+      "story": "products-bwc-prototypes-physician--trends",
+      "previewUrl": "http://localhost:5175/?screen=trends",
+      "x": 6906,
+      "y": 0,
+      "w": 1280,
+      "h": 900,
+      "page": "physician"
+    },
+    {
+      "id": "bwc-trends-mobile",
+      "title": "04 · แนวโน้ม · Mobile",
+      "story": "products-bwc-prototypes-physician--trends",
+      "previewUrl": "http://localhost:5175/?screen=trends",
+      "x": 8218,
+      "y": 0,
+      "w": 390,
+      "h": 1080,
+      "page": "physician"
+    }
+  ],
+  "links": [
+    {
+      "from": "bwc-overview",
+      "to": "bwc-patient",
+      "label": "กด ดูข้อมูล ผู้รับบริการสาธิต 01",
+      "kind": "main",
+      "sourceLabel": "ดูข้อมูล ผู้รับบริการสาธิต 01"
+    },
+    {
+      "from": "bwc-patient",
+      "to": "bwc-results",
+      "label": "กด ดูผลตรวจทั้งหมด",
+      "kind": "main",
+      "sourceLabel": "ดูผลตรวจทั้งหมด"
+    },
+    {
+      "from": "bwc-results",
+      "to": "bwc-trends",
+      "label": "กด แนวโน้ม",
+      "kind": "main",
+      "sourceLabel": "แนวโน้ม"
+    },
+    {
+      "from": "bwc-overview-mobile",
+      "to": "bwc-patient-mobile",
+      "label": "กด ดูข้อมูล ผู้รับบริการสาธิต 01",
+      "kind": "main",
+      "sourceLabel": "ดูข้อมูล ผู้รับบริการสาธิต 01"
+    },
+    {
+      "from": "bwc-patient-mobile",
+      "to": "bwc-results-mobile",
+      "label": "กด ดูผลตรวจทั้งหมด",
+      "kind": "main",
+      "sourceLabel": "ดูผลตรวจทั้งหมด"
+    },
+    {
+      "from": "bwc-results-mobile",
+      "to": "bwc-trends-mobile",
+      "label": "กด แนวโน้ม",
+      "kind": "main",
+      "sourceLabel": "แนวโน้ม"
+    }
+  ]
+}

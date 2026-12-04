@@ -17,6 +17,10 @@ For Storybook, retrieve the installed-version CLI skill instructions and documen
 
 Default to inspection/planning and a report. Creating a proposed case is not approval to implement it. If implementation/refactoring is already authorized by the user's task, continue within that scope without redundant approval. Before code mutation check the actual branch against the known collaborator branch; do not invent one, switch another person's branch or mutate the shared branch. If identity/branch is unknown, finish read-only work and request the missing assignment before writing code. Shared Core changes must disclose cross-Product impact. Do not merge, publish, delete branches, or start design-system version numbering. Keep tests and rendering checks proportional to changes and claims.
 
+## Required completion evidence for every UI write — 2026-11-30
+
+Before and after every UI creation/change, inventory all visible roles, not only imports or native controls: app shell/sidebar, navigation/tabs, status labels, identity/avatar, date/search/form controls, actions, surfaces, tables, charts and overlays. For each applicable role record actual source → inspected DS candidate/API → reuse/composition/justified exception → final consumer/story evidence. Mark inapplicable roles explicitly. Follow transitive imports for wrappers. Build/test success and the presence of Core imports do not prove reuse coverage. Unchecked roles remain unchecked; never count them as passed. Resolve compatible hand-built equivalents within authorized implementation scope before delivery; audit-only work reports them without mutation. After changes inspect rendered consumers and synchronize docs/Canvas. Include coverage counts and remaining exceptions in the existing report, without requiring a separate new Markdown file for every task. This is an agent completion gate, not an automatic background process or CI guarantee.
+
 ## Workflow
 
 ### Product ownership — user decision, 2026-11-26

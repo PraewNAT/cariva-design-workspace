@@ -5,7 +5,8 @@ import catalog from "../../../../workspace/prototypes.json";
 
 const mock = {
   id: "hosxp-claude-artifact-mock",
-  product: "CarivaSpace HosXP",
+  product: "Mock HosXP",
+  productId: "mock-hosxp",
   title: "HosXP · Claude artifact · Mock",
   url: "#artifact-mock",
 
@@ -24,7 +25,7 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const ArtifactLink: Story = {
-  name: "ลิงก์จำลอง · 27 พ.ย. 2569",
+  name: "ตรวจทานโน้ต Mock",
   render: () => <PrototypeShell currentId={mock.id} prototypes={[...catalog.prototypes, mock]}>
     <main id="artifact-mock" style={{ padding: "clamp(16px, 4vw, 48px)", color: "var(--foreground)", background: "var(--background)", minHeight: "100vh", fontSize: 16, lineHeight: 1.5 }}>
       <p style={{ fontSize: 14 }}>CarivaSpace HosXP / Claude artifact</p>
@@ -44,6 +45,20 @@ export const ArtifactLink: Story = {
   play: async ({ canvas, userEvent }) => {
     const expand = canvas.queryByRole("button", { name: "ขยายแถบเลือกงาน" });
     if (expand) await userEvent.click(expand);
+    const navigation = canvas.getByRole("navigation", { name: "Prototype projects" });
+    await expect(navigation).not.toHaveTextContent("Mock BWC");
+    await expect(navigation).not.toHaveTextContent("Cariva Space Extension");
+    await expect(navigation.querySelectorAll("a svg")).toHaveLength(0);
+    const home = canvas.getByRole("link", { name: "Mock HosXP · Homepage" });
+    const homeUrl = new URL(home.getAttribute("href")!);
+    if (window.location.pathname.endsWith("/iframe.html")) {
+      await expect(home).toHaveAttribute("target", "_top");
+      await expect(homeUrl.origin).toBe(window.location.origin);
+      await expect(homeUrl.searchParams.get("path")).toBe("/story/products-mock-hosxp-prototypes-home--workspace");
+    } else {
+      // Vitest renders outside Storybook's iframe, like the standalone dev app.
+      await expect(homeUrl.href).toBe("http://localhost:5174/");
+    }
     await expect(canvas.getByRole("link", { name: mock.title })).toHaveAttribute("aria-current", "page");
     for (const link of links) {
       await expect(canvas.getByRole("link", { name: `เปิด ${link.title} ↗` })).toHaveAttribute("href", link.url);

@@ -1,0 +1,11 @@
+import { Meta, Markdown } from '@storybook/addon-docs/blocks';
+import * as PhysicianStories from './Physician.stories';
+import { componentsUsed } from './componentsUsed';
+
+<Meta of={PhysicianStories} name="Components used" />
+
+# Mock BWC — Components used
+
+รายการ component ที่ใช้จริง อ่านจาก source ของ prototype; ไม่ใช่ผลตรวจ Figma parity
+
+<Markdown>{componentsUsed}</Markdown>

@@ -1,0 +1,14 @@
+import type {Meta,StoryObj} from '@storybook/react-vite';
+import catalog from '../../../../../workspace/prototypes.json';
+import {expect} from 'storybook/test';
+import {Physician} from './Physician';
+import {PrototypeShell} from '../../../../../workspace/presentation/PrototypeShell';
+const meta={id:'products-bwc-prototypes-physician',title:'Products/Mock BWC/QA/Physician',component:Physician,parameters:{layout:'fullscreen'},tags:['autodocs']} satisfies Meta<typeof Physician>;
+export default meta;type Story=StoryObj<typeof meta>;
+export const Overview:Story={};
+export const Patient:Story={args:{initialScreen:'patient'}};
+export const Results:Story={args:{initialScreen:'results'}};
+export const Trends:Story={args:{initialScreen:'trends'}};
+export const Workspace:Story={render:()=> <PrototypeShell currentId="bwc-physician" prototypes={catalog.prototypes.filter(p=>p.productId==='bwc')}><Physician/></PrototypeShell>};
+export const MainFlow:Story={play:async({canvas,userEvent})=>{await userEvent.click(canvas.getByRole('button',{name:'ดูข้อมูล ผู้รับบริการสาธิต 01'}));await expect(canvas.getByRole('heading',{name:'ข้อมูลผู้รับบริการ'})).toBeVisible();await expect(canvas.getByRole('button',{name:'สรุปข้อมูล',exact:true})).toHaveAttribute('data-color','primary');await expect(canvas.getByRole('button',{name:'ดูผลตรวจทั้งหมด'})).toHaveAttribute('data-variant','default');await userEvent.click(canvas.getByRole('button',{name:'ดูผลตรวจทั้งหมด'}));await expect(canvas.getByRole('heading',{name:'ผลตรวจทางห้องปฏิบัติการ'})).toBeVisible();await userEvent.click(canvas.getByRole('button',{name:'แนวโน้ม',exact:true}));await expect(canvas.getByRole('heading',{name:'แนวโน้มผลตรวจ'})).toBeVisible();}};
+export const SearchAndEmptyReviewed:Story={name:"Search and empty reviewed",play:async({canvas,userEvent})=>{await userEvent.type(canvas.getByRole('textbox',{name:'ค้นหาผู้รับบริการ'}),'ไม่พบ');await expect(canvas.getByRole('status')).toHaveTextContent('ไม่พบผู้รับบริการ');await userEvent.clear(canvas.getByRole('textbox',{name:'ค้นหาผู้รับบริการ'}));await userEvent.click(canvas.getByRole('button',{name:'วันที่ตรวจถัดไป'}));await expect(canvas.getByRole('heading',{name:'ไม่มีข้อมูลในวันที่เลือก'})).toBeVisible();await expect(canvas.getByRole("button",{name:"กลับวันที่มีข้อมูล"})).toHaveAttribute("data-color","secondary");}};

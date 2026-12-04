@@ -1,0 +1,122 @@
+{
+  "board": "frames.bwc-physician",
+  "scale": 1,
+  "sourceHash": "ef46ee16377720e0",
+  "takenAt": "2026-12-04T09:40:23.344Z",
+  "frames": {
+    "bwc-overview": {
+      "file": "bwc-overview.webp",
+      "story": "products-bwc-prototypes-physician--overview",
+      "w": 1280,
+      "h": 900,
+      "pixelHash": "257233df4116499e",
+      "takenAt": "2026-12-04T09:40:14.593Z",
+      "controls": {
+        "ดูข้อมูล ผู้รับบริการสาธิต 01": [
+          1120,
+          549,
+          112,
+          40
+        ]
+      }
+    },
+    "bwc-overview-mobile": {
+      "file": "bwc-overview-mobile.webp",
+      "story": "products-bwc-prototypes-physician--overview",
+      "w": 390,
+      "h": 1080,
+      "pixelHash": "8f407f014b3175e9",
+      "takenAt": "2026-12-04T09:40:15.964Z",
+      "controls": {
+        "ดูข้อมูล ผู้รับบริการสาธิต 01": [
+          218,
+          816,
+          112,
+          40
+        ]
+      }
+    },
+    "bwc-patient": {
+      "file": "bwc-patient.webp",
+      "story": "products-bwc-prototypes-physician--patient",
+      "w": 1280,
+      "h": 900,
+      "pixelHash": "871065ab7d9f6260",
+      "takenAt": "2026-12-04T09:40:17.327Z",
+      "controls": {
+        "ดูผลตรวจทั้งหมด": [
+          288,
+          702,
+          180,
+          40
+        ]
+      }
+    },
+    "bwc-patient-mobile": {
+      "file": "bwc-patient-mobile.webp",
+      "story": "products-bwc-prototypes-physician--patient",
+      "w": 390,
+      "h": 1080,
+      "pixelHash": "0c2ee59838ab5b62",
+      "takenAt": "2026-12-04T09:40:18.482Z",
+      "controls": {
+        "ดูผลตรวจทั้งหมด": [
+          32,
+          702,
+          180,
+          40
+        ]
+      }
+    },
+    "bwc-results": {
+      "file": "bwc-results.webp",
+      "story": "products-bwc-prototypes-physician--results",
+      "w": 1280,
+      "h": 900,
+      "pixelHash": "10a00e903bb135fd",
+      "takenAt": "2026-12-04T09:40:19.675Z",
+      "controls": {
+        "แนวโน้ม": [
+          475,
+          363,
+          84,
+          40
+        ]
+      }
+    },
+    "bwc-results-mobile": {
+      "file": "bwc-results-mobile.webp",
+      "story": "products-bwc-prototypes-physician--results",
+      "w": 390,
+      "h": 1080,
+      "pixelHash": "892d9425c43fa0ce",
+      "takenAt": "2026-12-04T09:40:20.831Z",
+      "controls": {
+        "แนวโน้ม": [
+          219,
+          377,
+          84,
+          40
+        ]
+      }
+    },
+    "bwc-trends": {
+      "file": "bwc-trends.webp",
+      "story": "products-bwc-prototypes-physician--trends",
+      "w": 1280,
+      "h": 900,
+      "pixelHash": "e2a67b53f920e1be",
+      "takenAt": "2026-12-04T09:40:22.116Z",
+      "controls": {}
+    },
+    "bwc-trends-mobile": {
+      "file": "bwc-trends-mobile.webp",
+      "story": "products-bwc-prototypes-physician--trends",
+      "w": 390,
+      "h": 1080,
+      "pixelHash": "a3e899791ca4ce93",
+      "takenAt": "2026-12-04T09:40:23.281Z",
+      "controls": {}
+    }
+  }
+}

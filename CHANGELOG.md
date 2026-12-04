@@ -1,3 +1,12 @@
+## Draft — 2026-12-04 — Product prototypes and navigation
+
+- เพิ่ม Mock BWC physician และ physician v2 พร้อม standalone hosts, Storybook, Components used docs, Canvas และ synthetic fixtures; รวมงานที่ค้างจาก 30 พ.ย. ตามคำสั่งผู้ใช้
+- เพิ่ม Cariva Space Extension เป็นหน้ารวม Claude Artifact/GitHub แบบ registry-driven โดยเก็บแอป MUI ภายนอกไว้ที่ repo เดิม
+- ยุบเมนูที่มี story เดียว คง story IDs; sidebar ภายใน prototype แสดงเฉพาะ Product ปัจจุบันและไม่มีไอคอนหน้ารายการ
+- แก้ navigation ใน Storybook ให้เปิด workspace story บน origin/subpath เดิม แทน localhost; standalone dev และลิงก์ Artifact ภายนอกยังใช้ได้
+- รวม skill gates สำหรับ design authority, DS role coverage และขอบเขต contrast โดยปรับการอ้างอิงให้เข้ากับกฎล่าสุดบน main
+- ตรวจ build, focused stories, URL regressions, tokens, workflows และ Canvas; รายละเอียดข้อจำกัดอยู่ในเอกสาร audit ของ Product และ shared shell ไม่มี DS release หรือ Figma publication
+
 # Changelog — Cariva Design System
 
 ---
@@ -616,3 +625,15 @@ Follows the "Colorful Buttons" (fluid aurora backdrop) concept from freefrontend
 ### 2026-11-29 — Storybook deployment module resolution
 
 แก้ Vercel build ที่ resolve `@storybook/addon-docs/blocks` จาก Product Overview MDX นอก package ไม่ได้ โดยผูก alias กับ dependency ของ `design-system` ผ่าน `import.meta.resolve` เช่นเดียวกับ Storybook test integration.
+
+### 2026-11-30 — BWC physician prototype
+
+เพิ่ม Product BWC ที่ใช้ Core DS พร้อมภาพรวมตามวันที่ตรวจ รายการผู้รับบริการ สรุป ผลตรวจและแนวโน้มด้วยข้อมูลจำลอง แยก localhost 5175, Storybook และ Canvas Desktop/Mobile 8 frames พร้อมค้นหา/empty states. ไม่เชื่อมข้อมูลจริงหรือบริการคลินิก รายละเอียด validation/gaps ใน products/bwc/AUDIT.md.
+
+### 2026-11-30 — BWC DESIGN.md alignment
+
+อ่าน Core และเอกสาร design ของ BWC แยก authority แล้วปรับหน้าอ่านเป็นสีขาว รวม KPI เป็น summary strip ลด title/ตัวเลขเป็น Core scale เปลี่ยนวันที่เป็น DD/MM/YYYY และเอา middle dot ออกจาก metadata. ใช้ chart token เดิมและคง Core control recipes. เพิ่ม mandatory full DESIGN.md reading gate ใน create-project/shadcn ก่อนทุกงาน UI พร้อม refresh Canvas และ audit ใหม่.
+
+### 2026-11-30 — BWC DS reuse completion
+
+แทน sidebar/status/avatar/chart ที่เขียนเองด้วย Core compositions ตรวจ UI roles ครบ 12 ส่วนและบันทึกข้อยกเว้น Product layout ใน DS-REUSE.md. เพิ่ม skill completion gate ให้จับคู่ทุก visible role ก่อน/หลังเขียน UI ไม่ใช้ import list หรือ build ผ่านเป็นหลักฐานแทน reuse audit.

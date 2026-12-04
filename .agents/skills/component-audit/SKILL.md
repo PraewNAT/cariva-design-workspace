@@ -7,6 +7,11 @@ description: "Audit Cariva React and shadcn component quality after creation or 
 
 > Workflow fit: used at step(s) U5 and F4 (test and audit code), D1 (check the prototype before sending to Figma), V4 (audit after a variable change), F5 (report format) in `design-system/rules/workflow-map.md` (see the Skill column of each flow table). Load it when that step starts.
 
+
+## Contrast scope — user decision 2026-11-30
+
+Do not run manual or automated color-contrast checks, calculate contrast ratios, or include contrast findings in routine design/audit work unless the user explicitly requests contrast evaluation for the task. Do not alter primary colors, semantic tokens, component variants or action hierarchy to obtain a contrast pass. Preserve the selected DS and design intent. When a combined accessibility tool supports individual rules, exclude only contrast checks; retain keyboard, focus, names, semantics and other relevant checks. If it cannot separate rules, use focused non-contrast checks and state the coverage limitation rather than claiming a full accessibility pass. Unsolicited contrast output from a tool does not authorize a visual change and is outside this audit scope. A later explicit request to check contrast overrides this default for that task.
+
 ## Project context and boundaries
 
 Read the applicable AGENTS.md and [report format](references/report-format.md) before reporting. Resolve Product from the current task, selected board/files or previous choice; retain it through the task. Ask only when ambiguity affects the work. A cross-Core audit can use Core as scope without inventing a Product.
@@ -21,7 +26,7 @@ Default to inspection/planning and a report. Creating a proposed case is not app
 
 1. Identify target components, relevant Product themes, change scope and consumers. Read intended contract, props, variants, tokens, agreed cases and representative usage. For small edits review affected behavior and consumers, not the whole system repeatedly.
 2. Check semantic tokens and Core composition, clear prop/variant contracts, valid combinations and relevant disabled/loading/error states. Confirm from requirements/usage which states apply; do not demand irrelevant states or require every numeric literal to be tokenized.
-3. Inspect rendered stories or the real preview where accessible. Check long text, Thai text, missing data, supported viewport sizes and affected themes. Check keyboard/focus, appropriate semantics and accessible names; inspect contrast when visual evidence permits. Record what was actually exercised.
+3. Inspect rendered stories or the real preview where accessible. Check long text, Thai text, missing data, supported viewport sizes and affected themes. Check keyboard/focus, appropriate semantics and accessible names; inspect contrast only when explicitly requested, per Contrast scope above. Record what was actually exercised.
 4. Run available focused Storybook interaction/accessibility tests and required project checks appropriate to authorized changes. Reuse the installed-version tooling and existing tests. Passing automated checks is not proof of complete accessibility or UX quality. Do not lower test rules or replace meaningful tests with easier cases to obtain a pass.
 5. Check affected existing consumers/stories for regressions. Missing mocks or preview dependencies are validation gaps, not automatic component defects. If render/browser/tests cannot run, finish static checks and clearly mark the unverified dimensions ตรวจไม่ได้ (cannot check).
 6. Report observable defects with reproduction evidence, severity and a focused action. Separate observations from inferences. Default audit is read-only for product code; apply fixes only when included in the task's authorization. Preserve the chosen visual direction, show shared-Core impact and verify fixes. Report failed checks and unresolved gaps rather than claiming completion.

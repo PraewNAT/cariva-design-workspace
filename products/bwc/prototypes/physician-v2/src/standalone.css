@@ -1,0 +1,4 @@
+@import "../../../../../design-system/src/app/globals.css";
+@source "../../../../../design-system/src";
+@source ".";
+@source "../../../../../workspace/presentation";
