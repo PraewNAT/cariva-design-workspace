@@ -3,9 +3,9 @@
 สร้างโดย `npm run sync:status` อย่าแก้ไฟล์นี้เอง
 
 - **Figma:** Cariva Core Design System (XgxprkSY5mGbzIIwlmscCt) · snapshot เมื่อ **2026-11-30T09:40:00Z**
-- **Component ใน Figma ที่อ่าน:** 158 · ผูก Code Connect แล้ว **153**
-- **Code Connect:** 171 รายการ (169 ใน Core · 2 ในไฟล์อื่น ยังไม่ได้ snapshot)
-- **ผล:** 🔴 0 ใช้ไม่ได้ · 🟠 10 ควรเช็ก · ⚪ 5 ข้อมูล
+- **Component ใน Figma ที่อ่าน:** 165 · ผูก Code Connect แล้ว **159**
+- **Code Connect:** 177 รายการ (175 ใน Core · 2 ในไฟล์อื่น ยังไม่ได้ snapshot)
+- **ผล:** 🔴 0 ใช้ไม่ได้ · 🟠 11 ควรเช็ก · ⚪ 7 ข้อมูล
 
 ## วิธีอ่าน
 
@@ -27,6 +27,7 @@ property `state` (hover, pressed, focused) ไม่นับว่าขาด 
 | 🟠 ควรเช็ก | Progress | `credit-badge-usage` | `7094:365` | "status" has near-duplicate options "depleted2" and "depleted 2" |
 | 🟠 ควรเช็ก | Sidebar | `sidebar-rail-item` | `5472:34937` | Property "Icon" is not camelCase like the code props |
 | 🟠 ควรเช็ก | Sidebar | `sidebar-rail-item` | `5472:34937` | Property "Label Text" is not camelCase like the code props |
+| 🟠 ควรเช็ก | Sidebar V.2 | `credit-card` | `7509:6086` | No Code Connect map (component "credit-card") |
 | 🟠 ควรเช็ก | Tabs | `tabs-pills-trigger` | `3875:4448` | "state" mixes upper- and lower-case options ("Default", "hover") |
 | 🟠 ควรเช็ก | Tabs | `tabs-standard-trigger` | `4724:141435` | Property "Icon" is not camelCase like the code props |
 | 🟠 ควรเช็ก | Tabs | `tabs-standard-trigger` | `4724:141435` | Property "Label text" is not camelCase like the code props |
@@ -37,6 +38,8 @@ property `state` (hover, pressed, focused) ไม่นับว่าขาด 
 | ⚪ ข้อมูล | Keyboard | `G-Board Alphabetic / English` | `4497:56194` | No Code Connect map (component "G-Board Alphabetic / English") |
 | ⚪ ข้อมูล | Keyboard | `G-Board Numeric` | `4497:56196` | No Code Connect map (component "G-Board Numeric") |
 | ⚪ ข้อมูล | Keyboard | `G-Board Numeric` | `4497:56198` | No Code Connect map (component "G-Board Numeric") |
+| ⚪ ข้อมูล | Sidebar V.2 | `nav-item` | `7436:4361` | "active" options not in the map: "false" |
+| ⚪ ข้อมูล | Sidebar V.2 | `sidebar-sub-menu-item` | `7474:166` | "active" options not in the map: "false" |
 
 ## Code Connect ในไฟล์อื่น (ยังไม่ได้เทียบ)
 

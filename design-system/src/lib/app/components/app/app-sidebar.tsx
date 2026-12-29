@@ -19,6 +19,9 @@ import {
  * Figma `sidebar` assembled (docs/components/SIDEBAR-FIGMA.md): logo on top, then sections
  * (a small header + a list of `sidebar-menu-item`). An item with `children` is `expandable`
  * and opens its sub items; the open item shows a chevron pointing up.
+ *
+ * This is V.1. New work uses `AppSidebarV2` (`app/app-sidebar-v2.tsx`); existing screens stay on V.1
+ * until each one is migrated.
  */
 export type AppSidebarSubItem = {
   label: string;

@@ -32,6 +32,7 @@
 | separator | [Core/Components/Separator](http://localhost:6006/?path=/story/core-components-separator--default) | 1 |
 | sheet | [Core/Components/Sheet](http://localhost:6006/?path=/story/core-components-sheet--default) | 7 |
 | sidebar | [Core/Components/Sidebar](http://localhost:6006/?path=/story/core-components-sidebar--default) | 1 |
+| sidebar-v2 | [Core/Components/Sidebar V.2](http://localhost:6006/?path=/story/core-components-sidebar-v2--default) | 6 |
 | skeleton | [Core/Components/Skeleton](http://localhost:6006/?path=/story/core-components-skeleton--default) | 1 |
 | slider | [Core/Components/Slider](http://localhost:6006/?path=/story/core-components-slider--default) | 1 |
 | spinner | [Core/Components/Spinner](http://localhost:6006/?path=/story/core-components-spinner--default) | 1 |

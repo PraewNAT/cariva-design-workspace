@@ -80,3 +80,19 @@ Renamed `crv-toggle-button` → `toggle-button` (instances 40 → 40) and `crv-t
 **Impact:** adds a variant and a `size` prop to `ToggleGroup` / `toggleVariants`; existing usage is unaffected
 
 **Not measured:** pressed (held down) at every size, hover at sizes other than default, icons at xs / sm / default sizes, the standalone `toggle-button` outside a group (there is no separate API; it is used only inside a group)
+
+## Capsule set `toggle-group-pill` on the Switch page (29 Dec 2026)
+
+Read from Figma: [toggle-group-pill](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=7441-380) (7441:380) and `toggle-group-pill-item` (7441:340). Renamed from `toggle-group` / `toggle-group-item` on 29 December 2026 (user confirmed), because those names belong to the sets on the Toggle Group page, which are unchanged.
+
+| Size | Rail | Item | Padding | Text | Icon |
+|---|---|---|---|---|---|
+| `sm` | 32 | 24 | 8 | 12/16 | 16 |
+| `default` | 40 | 32 | 12 | 12/16 | 18 |
+| `lg` | 48 | 40 | 16 | 14/20 | 20 |
+
+- Rail `bg/subtle`, padding 4, no gap; text Medium `content/secondary`
+- Selected: `brand/primary/on-surface/default`, text `brand/primary/content/on-fill`, `shadow/sm`; disabled: 50% opacity
+- Code: `ToggleGroup variant="pill"` (`size`) with `ToggleGroupItem`. One item always stays selected unless `multiple` is set
+- Figma has no hover, pressed or focus state. Code keeps the shared 2px `border/system` focus ring and adds no hover or pressed look
+- Measured in the story `Pill`: heights, padding, text, icon, selection and disabled

@@ -13,7 +13,9 @@ import { toggleVariants } from "@/lib/app/components/ui/toggle";
  * default or outline. `variant="segmented"` is the Figma segmented look (as in `language-switcher`):
  * the items sit on a `on-surface/subtle` pill rail with 4px padding and gap. `variant="joined"` is Figma
  * `toggle-button-group` (`crv-toggle-group`): cells share one 1px `border/default` inset frame (radius 8, drawn inside so the group is exactly as tall as its cells) and
- * are divided by 1px lines; `size` xs | sm | default | lg (Figma xSmall | small | medium | large).
+ * are divided by 1px lines; `variant="pill"` is Figma `toggle-group-pill` on the Switch page (7441:380): capsules
+ * on a `bg/subtle` rail, `size` sm | default | lg = 32 / 40 / 48 high, and one item always stays selected.
+ * `joined` takes `size` xs | sm | default | lg (Figma xSmall | small | medium | large).
  */
 const ToggleGroupContext = React.createContext<
   VariantProps<typeof toggleVariants> & {
@@ -27,6 +29,7 @@ function ToggleGroup({
   size = "default",
   orientation = "horizontal",
   children,
+  onValueChange,
   ...props
 }: ToggleGroupPrimitive.Props &
   VariantProps<typeof toggleVariants> & {
@@ -38,6 +41,14 @@ function ToggleGroup({
       data-variant={variant}
       data-orientation={orientation}
       orientation={orientation}
+      onValueChange={(value, details) => {
+        // A pill switches between values, so pressing the selected one must not clear it.
+        if (variant === "pill" && !props.multiple && value.length === 0) {
+          details.cancel();
+          return;
+        }
+        onValueChange?.(value, details);
+      }}
       className={cn(
         "flex w-fit",
         orientation === "vertical" ? "flex-col" : "flex-row",
@@ -45,6 +56,8 @@ function ToggleGroup({
           ? "items-center gap-1 rounded-full bg-[var(--cds-on-surface-subtle)] p-1"
           : variant === "joined"
           ? "overflow-hidden rounded-sm ring-1 ring-inset ring-[var(--cds-border-default)]"
+          : variant === "pill"
+          ? "rounded-full bg-[var(--cds-bg-subtle)] p-1"
           : "gap-2",
         className
       )}
@@ -70,7 +83,7 @@ function ToggleGroupItem({
       className={cn(
         toggleVariants({
           variant,
-          size: variant === "joined" ? size : undefined,
+          size: variant === "joined" || variant === "pill" ? size : undefined,
         }),
         variant === "joined" &&
           (orientation === "vertical"

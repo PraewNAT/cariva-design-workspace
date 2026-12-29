@@ -3,7 +3,8 @@
   "fileKey": "XgxprkSY5mGbzIIwlmscCt",
   "takenAt": "2026-11-30T09:40:00Z",
   "via": "use_figma (official Figma MCP), read-only, design-system/scripts/figma/components-snapshot.figma.js",
-  "pagesScanned": ["Accordion", "Autocomplete", "Avatar", "Button", "Badge", "Breadcrumb ", "Bottom Sheet ", "Card", "Checkbox", "Chip ", "Date/Time", "Drawer ", "Dropdown", "File Upload ", "Floating Action Button", "Input Field", "Input OTP", "Menu", "Overlay", "Modal ", "Pagination", "Progress", "Radio Button ", "Rating", "Sidebar", "Sortable ", "Stepper", "Switch", "Tabs", "Table", "Tag", "Toast", "Toggle Group", "Tooltips", "Visualization", "Browser Scroll", "Divider", "Keyboard"],
+  "pagesAddedLater": { "Sidebar V.2": "2026-12-29", "Switch (toggle-group sets)": "2026-12-29" },
+  "pagesScanned": ["Accordion", "Autocomplete", "Avatar", "Button", "Badge", "Breadcrumb ", "Bottom Sheet ", "Card", "Checkbox", "Chip ", "Date/Time", "Drawer ", "Dropdown", "File Upload ", "Floating Action Button", "Input Field", "Input OTP", "Menu", "Overlay", "Modal ", "Pagination", "Progress", "Radio Button ", "Rating", "Sidebar", "Sidebar V.2", "Sortable ", "Stepper", "Switch", "Tabs", "Table", "Tag", "Toast", "Toggle Group", "Tooltips", "Visualization", "Browser Scroll", "Divider", "Keyboard"],
   "pagesNotScanned": "Style, Icon, Graphic, Blank, Document Template, playground and test pages: not component library pages",
   "components": {
     "3646:28000": {"name":"button","type":"COMPONENT_SET","page":"Button","props":{"startIconVisible#3646:0":["BOOLEAN",true],"endIconVisible#3646:16":["BOOLEAN",true],"startIcon#3760:0":["INSTANCE_SWAP","3646:19818"],"endIcon#3760:61":["INSTANCE_SWAP","3646:19916"],"children#3760:122":["TEXT","Label"],"variant":["VARIANT","default",["elevated","default","outline","ghost"]],"color":["VARIANT","primary",["primary","destructive","secondary"]],"state":["VARIANT","default",["default","hover","pressed","disabled"]],"size":["VARIANT","sm",["default","lg","sm"]]}},
@@ -163,6 +164,13 @@
     "4497:56192": {"name":"G-Board Alphabetic / English","type":"COMPONENT","page":"Keyboard","props":null},
     "4497:56194": {"name":"G-Board Alphabetic / English","type":"COMPONENT","page":"Keyboard","props":null},
     "4497:56196": {"name":"G-Board Numeric","type":"COMPONENT","page":"Keyboard","props":null},
-    "4497:56198": {"name":"G-Board Numeric","type":"COMPONENT","page":"Keyboard","props":null}
+    "4497:56198": {"name":"G-Board Numeric","type":"COMPONENT","page":"Keyboard","props":null},
+    "7436:4361": {"name":"nav-item","type":"COMPONENT_SET","page":"Sidebar V.2","props":{"label#7436:8":["TEXT","Menu"],"count#7436:9":["TEXT","12"],"showCount#7436:10":["BOOLEAN",true],"icon#7436:11":["INSTANCE_SWAP","3646:17368"],"showIcon#7486:0":["BOOLEAN",true],"trailingIcon#7486:3":["INSTANCE_SWAP","3646:20104"],"showTrailingIcon#7486:6":["BOOLEAN",false],"showSwitch#7486:9":["BOOLEAN",false],"showLabel#7493:0":["BOOLEAN",true],"active":["VARIANT","false",["false","true"]],"state":["VARIANT","default",["default","hover","pressed","focusVisible","disabled"]]}},
+    "7474:166": {"name":"sidebar-sub-menu-item","type":"COMPONENT_SET","page":"Sidebar V.2","props":{"active":["VARIANT","false",["false","true"]],"state":["VARIANT","default",["default","hover","pressed","focusVisible","disabled"]]}},
+    "7474:198": {"name":"sidebar-sub-menu","type":"COMPONENT","page":"Sidebar V.2","props":{"item2Visible#7474:0":["BOOLEAN",true],"item3Visible#7474:1":["BOOLEAN",true],"item4Visible#7474:2":["BOOLEAN",false],"item5Visible#7474:3":["BOOLEAN",false]}},
+    "7509:6086": {"name":"credit-card","type":"COMPONENT","page":"Sidebar V.2","props":{}},
+    "7516:544": {"name":"sidebar-v2","type":"COMPONENT_SET","page":"Sidebar V.2","props":{"collapsed":["VARIANT","false",["false","true"]]}},
+    "7441:340": {"name":"toggle-group-pill-item","type":"COMPONENT_SET","page":"Switch","props":{"label#7441:24":["TEXT","Label"],"icon#7441:25":["INSTANCE_SWAP","7438:4455"],"size":["VARIANT","sm",["sm","default","lg"]],"content":["VARIANT","text",["text","icon"]],"selected":["VARIANT","false",["false","true"]],"state":["VARIANT","default",["default","disabled"]]}},
+    "7441:380": {"name":"toggle-group-pill","type":"COMPONENT_SET","page":"Switch","props":{"size":["VARIANT","sm",["sm","default","lg"]],"content":["VARIANT","text",["text","icon"]]}}
   }
 }

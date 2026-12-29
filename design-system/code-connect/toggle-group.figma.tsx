@@ -83,3 +83,34 @@ figma.connect(
     ),
   },
 );
+
+// Page "Switch": toggle-group-pill and toggle-group-pill-item (variant="pill")
+figma.connect(
+  ToggleGroup,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7441-380",
+  {
+    props: {
+      size: figma.enum("size", { "sm": "sm", "default": "default", "lg": "lg" }),
+      items: figma.children(["item1", "item2"]),
+    },
+    example: ({ size, items }) => (
+      <ToggleGroup variant="pill" size={size} defaultValue={["a"]}>
+        {items}
+      </ToggleGroup>
+    ),
+  },
+);
+
+figma.connect(
+  ToggleGroupItem,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7441-340",
+  {
+    props: {
+      disabled: figma.enum("state", { "disabled": true }),
+      content: figma.enum("content", { "text": figma.string("label"), "icon": figma.instance("icon") }),
+    },
+    example: ({ disabled, content }) => (
+      <ToggleGroupItem value="a" disabled={disabled}>{content}</ToggleGroupItem>
+    ),
+  },
+);
