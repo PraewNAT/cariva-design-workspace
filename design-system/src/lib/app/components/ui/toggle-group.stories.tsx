@@ -334,3 +334,57 @@ export const JoinedStatesAndIcon: Story = {
     await expect(icon.getBoundingClientRect().width).toBe(24);
   },
 };
+
+/** Figma `toggle-group-pill` on the Switch page: a capsule rail in 3 sizes, text or icon, one always selected. */
+export const Pill: Story = {
+  render: () => (
+    <div className="grid gap-4">
+      {(["sm", "default", "lg"] as const).map((size) => (
+        <div key={size} className="flex items-center gap-6">
+          <ToggleGroup variant="pill" size={size} defaultValue={["th"]} aria-label={`ภาษา ${size}`} data-case={`text|${size}`}>
+            <ToggleGroupItem value="th">ไทย</ToggleGroupItem>
+            <ToggleGroupItem value="en">EN</ToggleGroupItem>
+          </ToggleGroup>
+          <ToggleGroup variant="pill" size={size} defaultValue={["a"]} aria-label={`ไอคอน ${size}`} data-case={`icon|${size}`}>
+            <ToggleGroupItem value="a" aria-label="เพิ่ม"><AddRounded /></ToggleGroupItem>
+            <ToggleGroupItem value="b" aria-label="เพิ่มอีก"><AddRounded /></ToggleGroupItem>
+          </ToggleGroup>
+          <ToggleGroup variant="pill" size={size} disabled defaultValue={["th"]} aria-label={`ปิดใช้งาน ${size}`} data-case={`disabled|${size}`}>
+            <ToggleGroupItem value="th">ไทย</ToggleGroupItem>
+            <ToggleGroupItem value="en">EN</ToggleGroupItem>
+          </ToggleGroup>
+        </div>
+      ))}
+    </div>
+  ),
+  play: async ({ canvasElement, userEvent }) => {
+    const q = (c: string) => canvasElement.querySelector<HTMLElement>(`[data-case="${c}"]`)!;
+    const cells = (c: string) =>
+      Array.from(q(c).querySelectorAll<HTMLElement>('[data-slot="toggle-group-item"]'));
+    const spec = {
+      sm: { rail: 32, cell: 24, px: "8px", icon: 16, iconRail: 72, fs: "12px" },
+      default: { rail: 40, cell: 32, px: "12px", icon: 18, iconRail: 92, fs: "12px" },
+      lg: { rail: 48, cell: 40, px: "16px", icon: 20, iconRail: 112, fs: "14px" },
+    } as const;
+    for (const size of ["sm", "default", "lg"] as const) {
+      const [on, off] = cells(`text|${size}`);
+      const cs = getComputedStyle(on);
+      await expect(q(`text|${size}`).offsetHeight).toBe(spec[size].rail);
+      await expect([on.offsetHeight, cs.paddingLeft, cs.fontSize, cs.fontWeight]).toEqual([
+        spec[size].cell, spec[size].px, spec[size].fs, "500",
+      ]);
+      await expect(getComputedStyle(off).color).toBe(tok("content-secondary"));
+      await expect(q(`icon|${size}`).offsetWidth).toBe(spec[size].iconRail);
+      await expect(cells(`icon|${size}`)[0].querySelector("svg")!.getBoundingClientRect().width).toBe(spec[size].icon);
+      await expect(getComputedStyle(cells(`disabled|${size}`)[0]).opacity).toBe("0.5");
+    }
+    await expect(rgb(q("text|sm"))).toBe(tok("bg-subtle"));
+    const [th, en] = cells("text|sm");
+    await userEvent.click(en);
+    await expect(en).toHaveAttribute("aria-pressed", "true");
+    await expect(th).toHaveAttribute("aria-pressed", "false");
+    // Pressing the selected one again keeps it selected.
+    await userEvent.click(en);
+    await expect(en).toHaveAttribute("aria-pressed", "true");
+  },
+};

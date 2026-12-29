@@ -1,0 +1,47 @@
+# Sidebar V.2 — Figma specification
+
+Read from Figma on 29 December 2026: [Sidebar V.2](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=7434-4289) (Cariva Core Design System file). V.2 is separate from [V.1](SIDEBAR-FIGMA.md), which existing screens still use. No screen has been migrated yet.
+
+## Figma name ↔ Code
+
+| Figma | Node | Code |
+|---|---|---|
+| `sidebar-v2` | 7516:544 | `AppSidebarV2` (`app/app-sidebar-v2.tsx`: `logo`, `logoMark`, `sections`, `preferences`, `card`, `action`, `account`) inside `SidebarV2Provider` |
+| `collapsed` | — | the provider's `open` / `defaultOpen` |
+| `nav-item` | 7436:4361 | `SidebarMenuItem` + `SidebarV2MenuButton` (`isActive`, `disabled`), with `SidebarV2MenuCount` for `count` |
+| `nav-item` with `showSwitch` | 7436:4361 | `SidebarV2MenuSwitch` (`checked`, `defaultChecked`, `onCheckedChange`, `disabled`); in `AppSidebarV2` an item with `switch` |
+| `language-toggle`, `theme-toggle` (`toggle-group-pill`) | 7441:380 | `ToggleGroup variant="pill" size="sm"` |
+| `sidebar-sub-menu` | 7474:198 | `SidebarV2MenuSub` |
+| `sidebar-sub-menu-item` | 7474:166 | `SidebarV2MenuSubItem` + `SidebarV2MenuSubButton` (`isActive`, `aria-disabled`) |
+| `state` hover, pressed, focusVisible | — | CSS |
+
+Open/collapse, the Cmd/Ctrl+B shortcut, the mobile sheet and tooltips come from V.1's `ui/sidebar.tsx`. Only the look is separate, so those fixes are made once.
+
+## Spec
+
+| Part | Value |
+|---|---|
+| Sidebar | width 280, collapsed 64; fill `on-surface/subtle`; padding 16 (16/12 collapsed); gap 12 |
+| Row | height 36, radius 8, padding 8, gap 8, icon 20, label 14/20 Medium, `content/secondary` |
+| Hover / pressed | `on-surface/action/hover` / `on-surface/action/pressed` |
+| Active | `on-surface/action/selected`; label and leading icon `brand/primary/content/default`; count and trailing icon stay `content/secondary` |
+| Focus | 2px ring inside the row, `border/system` |
+| Disabled | `content/disabled`, no fill |
+| Sub-menu | indent 16, 2px rail per row in `border/default`, active row `brand/primary/on-surface/default`, no gap between rows |
+
+## Differences from Figma
+
+| Topic | Code | Reason |
+|---|---|---|
+| Expanding a collapsed sidebar | the logo mark is the button | Figma has no control for it |
+| Expandable row while collapsed | opens the sidebar and the sub-menu | Figma does not define it |
+| Account detail text | 12px | Figma uses 10px; the DS minimum is 12px |
+| Count font | UI font with tabular figures | Figma uses IBM Plex Mono, which the code does not load |
+| Row with a switch | a label around the switch, never a link or button | a control inside a button is not valid, so the row cannot also navigate |
+| Code Connect for `showSwitch` | Dev Mode shows `SidebarV2MenuButton` | a boolean property cannot select another component; use `SidebarV2MenuSwitch` |
+| Row with a switch, collapsed | the icon toggles and turns brand while on | Figma does not define it and there is no room for the track |
+| Logo | text in the story | the repo has no Cariva logo file; pass the real one through `logo` / `logoMark` |
+
+## Checks
+
+Stories `Default`, `Collapsed`, `CollapseAndExpand`, `MenuSwitch`, `MenuStates` and `Mobile` measure sizes, colours, disabled and focus. Pressed is set per Figma but not measured.

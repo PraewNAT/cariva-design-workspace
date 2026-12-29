@@ -11,12 +11,14 @@ Read from Figma on 26 November 2026: [Switch](https://www.figma.com/design/Xgxpr
 
 The `type=description` option of `crv-switch` was removed from the variant name (Figma has only one value). The text in the Figma doc frame had its prop names renamed accordingly (original text backed up in `docText_2026-11-26`), and it now states that the `outlined` style mentioned in the old docs does not yet exist in Figma
 
+The page also holds the capsule `toggle-group-pill` (7441:380) and `toggle-group-pill-item` (7441:340); they are documented in [Toggle Group](TOGGLE-GROUP-FIGMA.md).
+
 ## Spec
 
 - size default: track 44×24, thumb 20 · sm: track 36×20, thumb 16 · padding 2, fully rounded corners
-- Track: off `border/default` · on `brand/primary/on-surface/default` · focus (off) `border/system` · disabled: off `on-surface/action/disabled`, on `brand/primary/on-surface/muted`
+- Track: off `border/default` · on `brand/primary/on-surface/default` · focus: 2px `border/system` ring 2px outside the track, on and off · disabled: same colours at 50% opacity (focus and disabled re-read 29 December 2026)
 - white thumb (`on-surface/default`) with a shadow
-- `switch-field`: gap 16, label 14/20 Medium `content/primary`, description 12/16 `content/secondary`, gap 8 · error label `status/error/content/default` (the switch does not change color) · disabled label and description `content/disabled`
+- `switch-field`: gap 16, label 14/20 Medium `content/primary`, description 12/16 `content/secondary`, gap 8 · error label `status/error/content/default` (the switch does not change color) · disabled: the whole field at 50% opacity, text colours unchanged
 
 ## Figma name ↔ Code
 
@@ -33,10 +35,11 @@ The `type=description` option of `crv-switch` was removed from the variant name 
 | Topic | Status |
 |---|---|
 | Track 44×24 / 36×20, thumb 20, thumb position when on | matches (measured in story `FigmaSwitch`) |
-| On track color `#1789FA`, off `#E2E8F0`, disabled `#F1F5F9`, white thumb | matches (measured) |
-| error label color `#DC2626`, disabled label `#94A3B8`, gap 16 | matches (measured) |
-| Track color on focus, on track when disabled (`muted`), thumb shadow, 36×20 thumb 16 | set per Figma, **Not measured** |
+| On track color `#1789FA`, off `#E2E8F0`, disabled 50% opacity, white thumb | matches (measured) |
+| error label color `#DC2626`, disabled field 50% opacity, gap 16 | matches (measured) |
+| Focus ring 2px, offset 2, on and off | matches (measured) |
+| Thumb shadow, 36×20 thumb 16 | set per Figma, **Not measured** |
 
-**Impact:** the `Switch` used everywhere gets larger (previously 32×18.4 and 24×14); colors change from shadcn tokens to DS tokens; disabled uses a dedicated color instead of reduced opacity, and focus changes the track color instead of a 3px ring (per Figma, like Checkbox, which may fall below the contrast threshold for a focus indicator)
+**Impact:** the `Switch` used everywhere gets larger (previously 32×18.4 and 24×14); colors change from shadcn tokens to DS tokens; since 29 December 2026 disabled is 50% opacity and focus is a ring around the track, per the updated Figma. In a Sidebar V.2 row the row draws the ring instead
 
 **Not yet checked:** the `outlined` style (not in Figma), alignment of the label and switch when the description spans multiple lines

@@ -1,5 +1,7 @@
 # Sidebar — Figma specification
 
+> **V.1.** New work uses [Sidebar V.2](SIDEBAR-V2-FIGMA.md) (decided 29 December 2026). Existing screens stay on V.1 until each one is migrated; the DS manager then removes V.1.
+
 Read from Figma on 26 November 2026: [Sidebar](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=4716-62177) (Cariva Core Design System file). The user confirmed the names as proposed by Claude, including changing the width to 240. The `Documentation Card` doc frame (node `7223:102132`) was created on this page. The page also has a full-page screen example and the designer's "ปัญหา" (Issues) note, which were not touched.
 
 ## Sets in Figma (renamed; original names backed up in plugin data `oldName_2026-11-26`)

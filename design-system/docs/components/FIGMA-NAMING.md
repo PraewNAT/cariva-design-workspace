@@ -67,6 +67,10 @@ The ⚠ mark = a structural decision (merge the set or keep it separate) is need
 | crv-sidebar-menu ✅ | 4735:102038 | `sidebar-menu-item` | `SidebarMenuButton` + `SidebarMenuSub`; `type` → `expandable` |
 | crv-sidebar-rail ✅ | 5472:34956 | `sidebar-rail` | `SidebarIconRail` (`app/sidebar-rail.tsx`) |
 | crv-sidebar-rail-item ✅ | 5472:34937 | `sidebar-rail-item` | `SidebarIconRailItem`; `stage` → `state` |
+| `sidebar-v2` | 7516:544 | `sidebar-v2` | `AppSidebarV2` (`app/app-sidebar-v2.tsx`); `collapsed` → provider `open` |
+| `nav-item` | 7436:4361 | `nav-item` | `SidebarV2MenuButton` + `SidebarV2MenuCount` (`ui/sidebar-v2.tsx`) |
+| `sidebar-sub-menu-item` | 7474:166 | `sidebar-sub-menu-item` | `SidebarV2MenuSubItem` + `SidebarV2MenuSubButton` |
+| `sidebar-sub-menu` | 7474:198 | `sidebar-sub-menu` | `SidebarV2MenuSub` |
 | crv-sortable ✅ | 7204:64000 | `sortable` | `Sortable` (`ui/sortable.tsx`, dnd-kit) |
 | crv-sortable-item ✅ | 7204:63939 | `sortable-item` | `SortableItem` |
 | crv-sortable-handle ✅ | 7204:63932 | `sortable-handle` | `SortableHandle` |
@@ -255,6 +259,8 @@ Credit follow-up: `7089:1151` compact + `7094:365` remaining/used map to `src/li
 | crv-toast-standard ✅ | 6413:55828 | `toast` | `Toast` / `ToastCard` (`ui/toast.tsx`) severity × variant |
 | crv-toggle-group-new ✅ | 7204:64515 | `toggle-group` | `ToggleGroup` (`appearance` = `variant`) |
 | crv-segment-item ✅ | 7204:64425 | `toggle-group-item` | `ToggleGroupItem` / `Toggle` |
+| toggle-group (Switch page) ✅ | 7441:380 | `toggle-group-pill` | `ToggleGroup variant="pill"` |
+| toggle-group-item (Switch page) ✅ | 7441:340 | `toggle-group-pill-item` | `ToggleGroupItem` inside a pill group |
 | crv-language-switcher ✅ | 7204:64498 | `language-switcher` | `LanguageSwitcher` (`app/language-switcher.tsx`) |
 | crv-toggle-button ✅ | 6938:236 | `toggle-button` | `ToggleGroupItem` in `ToggleGroup variant="joined"` |
 | crv-toggle-group ✅ | 6939:31550 | `toggle-button-group` | `ToggleGroup variant="joined"` (`size` xs / sm / default / lg) |

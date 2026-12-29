@@ -4,8 +4,8 @@ import { cn } from "cn";
 /**
  * Figma `switch` (docs/components/SWITCH-FIGMA.md): size default = track 44×24 with a 20px thumb,
  * sm = 36×20 with a 16px thumb (padding 2). Track: off `border/default`, on
- * `brand/primary/on-surface/default`; keyboard focus turns the off track `border/system`;
- * disabled off `on-surface/action/disabled`, on `brand/primary/on-surface/muted` (no opacity).
+ * `brand/primary/on-surface/default`; keyboard focus draws a 2px `border/system` ring 2px outside the
+ * track, on or off; disabled keeps the track colours at 50% opacity.
  * Figma's `error` only recolors the label, so it is `aria-invalid` and handled by `SwitchField`.
  */
 function Switch({
@@ -20,7 +20,7 @@ function Switch({
       data-slot="switch"
       data-size={size}
       className={cn(
-        "peer group/switch relative inline-flex shrink-0 items-center rounded-full border-0 p-0.5 transition-colors outline-none data-[size=default]:h-6 data-[size=default]:w-11 data-[size=sm]:h-5 data-[size=sm]:w-9 data-checked:bg-[var(--cds-brand-primary-on-surface-default)] data-unchecked:bg-[var(--cds-border-default)] focus-visible:data-unchecked:bg-[var(--cds-border-system)] data-disabled:cursor-not-allowed data-disabled:data-unchecked:bg-[var(--cds-on-surface-action-disabled)] data-disabled:data-checked:bg-[var(--cds-brand-primary-on-surface-muted)]",
+        "peer group/switch relative inline-flex shrink-0 items-center rounded-full border-0 p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--cds-border-system)] data-[size=default]:h-6 data-[size=default]:w-11 data-[size=sm]:h-5 data-[size=sm]:w-9 data-checked:bg-[var(--cds-brand-primary-on-surface-default)] data-unchecked:bg-[var(--cds-border-default)] data-disabled:cursor-not-allowed data-disabled:opacity-50",
         className
       )}
       {...props}

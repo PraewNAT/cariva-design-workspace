@@ -4,7 +4,8 @@ import * as React from "react";
 
 /**
  * Figma `switch-field` (docs/components/SWITCH-FIGMA.md): Switch + label 14/20 Medium + description
- * 12/16, gap 16. `error` only recolors the label (`status/error/content/default`).
+ * 12/16, gap 16. `error` only recolors the label (`status/error/content/default`). Disabled fades the
+ * whole field to 50%, so the switch inside does not fade a second time.
  */
 type SwitchFieldProps = Omit<
   React.ComponentProps<typeof Switch>,
@@ -36,6 +37,7 @@ function SwitchField({
       className={cn(
         "flex items-start gap-4",
         labelPlacement === "start" && "flex-row-reverse justify-end",
+        disabled && "opacity-50",
         className
       )}
     >
@@ -43,6 +45,7 @@ function SwitchField({
         id={sid}
         disabled={disabled}
         aria-invalid={error || undefined}
+        className="data-disabled:opacity-100"
         {...props}
       />
       <div className="flex min-w-0 flex-1 flex-col gap-2">
@@ -50,9 +53,7 @@ function SwitchField({
           htmlFor={sid}
           className={cn(
             "text-sm leading-5 font-medium",
-            disabled
-              ? "text-[var(--cds-content-disabled)]"
-              : error
+            error && !disabled
               ? "text-[var(--cds-status-error-content-default)]"
               : "text-[var(--cds-content-primary)]"
           )}
@@ -60,14 +61,7 @@ function SwitchField({
           {label}
         </label>
         {description ? (
-          <p
-            className={cn(
-              "text-xs leading-4",
-              disabled
-                ? "text-[var(--cds-content-disabled)]"
-                : "text-[var(--cds-content-secondary)]"
-            )}
-          >
+          <p className="text-xs leading-4 text-[var(--cds-content-secondary)]">
             {description}
           </p>
         ) : null}
