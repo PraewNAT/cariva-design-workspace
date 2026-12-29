@@ -24,6 +24,8 @@ import {
   SidebarV2MenuSwitch,
   SidebarV2Separator,
 } from "@/lib/app/components/ui/sidebar-v2";
+import carivaMark from "./assets/brand/cariva-mark.svg";
+import carivaWordmark from "./assets/brand/cariva-wordmark.svg";
 
 /**
  * Figma `sidebar-v2` assembled (docs/components/SIDEBAR-V2-FIGMA.md): logo and collapse button, menu
@@ -122,8 +124,8 @@ function ExpandableItem({
 }
 
 function AppSidebarV2({
-  logo,
-  logoMark,
+  logoMark = <img src={carivaMark} alt="Cariva" className="size-7" />,
+  logoText = <img src={carivaWordmark} alt="" className="h-7 w-auto max-w-none" />,
   sections,
   preferences,
   card,
@@ -132,10 +134,10 @@ function AppSidebarV2({
   collapsible = "icon",
   ...props
 }: Omit<React.ComponentProps<typeof SidebarV2>, "children"> & {
-  /** Full logo, shown while expanded. */
-  logo: React.ReactNode;
-  /** Square mark, shown while collapsed. */
-  logoMark: React.ReactNode;
+  /** Symbol that stays in place in both states, 28px. The Cariva one by default. */
+  logoMark?: React.ReactNode;
+  /** Name beside the symbol. It fades out while collapsed. */
+  logoText?: React.ReactNode;
   sections: AppSidebarV2Section[];
   /** Language and theme switches. Hidden while collapsed. */
   preferences?: React.ReactNode;
@@ -157,23 +159,23 @@ function AppSidebarV2({
   return (
     <SidebarV2 collapsible={collapsible} {...props}>
       <SidebarHeader className="relative min-h-8 flex-row items-center justify-between p-0 transition-[min-height] duration-200 ease-linear group-data-[collapsible=icon]:min-h-9">
-        <div className={cn("shrink-0 whitespace-nowrap", fadeClassName)}>
-          {logo}
+        {/* One symbol for both states: it only moves with the panel's padding, like the menu icons. */}
+        <div className="flex shrink-0 items-center gap-2 whitespace-nowrap transition-[margin] duration-200 ease-linear group-data-[collapsible=icon]:ml-1.5">
+          {logoMark}
+          <div className={fadeClassName}>{logoText}</div>
         </div>
         {collapsible === "none" ? null : (
           <SidebarTrigger className={cn("ml-auto", fadeClassName)} />
         )}
         {collapsible === "icon" && !isMobile ? (
-          // Both logos stay mounted so one can fade into the other.
+          // Lies over the symbol, which stays where it is.
           <button
             type="button"
             aria-label="Expand sidebar"
             aria-expanded={false}
             onClick={toggleSidebar}
-            className="invisible absolute top-0 left-0.5 flex size-9 items-center justify-center rounded-sm opacity-0 ring-[var(--cds-border-system)] outline-hidden transition-[opacity,visibility] duration-200 ease-linear ring-inset group-data-[collapsible=icon]:visible group-data-[collapsible=icon]:opacity-100 focus-visible:ring-2"
-          >
-            {logoMark}
-          </button>
+            className="invisible absolute top-0 left-0.5 size-9 rounded-sm ring-[var(--cds-border-system)] outline-hidden ring-inset group-data-[collapsible=icon]:visible focus-visible:ring-2"
+          />
         ) : null}
       </SidebarHeader>
       <SidebarContent className="w-full gap-3">

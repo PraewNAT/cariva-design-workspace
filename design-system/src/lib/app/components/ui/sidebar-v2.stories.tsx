@@ -79,7 +79,7 @@ const meta = {
           "Sidebar รุ่นใหม่ตาม Figma หน้า Sidebar V.2 ใช้ระบบเปิด/ย่อ คีย์ลัด Cmd/Ctrl+B และ mobile ร่วมกับ Sidebar เดิม งานใหม่ให้ใช้ตัวนี้ ส่วนหน้าจอเดิมยังใช้ V.1 จนกว่าจะย้ายทีละหน้า",
       },
       source: {
-        code: '<SidebarV2Provider><AppSidebarV2 logo={<Logo />} logoMark={<LogoMark />} sections={[{ label: "งานประจำวัน", items: [{ label: "ภาพรวม", icon: <GridViewRounded />, href: "/", active: true }] }]} /></SidebarV2Provider>',
+        code: '<SidebarV2Provider><AppSidebarV2 sections={[{ label: "งานประจำวัน", items: [{ label: "ภาพรวม", icon: <GridViewRounded />, href: "/", active: true }] }]} /></SidebarV2Provider>',
         language: "tsx",
       },
     },
@@ -225,8 +225,6 @@ function Example({
       <AppSidebarV2
         className="h-full"
         collapsible={collapsible}
-        logo={<span className="text-lg font-semibold">Cariva</span>}
-        logoMark={<span className="text-lg font-semibold">C</span>}
         sections={items}
         preferences={
           <>
@@ -358,6 +356,8 @@ export const SmoothCollapse: Story = {
     const container = get(canvasElement, "sidebar-container");
     const icons = Array.from(canvasElement.querySelectorAll('[data-slot="sidebar-v2-menu"] > li > * > svg:first-child, [data-sidebar="menu"] > li > * > svg:first-child'));
     expect(icons.length).toBe(6);
+    // The logo symbol is one element that keeps its place too.
+    icons.push(canvas.getByRole("img", { name: "Cariva" }));
     const left = () => icons.map((icon) => icon.getBoundingClientRect().left - container.getBoundingClientRect().left);
     const start = left();
     for (const target of [64, 280]) {

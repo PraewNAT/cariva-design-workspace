@@ -24,8 +24,6 @@ figma.connect(
     example: ({ defaultOpen }) => (
       <SidebarV2Provider defaultOpen={defaultOpen}>
         <AppSidebarV2
-          logo={<span>Logo</span>}
-          logoMark={<span>L</span>}
           sections={[
             {
               label: "Header 01",

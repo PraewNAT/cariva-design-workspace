@@ -6,7 +6,7 @@ Read from Figma on 29 December 2026: [Sidebar V.2](https://www.figma.com/design/
 
 | Figma | Node | Code |
 |---|---|---|
-| `sidebar-v2` | 7516:544 | `AppSidebarV2` (`app/app-sidebar-v2.tsx`: `logo`, `logoMark`, `sections`, `preferences`, `card`, `action`, `account`) inside `SidebarV2Provider` |
+| `sidebar-v2` | 7516:544 | `AppSidebarV2` (`app/app-sidebar-v2.tsx`: `logoMark`, `logoText`, `sections`, `preferences`, `card`, `action`, `account`) inside `SidebarV2Provider` |
 | `collapsed` | — | the provider's `open` / `defaultOpen` |
 | `nav-item` | 7436:4361 | `SidebarMenuItem` + `SidebarV2MenuButton` (`isActive`, `disabled`), with `SidebarV2MenuCount` for `count` |
 | `nav-item` with `showSwitch` | 7436:4361 | `SidebarV2MenuSwitch` (`checked`, `defaultChecked`, `onCheckedChange`, `disabled`); in `AppSidebarV2` an item with `switch` |
@@ -45,7 +45,7 @@ Open/collapse, the Cmd/Ctrl+B shortcut, the mobile sheet and tooltips come from 
 | Row with a switch | a label around the switch, never a link or button | a control inside a button is not valid, so the row cannot also navigate |
 | Code Connect for `showSwitch` | Dev Mode shows `SidebarV2MenuButton` | a boolean property cannot select another component; use `SidebarV2MenuSwitch` |
 | Row with a switch, collapsed | the icon toggles and turns brand while on | Figma does not define it and there is no room for the track |
-| Logo | text in the story | the repo has no Cariva logo file; pass the real one through `logo` / `logoMark` |
+| Logo | the Cariva logo by default (`app/assets/brand/`, exported from this Figma component) | a Product can pass its own through `logoMark` / `logoText`; the symbol stays in place while collapsing and only the name fades |
 
 ## Checks
 
