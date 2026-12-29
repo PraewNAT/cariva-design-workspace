@@ -54,8 +54,9 @@ figma.connect(
       label: figma.string("label"),
       icon: figma.boolean("showIcon", { true: figma.instance("icon"), false: undefined }),
       trailingIcon: figma.boolean("showTrailingIcon", { true: figma.instance("trailingIcon"), false: undefined }),
+      // A fixed number (the Figma default): JSX inside figma.boolean is kept as text, so a figma.string in it would show up as code.
       count: figma.boolean("showCount", {
-        true: <SidebarV2MenuCount>{figma.string("count")}</SidebarV2MenuCount>,
+        true: <SidebarV2MenuCount>12</SidebarV2MenuCount>,
         false: undefined,
       }),
     },
