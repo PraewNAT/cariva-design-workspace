@@ -1,0 +1,14 @@
+<svg width="24" height="24" viewBox="0 -2 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#coin-glow)">
+<path d="M12 18C16.4183 18 20 14.4183 20 10C20 5.58172 16.4183 2 12 2C7.58172 2 4 5.58172 4 10C4 14.4183 7.58172 18 12 18Z" fill="url(#coin-edge)"/>
+<path d="M12 16C15.3137 16 18 13.3137 18 10C18 6.68629 15.3137 4 12 4C8.68629 4 6 6.68629 6 10C6 13.3137 8.68629 16 12 16Z" fill="url(#coin-face)"/>
+<path d="M12 6.40002L13.0333 8.21336L15.12 8.20002L14.0667 10L15.12 11.8L13.0333 11.7867L12 13.6L10.9667 11.7867L8.88 11.8L9.93334 10L8.88 8.20002L10.9667 8.21336L12 6.40002Z" fill="#F5A524"/>
+</g>
+<defs>
+<filter id="coin-glow" x="0" y="-2" width="24" height="24" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#D97706" flood-opacity="0.36"/>
+</filter>
+<linearGradient id="coin-edge" x1="4" y1="2" x2="4" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="#FFC94D"/><stop offset="1" stop-color="#F98A3D"/></linearGradient>
+<linearGradient id="coin-face" x1="6" y1="4" x2="6" y2="16" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF4D6"/><stop offset="1" stop-color="#FDBA74"/></linearGradient>
+</defs>
+</svg>

@@ -95,4 +95,5 @@ Read from Figma: [toggle-group-pill](https://www.figma.com/design/XgxprkSY5mGbzI
 - Selected: `brand/primary/on-surface/default`, text `brand/primary/content/on-fill`, `shadow/sm`; disabled: 50% opacity
 - Code: `ToggleGroup variant="pill"` (`size`) with `ToggleGroupItem`. One item always stays selected unless `multiple` is set
 - Figma has no hover, pressed or focus state. Code keeps the shared 2px `border/system` focus ring and adds no hover or pressed look
+- Motion (user confirmed 29 December 2026; Figma does not define it): one blue fill slides to the selected item and takes its width, with the same 150ms timing as the Switch thumb. It does not slide on load or resize, or when the system asks for reduced motion. With `multiple` each item keeps its own fill. Checked in the story `PillSlide`
 - Measured in the story `Pill`: heights, padding, text, icon, selection and disabled

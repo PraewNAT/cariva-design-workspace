@@ -1,6 +1,7 @@
 import figma from "@figma/code-connect";
 import { GridViewRounded } from "../src/lib/app/components/app/icons";
 import { AppSidebarV2 } from "../src/lib/app/components/app/app-sidebar-v2";
+import { SidebarV2CreditCard } from "../src/lib/app/components/app/sidebar-v2-credit-card";
 import {
   SidebarV2MenuButton,
   SidebarV2MenuCount,
@@ -23,8 +24,6 @@ figma.connect(
     example: ({ defaultOpen }) => (
       <SidebarV2Provider defaultOpen={defaultOpen}>
         <AppSidebarV2
-          logo={<span>Logo</span>}
-          logoMark={<span>L</span>}
           sections={[
             {
               label: "Header 01",
@@ -35,6 +34,21 @@ figma.connect(
           ]}
         />
       </SidebarV2Provider>
+    ),
+  },
+);
+
+// Figma `credit-card` has no properties, so the numbers are fixed.
+figma.connect(
+  SidebarV2CreditCard,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7509-6086",
+  {
+    example: () => (
+      <SidebarV2CreditCard
+        balance={6500}
+        total={10000}
+        setting={{ label: "แนะนำ ICD อัตโนมัติ", defaultChecked: true }}
+      />
     ),
   },
 );

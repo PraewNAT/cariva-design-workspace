@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { expect } from "storybook/test";
+import { expect, waitFor } from "storybook/test";
 import { AddRounded } from "../app/icons";
 import { LanguageSwitcher } from "../app/language-switcher";
 import { SegmentedControl, ToggleGroup, ToggleGroupItem } from "./toggle-group";
@@ -386,5 +386,61 @@ export const Pill: Story = {
     // Pressing the selected one again keeps it selected.
     await userEvent.click(en);
     await expect(en).toHaveAttribute("aria-pressed", "true");
+  },
+};
+
+/** The pill's fill is one shape that slides to the selected item and takes its width. */
+export const PillSlide: Story = {
+  render: () => (
+    <div className="flex items-center gap-6">
+      <ToggleGroup variant="pill" defaultValue={["th"]} aria-label="ภาษา" data-case="slide">
+        <ToggleGroupItem value="th">ไทย</ToggleGroupItem>
+        <ToggleGroupItem value="en">English</ToggleGroupItem>
+        <ToggleGroupItem value="ja">日本語</ToggleGroupItem>
+      </ToggleGroup>
+      <ToggleGroup variant="pill" orientation="vertical" defaultValue={["a"]} aria-label="แนวตั้ง" data-case="vertical">
+        <ToggleGroupItem value="a">บน</ToggleGroupItem>
+        <ToggleGroupItem value="b">ล่าง</ToggleGroupItem>
+      </ToggleGroup>
+      <ToggleGroup variant="pill" multiple defaultValue={["a", "b"]} aria-label="เลือกได้หลายค่า" data-case="multiple">
+        <ToggleGroupItem value="a">หนึ่ง</ToggleGroupItem>
+        <ToggleGroupItem value="b">สอง</ToggleGroupItem>
+      </ToggleGroup>
+    </div>
+  ),
+  play: async ({ canvasElement, userEvent }) => {
+    const group = (c: string) => canvasElement.querySelector<HTMLElement>(`[data-case="${c}"]`)!;
+    const cells = (c: string) =>
+      Array.from(group(c).querySelectorAll<HTMLElement>('[data-slot="toggle-group-item"]'));
+    const fillOf = (c: string) => group(c).querySelector<HTMLElement>('[data-slot="toggle-group-indicator"]');
+    const covers = (c: string, item: HTMLElement) => {
+      const a = fillOf(c)!.getBoundingClientRect();
+      const b = item.getBoundingClientRect();
+      return [a.left - b.left, a.top - b.top, a.width - b.width, a.height - b.height].every((d) => Math.abs(d) <= 1);
+    };
+    const fill = fillOf("slide")!;
+    const [th, en, ja] = cells("slide");
+    // On load it is already in place, without sliding.
+    await expect(covers("slide", th)).toBe(true);
+    await expect(fill.style.transitionDuration).toBe("0s");
+    await expect(rgb(fill)).toBe(tok("brand-primary-on-surface-default"));
+    await expect(rgb(th)).toBe("rgba(0, 0, 0, 0)");
+    // Only the fill has a shadow: every layer left on the item is fully transparent.
+    await expect(getComputedStyle(th).boxShadow.replaceAll("rgba(0, 0, 0, 0) 0px 0px 0px 0px", "")).toMatch(/^(none|[, ]*)$/);
+    await document.fonts.ready;
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const slides: string[] = [];
+    fill.addEventListener("transitionrun", (e) => slides.push(e.propertyName));
+    for (const item of [ja, en]) {
+      slides.length = 0;
+      await userEvent.click(item);
+      await waitFor(() => expect(covers("slide", item)).toBe(true));
+      if (!reduced) await expect(slides).toContain("transform");
+    }
+    await userEvent.click(cells("vertical")[1]);
+    await waitFor(() => expect(covers("vertical", cells("vertical")[1])).toBe(true));
+    // Several values can be on at once, so each item keeps its own fill.
+    await expect(fillOf("multiple")).toBeNull();
+    for (const item of cells("multiple")) await expect(rgb(item)).toBe(tok("brand-primary-on-surface-default"));
   },
 };
