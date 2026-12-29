@@ -15,7 +15,8 @@
 
 - Sidebar V.2 พับและกางลื่นขึ้น: ไอคอนอยู่กับที่ ส่วนที่ไม่มีที่แสดงค่อยๆ หดและจาง; เมนูย่อยเปิดปิดแบบเดียวกัน; ปิดการเคลื่อนไหวเมื่อเครื่องตั้งให้ลดการเคลื่อนไหว
 - ตอนพับ ถ้าเมนูยาวเกินจอ เลื่อนหาไอคอนล่างสุดได้แล้ว (V.1 ไม่เปลี่ยน)
-- เพิ่ม `SidebarV2CreditCard` ตาม Figma `credit-card` และ `SidebarV2Collapsible`; Code Connect map ของการ์ดตรวจกับ Figma ผ่านแล้ว แต่ยังไม่ publish
+- เพิ่ม `SidebarV2CreditCard` ตาม Figma `credit-card` และ `SidebarV2Collapsible`; publish Code Connect ของการ์ดแล้ว
+- แก้ตัวอย่าง Code Connect ของ `sidebar-v2` แบบพับให้มี `defaultOpen={false}` (เดิมได้ Sidebar แบบกาง)
 - Sidebar V.2 ใช้โลโก้ Cariva จริงจาก Figma เป็นค่าเริ่มต้น; Product ส่งโลโก้ของตัวเองผ่าน `logoMark` / `logoText` ได้ (แทน prop `logo` เดิม)
 - `ToggleGroup variant="pill"`: พื้นฟ้าเลื่อนไปหาปุ่มที่เลือกเหมือน `Switch`
 

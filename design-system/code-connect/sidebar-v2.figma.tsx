@@ -14,15 +14,36 @@ import {
 // Figma page "Sidebar V.2", see docs/components/SIDEBAR-V2-FIGMA.md
 // Figma file: Cariva Core Design System (XgxprkSY5mGbzIIwlmscCt)
 
+// One example per state: Code Connect drops a prop mapped to `false`, so `defaultOpen={false}` is written out.
 figma.connect(
   AppSidebarV2,
   "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7516-544",
   {
-    props: {
-      defaultOpen: figma.enum("collapsed", { true: false, false: true }),
-    },
-    example: ({ defaultOpen }) => (
-      <SidebarV2Provider defaultOpen={defaultOpen}>
+    variant: { "collapsed": "false" },
+    example: () => (
+      <SidebarV2Provider>
+        <AppSidebarV2
+          sections={[
+            {
+              label: "Header 01",
+              items: [
+                { label: "Menu", icon: <GridViewRounded />, href: "/", active: true },
+              ],
+            },
+          ]}
+        />
+      </SidebarV2Provider>
+    ),
+  },
+);
+
+figma.connect(
+  AppSidebarV2,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7516-544",
+  {
+    variant: { "collapsed": "true" },
+    example: () => (
+      <SidebarV2Provider defaultOpen={false}>
         <AppSidebarV2
           sections={[
             {
