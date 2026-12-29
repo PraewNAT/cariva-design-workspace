@@ -11,6 +11,13 @@
 
 ---
 
+### 2026-12-29 — Sidebar V.2, pill toggle group and Switch states
+
+- เพิ่ม Sidebar V.2 (`AppSidebarV2` และชุด `SidebarV2*`) แยกจาก V.1 รวมแถวเมนูที่มี switch (`SidebarV2MenuSwitch`); ยังไม่ย้ายหน้าจอใด และ V.1 ยังใช้ได้เหมือนเดิม
+- เพิ่ม `ToggleGroup variant="pill"` (sm / default / lg) ตาม Figma `toggle-group-pill`
+- เปลี่ยนหน้าตา `Switch` ทุกที่ที่ใช้: focus มีกรอบ 2px ทั้งตอนเปิดและปิด, disabled จาง 50%; `SwitchField` ที่ disabled จางทั้งชุด
+- เพิ่ม Code Connect map 6 รายการ ตรวจกับ Figma ผ่านแล้ว แต่ยังไม่ publish
+
 ### 2026-12-01 — Mock Dashboard prototype (hospital overview)
 
 New mock Product `mock-dashboard` (Core DS) with one prototype: key numbers, hourly patient flow against yesterday, an "act now" list, a waiting queue with department tabs and search, ward occupancy and visit types; loading, period, filtered and empty states; desktop and 320px mobile; Canvas with two flows. All data is invented. Run on port 5178.
