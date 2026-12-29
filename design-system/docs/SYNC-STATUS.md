@@ -4,7 +4,7 @@
 
 - **Figma:** Cariva Core Design System (XgxprkSY5mGbzIIwlmscCt) · snapshot เมื่อ **2026-11-30T09:40:00Z**
 - **Component ใน Figma ที่อ่าน:** 165 · ผูก Code Connect แล้ว **159**
-- **Code Connect:** 177 รายการ (175 ใน Core · 2 ในไฟล์อื่น ยังไม่ได้ snapshot)
+- **Code Connect:** 178 รายการ (176 ใน Core · 2 ในไฟล์อื่น ยังไม่ได้ snapshot)
 - **ผล:** 🔴 0 ใช้ไม่ได้ · 🟠 11 ควรเช็ก · ⚪ 7 ข้อมูล
 
 ## วิธีอ่าน

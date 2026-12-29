@@ -44,6 +44,10 @@ figma.connect(
   SidebarV2MenuButton,
   "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7436-4361",
   {
+    // Listed by hand: the generated import leaves out SidebarV2MenuCount, which a row with a count needs.
+    imports: [
+      "import { SidebarV2MenuButton, SidebarV2MenuCount } from \"@/lib/app/components/ui/sidebar-v2\"",
+    ],
     props: {
       isActive: figma.enum("active", { true: true }),
       disabled: figma.enum("state", { disabled: true }),

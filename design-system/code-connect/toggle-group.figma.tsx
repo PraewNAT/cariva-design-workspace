@@ -1,4 +1,5 @@
 import figma from "@figma/code-connect";
+import { MoonIcon, SunIcon } from "lucide-react";
 import { ToggleGroup, ToggleGroupItem } from "../src/lib/app/components/ui/toggle-group";
 import { LanguageSwitcher } from "../src/lib/app/components/app/language-switcher";
 
@@ -84,18 +85,37 @@ figma.connect(
   },
 );
 
-// Page "Switch": toggle-group-pill and toggle-group-pill-item (variant="pill")
+// Page "Switch": toggle-group-pill and toggle-group-pill-item (variant="pill").
+// Items are written out instead of figma.children: nested items would all repeat the same `value`.
 figma.connect(
   ToggleGroup,
   "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7441-380",
   {
+    variant: { "content": "text" },
     props: {
       size: figma.enum("size", { "sm": "sm", "default": "default", "lg": "lg" }),
-      items: figma.children(["item1", "item2"]),
     },
-    example: ({ size, items }) => (
-      <ToggleGroup variant="pill" size={size} defaultValue={["a"]}>
-        {items}
+    example: ({ size }) => (
+      <ToggleGroup variant="pill" size={size} defaultValue={["th"]} aria-label="ภาษา">
+        <ToggleGroupItem value="th">ไทย</ToggleGroupItem>
+        <ToggleGroupItem value="en">EN</ToggleGroupItem>
+      </ToggleGroup>
+    ),
+  },
+);
+
+figma.connect(
+  ToggleGroup,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7441-380",
+  {
+    variant: { "content": "icon" },
+    props: {
+      size: figma.enum("size", { "sm": "sm", "default": "default", "lg": "lg" }),
+    },
+    example: ({ size }) => (
+      <ToggleGroup variant="pill" size={size} defaultValue={["light"]} aria-label="ธีม">
+        <ToggleGroupItem value="light" aria-label="สว่าง"><SunIcon /></ToggleGroupItem>
+        <ToggleGroupItem value="dark" aria-label="มืด"><MoonIcon /></ToggleGroupItem>
       </ToggleGroup>
     ),
   },
@@ -107,10 +127,12 @@ figma.connect(
   {
     props: {
       disabled: figma.enum("state", { "disabled": true }),
+      // An icon alone has no name for screen readers, so the example asks for one.
+      ariaLabel: figma.enum("content", { "icon": "ชื่อปุ่ม" }),
       content: figma.enum("content", { "text": figma.string("label"), "icon": figma.instance("icon") }),
     },
-    example: ({ disabled, content }) => (
-      <ToggleGroupItem value="a" disabled={disabled}>{content}</ToggleGroupItem>
+    example: ({ disabled, ariaLabel, content }) => (
+      <ToggleGroupItem value="th" aria-label={ariaLabel} disabled={disabled}>{content}</ToggleGroupItem>
     ),
   },
 );
