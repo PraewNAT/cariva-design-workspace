@@ -13,6 +13,7 @@ import {
 } from "@/lib/app/components/ui/sidebar";
 import {
   SidebarV2,
+  SidebarV2Collapsible,
   SidebarV2GroupLabel,
   SidebarV2Menu,
   SidebarV2MenuButton,
@@ -60,6 +61,10 @@ export type AppSidebarV2Section = {
   items: AppSidebarV2Item[];
 };
 
+/** Fades out, and leaves the tab order, while the sidebar is collapsed. */
+const fadeClassName =
+  "transition-[opacity,visibility] duration-200 ease-linear group-data-[collapsible=icon]:invisible group-data-[collapsible=icon]:opacity-0";
+
 function ExpandableItem({
   item,
   collapsed,
@@ -79,7 +84,7 @@ function ExpandableItem({
         disabled={item.disabled}
         tooltip={item.label}
         aria-expanded={open && !collapsed}
-        aria-controls={open ? subId : undefined}
+        aria-controls={subId}
         onClick={() => {
           // Collapsed rows have no room for sub items: open the sidebar first.
           if (collapsed) {
@@ -93,27 +98,25 @@ function ExpandableItem({
         {item.icon}
         <span>{item.label}</span>
         <ChevronDownRounded
-          className={cn("transition-transform", open && "rotate-180")}
+          className={cn("transition-transform duration-200 ease-linear", open && "rotate-180")}
         />
       </SidebarV2MenuButton>
-      {open ? (
-        <SidebarV2MenuSub id={subId}>
-          {item.children?.map((child) => (
-            <SidebarV2MenuSubItem key={child.label}>
-              <SidebarV2MenuSubButton
-                isActive={child.active}
-                href={child.href ?? "#"}
-                aria-current={child.active ? "page" : undefined}
-              >
-                <span>{child.label}</span>
-                {child.count != null ? (
-                  <SidebarV2MenuCount>{child.count}</SidebarV2MenuCount>
-                ) : null}
-              </SidebarV2MenuSubButton>
-            </SidebarV2MenuSubItem>
-          ))}
-        </SidebarV2MenuSub>
-      ) : null}
+      <SidebarV2MenuSub id={subId} open={open}>
+        {item.children?.map((child) => (
+          <SidebarV2MenuSubItem key={child.label}>
+            <SidebarV2MenuSubButton
+              isActive={child.active}
+              href={child.href ?? "#"}
+              aria-current={child.active ? "page" : undefined}
+            >
+              <span>{child.label}</span>
+              {child.count != null ? (
+                <SidebarV2MenuCount>{child.count}</SidebarV2MenuCount>
+              ) : null}
+            </SidebarV2MenuSubButton>
+          </SidebarV2MenuSubItem>
+        ))}
+      </SidebarV2MenuSub>
     </SidebarMenuItem>
   );
 }
@@ -136,7 +139,7 @@ function AppSidebarV2({
   sections: AppSidebarV2Section[];
   /** Language and theme switches. Hidden while collapsed. */
   preferences?: React.ReactNode;
-  /** Product content above the main button, such as a credit card. Hidden while collapsed. */
+  /** Product content above the main button, such as `SidebarV2CreditCard`. Hidden while collapsed. */
   card?: React.ReactNode;
   action?: { label: string; icon: React.ReactNode; onClick?: () => void };
   account?: {
@@ -153,38 +156,35 @@ function AppSidebarV2({
 
   return (
     <SidebarV2 collapsible={collapsible} {...props}>
-      <SidebarHeader className="flex-row items-center justify-between p-0">
-        {collapsed ? (
+      <SidebarHeader className="relative min-h-8 flex-row items-center justify-between p-0 transition-[min-height] duration-200 ease-linear group-data-[collapsible=icon]:min-h-9">
+        <div className={cn("shrink-0 whitespace-nowrap", fadeClassName)}>
+          {logo}
+        </div>
+        {collapsible === "none" ? null : (
+          <SidebarTrigger className={cn("ml-auto", fadeClassName)} />
+        )}
+        {collapsible === "icon" && !isMobile ? (
+          // Both logos stay mounted so one can fade into the other.
           <button
             type="button"
             aria-label="Expand sidebar"
             aria-expanded={false}
             onClick={toggleSidebar}
-            className="flex size-9 items-center justify-center rounded-sm ring-[var(--cds-border-system)] outline-hidden ring-inset focus-visible:ring-2"
+            className="invisible absolute top-0 left-0.5 flex size-9 items-center justify-center rounded-sm opacity-0 ring-[var(--cds-border-system)] outline-hidden transition-[opacity,visibility] duration-200 ease-linear ring-inset group-data-[collapsible=icon]:visible group-data-[collapsible=icon]:opacity-100 focus-visible:ring-2"
           >
             {logoMark}
           </button>
-        ) : (
-          <>
-            {logo}
-            {collapsible === "none" ? null : (
-              <SidebarTrigger className="ml-auto" />
-            )}
-          </>
-        )}
+        ) : null}
       </SidebarHeader>
       <SidebarContent className="w-full gap-3">
         {sections.map((section, i) => (
           <React.Fragment key={section.label ?? i}>
             {i > 0 ? <SidebarV2Separator /> : null}
-            <SidebarGroup className="p-0 group-data-[collapsible=icon]:items-center">
+            <SidebarGroup className="p-0 transition-[padding] duration-200 ease-linear group-data-[collapsible=icon]:px-0.5">
               {section.label ? (
                 <SidebarV2GroupLabel>{section.label}</SidebarV2GroupLabel>
               ) : null}
-              <SidebarV2Menu
-                aria-label={section.label}
-                className="group-data-[collapsible=icon]:w-auto"
-              >
+              <SidebarV2Menu aria-label={section.label}>
                 {section.items.map((item) =>
                   item.children ? (
                     <ExpandableItem
@@ -234,42 +234,52 @@ function AppSidebarV2({
         ))}
       </SidebarContent>
       {preferences || card || action || account ? (
-        <SidebarFooter className="w-full gap-3 p-0 group-data-[collapsible=icon]:items-center">
-          {preferences && !collapsed ? (
-            <div className="flex items-center gap-3 border-t border-[var(--cds-border-default)] pt-3">
-              {preferences}
-            </div>
+        <SidebarFooter className="w-full gap-3 p-0">
+          {preferences ? (
+            <SidebarV2Collapsible className="group-data-[collapsible=icon]:-mb-3">
+              <div className="flex items-center gap-3 border-t border-[var(--cds-border-default)] pt-3">
+                {preferences}
+              </div>
+            </SidebarV2Collapsible>
           ) : null}
-          {collapsed ? null : card}
+          {card ? (
+            <SidebarV2Collapsible className="group-data-[collapsible=icon]:-mb-3">
+              {card}
+            </SidebarV2Collapsible>
+          ) : null}
           {action ? (
             <Button
-              size={collapsed ? "icon" : "default"}
-              aria-label={collapsed ? action.label : undefined}
               onClick={action.onClick}
-              className={collapsed ? undefined : "w-full"}
+              className="w-full overflow-hidden duration-200 ease-linear group-data-[collapsible=icon]:w-10 group-data-[collapsible=icon]:gap-0 group-data-[collapsible=icon]:px-2"
             >
               {action.icon}
-              {collapsed ? null : action.label}
+              <span className="grid min-w-0 grid-cols-[1fr] transition-[grid-template-columns,opacity] duration-200 ease-linear group-data-[collapsible=icon]:grid-cols-[0fr] group-data-[collapsible=icon]:opacity-0">
+                <span className="min-w-0 truncate">{action.label}</span>
+              </span>
             </Button>
           ) : null}
           {account ? (
             <div className="flex min-w-0 items-center gap-2">
-              {account.avatar}
-              {collapsed ? null : (
-                <>
-                  <div className="min-w-0 flex-1">
-                    <p className="truncate text-sm leading-5 font-medium text-[var(--cds-content-primary)]">
-                      {account.name}
+              <div className="flex min-w-0 shrink-0 justify-center transition-[min-width] duration-200 ease-linear group-data-[collapsible=icon]:min-w-10">
+                {account.avatar}
+              </div>
+              <div className="grid min-w-0 flex-1 grid-cols-1 grid-rows-[1fr] transition-[grid-template-rows,opacity,visibility] duration-200 ease-linear group-data-[collapsible=icon]:invisible group-data-[collapsible=icon]:grid-rows-[0fr] group-data-[collapsible=icon]:opacity-0">
+                <div className="min-h-0 min-w-0 overflow-hidden">
+                  <p className="truncate text-sm leading-5 font-medium text-[var(--cds-content-primary)]">
+                    {account.name}
+                  </p>
+                  {account.detail ? (
+                    <p className="truncate text-xs leading-4 text-[var(--cds-content-placeholder)]">
+                      {account.detail}
                     </p>
-                    {account.detail ? (
-                      <p className="truncate text-xs leading-4 text-[var(--cds-content-placeholder)]">
-                        {account.detail}
-                      </p>
-                    ) : null}
-                  </div>
+                  ) : null}
+                </div>
+              </div>
+              {account.menu ? (
+                <div className={cn("shrink-0", fadeClassName)}>
                   {account.menu}
-                </>
-              )}
+                </div>
+              ) : null}
             </div>
           ) : null}
         </SidebarFooter>

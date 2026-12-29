@@ -13,6 +13,7 @@ Read from Figma on 29 December 2026: [Sidebar V.2](https://www.figma.com/design/
 | `language-toggle`, `theme-toggle` (`toggle-group-pill`) | 7441:380 | `ToggleGroup variant="pill" size="sm"` |
 | `sidebar-sub-menu` | 7474:198 | `SidebarV2MenuSub` |
 | `sidebar-sub-menu-item` | 7474:166 | `SidebarV2MenuSubItem` + `SidebarV2MenuSubButton` (`isActive`, `aria-disabled`) |
+| `credit-card` | 7509:6086 | `SidebarV2CreditCard` (`app/sidebar-v2-credit-card.tsx`: `label`, `balance`, `total`, `setting`), passed to `AppSidebarV2` as `card` |
 | `state` hover, pressed, focusVisible | — | CSS |
 
 Open/collapse, the Cmd/Ctrl+B shortcut, the mobile sheet and tooltips come from V.1's `ui/sidebar.tsx`. Only the look is separate, so those fixes are made once.
@@ -27,6 +28,7 @@ Open/collapse, the Cmd/Ctrl+B shortcut, the mobile sheet and tooltips come from 
 | Active | `on-surface/action/selected`; label and leading icon `brand/primary/content/default`; count and trailing icon stay `content/secondary` |
 | Focus | 2px ring inside the row, `border/system` |
 | Disabled | `content/disabled`, no fill |
+| Credit card | padding 12, gap 8, radius 12, 0.5px `border/default`, `shadow/md`, fill `on-surface/default`; title 14/20 Medium, amount and setting 12/16, coin 16, bar 4, switch `sm` |
 | Sub-menu | indent 16, 2px rail per row in `border/default`, active row `brand/primary/on-surface/default`, no gap between rows |
 
 ## Differences from Figma
@@ -34,7 +36,10 @@ Open/collapse, the Cmd/Ctrl+B shortcut, the mobile sheet and tooltips come from 
 | Topic | Code | Reason |
 |---|---|---|
 | Expanding a collapsed sidebar | the logo mark is the button | Figma has no control for it |
+| Collapse motion | 200ms linear with the panel, as in shadcn: icons keep their place, content without room fades and shrinks (`SidebarV2Collapsible`); a sub-menu opens and closes the same way (`SidebarV2MenuSub open`); off when the system asks for reduced motion | Figma does not define motion (user confirmed 29 December 2026) |
 | Expandable row while collapsed | opens the sidebar and the sub-menu | Figma does not define it |
+| Long menu while collapsed | the icons scroll, with no visible scrollbar | Figma does not define it; the shared shell stops scrolling, which hid the last icons |
+| Credit card amount | the bar is `balance / total` | Figma shows 1,200/10,000 with a 65% bar, so its numbers and bar do not match |
 | Account detail text | 12px | Figma uses 10px; the DS minimum is 12px |
 | Count font | UI font with tabular figures | Figma uses IBM Plex Mono, which the code does not load |
 | Row with a switch | a label around the switch, never a link or button | a control inside a button is not valid, so the row cannot also navigate |
@@ -44,4 +49,4 @@ Open/collapse, the Cmd/Ctrl+B shortcut, the mobile sheet and tooltips come from 
 
 ## Checks
 
-Stories `Default`, `Collapsed`, `CollapseAndExpand`, `MenuSwitch`, `MenuStates` and `Mobile` measure sizes, colours, disabled and focus. Pressed is set per Figma but not measured.
+Stories `Default`, `Collapsed`, `CollapseAndExpand`, `SmoothCollapse`, `ManyMenus`, `CreditCard`, `MenuSwitch`, `MenuStates` and `Mobile` measure sizes, colours, disabled and focus. Pressed is set per Figma but not measured.

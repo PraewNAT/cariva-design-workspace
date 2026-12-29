@@ -1,7 +1,27 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, userEvent, waitFor, within } from "storybook/test";
-import { MoonIcon, SunIcon } from "lucide-react";
+import {
+  BedDoubleIcon,
+  Building2Icon,
+  ChartColumnIcon,
+  ClipboardListIcon,
+  FileTextIcon,
+  FlaskConicalIcon,
+  HeartPulseIcon,
+  LifeBuoyIcon,
+  MessageSquareIcon,
+  MicIcon,
+  MoonIcon,
+  PillIcon,
+  ReceiptTextIcon,
+  ScanLineIcon,
+  SettingsIcon,
+  StethoscopeIcon,
+  SunIcon,
+  UsersIcon,
+} from "lucide-react";
 import { AppSidebarV2, type AppSidebarV2Section } from "../app/app-sidebar-v2";
+import { SidebarV2CreditCard } from "../app/sidebar-v2-credit-card";
 import {
   AddRounded,
   CalendarTodayOutlined,
@@ -96,13 +116,106 @@ const sections: AppSidebarV2Section[] = [
   },
 ];
 
+/** Mock content: many groups and sub menus, like the shadcn sidebar example. */
+const manySections: AppSidebarV2Section[] = [
+  {
+    label: "งานประจำวัน",
+    items: [
+      {
+        label: "ผู้ป่วยนอก",
+        icon: <StethoscopeIcon />,
+        active: true,
+        children: [
+          { label: "คัดกรอง", href: "#triage", count: 4 },
+          { label: "รอตรวจ", href: "#opd-waiting", active: true, count: 12 },
+          { label: "กำลังตรวจ", href: "#opd-in-progress", count: 3 },
+          { label: "ตรวจเสร็จแล้ว", href: "#opd-done" },
+        ],
+      },
+      {
+        label: "ผู้ป่วยใน",
+        icon: <BedDoubleIcon />,
+        children: [
+          { label: "อายุรกรรม วอร์ด 5A", href: "#ward-5a", count: 18 },
+          { label: "ศัลยกรรม วอร์ด 6B", href: "#ward-6b", count: 21 },
+          { label: "ผู้ป่วยวิกฤต", href: "#icu", count: 6 },
+        ],
+      },
+      { label: "นัดหมาย", icon: <CalendarTodayOutlined />, href: "#many-appointments", count: 28 },
+      { label: "ข้อความ", icon: <MessageSquareIcon />, href: "#messages", count: 2 },
+    ],
+  },
+  {
+    label: "การรักษา",
+    items: [
+      {
+        label: "ผลตรวจทางห้องปฏิบัติการ",
+        icon: <FlaskConicalIcon />,
+        children: [
+          { label: "รอผล", href: "#lab-pending", count: 7 },
+          { label: "ผลผิดปกติ", href: "#lab-abnormal", count: 2 },
+          { label: "ประวัติผลตรวจ", href: "#lab-history" },
+        ],
+      },
+      { label: "ภาพรังสี", icon: <ScanLineIcon />, href: "#imaging" },
+      {
+        label: "ใบสั่งยา",
+        icon: <PillIcon />,
+        children: [
+          { label: "รอจ่ายยา", href: "#rx-pending", count: 9 },
+          { label: "ยาที่ใช้ประจำ", href: "#rx-regular" },
+        ],
+      },
+      { label: "สัญญาณชีพ", icon: <HeartPulseIcon />, href: "#vitals" },
+      { label: "บันทึกเสียง", icon: <MicIcon />, href: "#voice" },
+    ],
+  },
+  {
+    label: "เอกสารและรายงาน",
+    items: [
+      {
+        label: "เอกสาร",
+        icon: <FileTextIcon />,
+        children: [
+          { label: "ใบรับรองแพทย์", href: "#certificates" },
+          { label: "ใบส่งตัว", href: "#referrals" },
+          { label: "แบบฟอร์มยินยอม", href: "#consents" },
+        ],
+      },
+      { label: "แผนการรักษา", icon: <ClipboardListIcon />, href: "#plans" },
+      { label: "สถิติ", icon: <ChartColumnIcon />, href: "#stats" },
+      { label: "ค่าใช้จ่าย", icon: <ReceiptTextIcon />, href: "#billing" },
+    ],
+  },
+  {
+    label: "ระบบ",
+    items: [
+      { label: "ทีมแพทย์และพยาบาล", icon: <UsersIcon />, href: "#staff" },
+      { label: "แผนก", icon: <Building2Icon />, href: "#departments" },
+      { label: "แปลอัตโนมัติ", icon: <LanguageRounded />, switch: { defaultChecked: true } },
+      {
+        label: "ตั้งค่า",
+        icon: <SettingsIcon />,
+        children: [
+          { label: "ทั่วไป", href: "#settings-general" },
+          { label: "สิทธิ์การใช้งาน", href: "#settings-access" },
+          { label: "การแจ้งเตือน", href: "#settings-alerts" },
+        ],
+      },
+      { label: "ช่วยเหลือ", icon: <LifeBuoyIcon />, href: "#help" },
+    ],
+  },
+];
+
 /** `contain` keeps the fixed sidebar inside the example instead of the whole page. */
 function Example({
   defaultOpen,
   collapsible,
+  items = sections,
 }: {
   defaultOpen?: boolean;
   collapsible?: "icon" | "none";
+  items?: AppSidebarV2Section[];
 }) {
   return (
     <SidebarV2Provider
@@ -114,7 +227,7 @@ function Example({
         collapsible={collapsible}
         logo={<span className="text-lg font-semibold">Cariva</span>}
         logoMark={<span className="text-lg font-semibold">C</span>}
-        sections={sections}
+        sections={items}
         preferences={
           <>
             <ToggleGroup variant="pill" size="sm" aria-label="ภาษา" defaultValue={["th"]}>
@@ -126,6 +239,13 @@ function Example({
               <ToggleGroupItem value="dark" aria-label="มืด"><MoonIcon /></ToggleGroupItem>
             </ToggleGroup>
           </>
+        }
+        card={
+          <SidebarV2CreditCard
+            balance={6500}
+            total={10000}
+            setting={{ label: "แนะนำ ICD อัตโนมัติ", defaultChecked: true }}
+          />
         }
         action={{ label: "เพิ่มผู้ป่วย", icon: <AddRounded /> }}
         account={{
@@ -191,7 +311,7 @@ export const Default: Story = {
 
     await userEvent.click(row);
     expect(row).toHaveAttribute("aria-expanded", "false");
-    expect(canvas.queryByText("รอตรวจ")).toBeNull();
+    await waitFor(() => expect(canvas.queryByRole("link", { name: /รอตรวจ/ })).toBeNull());
     await userEvent.click(row);
     expect(canvas.getByRole("button", { name: "ตั้งค่า" })).toBeDisabled();
   },
@@ -226,7 +346,112 @@ export const CollapseAndExpand: Story = {
     await width(64);
     await userEvent.click(canvas.getByRole("button", { name: "ผู้ป่วย" }));
     await width(280);
-    expect(canvas.getByText("รอตรวจ")).toBeVisible();
+    await waitFor(() => expect(canvas.getByText("รอตรวจ")).toBeVisible());
+  },
+};
+
+/** Collapsing moves as one: icons keep their place while the panel narrows, and hidden parts cannot be reached. */
+export const SmoothCollapse: Story = {
+  render: () => <Example />,
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const container = get(canvasElement, "sidebar-container");
+    const icons = Array.from(canvasElement.querySelectorAll('[data-slot="sidebar-v2-menu"] > li > * > svg:first-child, [data-sidebar="menu"] > li > * > svg:first-child'));
+    expect(icons.length).toBe(6);
+    const left = () => icons.map((icon) => icon.getBoundingClientRect().left - container.getBoundingClientRect().left);
+    const start = left();
+    for (const target of [64, 280]) {
+      await userEvent.keyboard("{Control>}b{/Control}");
+      // Every frame until the panel arrives, not only the two ends.
+      for (let frame = 0; frame < 120 && container.offsetWidth !== target; frame++) {
+        await new Promise(requestAnimationFrame);
+        left().forEach((x, i) => expect(Math.abs(x - start[i])).toBeLessThanOrEqual(3));
+      }
+      expect(container.offsetWidth).toBe(target);
+      if (target === 64) {
+        await waitFor(() => expect(canvas.queryByRole("group", { name: "ภาษา" })).toBeNull());
+        await waitFor(() => expect(canvas.queryByRole("link", { name: /รอตรวจ/ })).toBeNull());
+        await waitFor(() => expect(canvas.queryByRole("button", { name: "เมนูบัญชี" })).toBeNull());
+      }
+    }
+    await waitFor(() => expect(canvas.getByRole("group", { name: "ภาษา" })).toBeVisible());
+    await waitFor(() => expect(canvas.queryByRole("button", { name: "Expand sidebar" })).toBeNull());
+  },
+};
+
+/** Many groups and sub menus. Opening one slides the rows below it instead of jumping. */
+export const ManyMenus: Story = {
+  render: () => <Example items={manySections} />,
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const row = canvas.getByRole("button", { name: "ผู้ป่วยใน" });
+    const next = canvas.getByRole("link", { name: /นัดหมาย/ });
+    const top = () => next.getBoundingClientRect().top - row.getBoundingClientRect().top;
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const closed = top();
+    expect(canvas.queryByRole("link", { name: /วอร์ด 5A/ })).toBeNull();
+    // Three 36px rows and the 2px gap above them.
+    for (const [expanded, target] of [["true", closed + 110], ["false", closed]] as const) {
+      const from = top();
+      const seen: number[] = [];
+      const watch = setInterval(() => seen.push(top()), 10);
+      await userEvent.click(row);
+      expect(row).toHaveAttribute("aria-expanded", expanded);
+      await waitFor(() => expect(Math.abs(top() - target)).toBeLessThan(1));
+      clearInterval(watch);
+      if (!reduced) expect(seen.some((y) => Math.abs(y - from) > 5 && Math.abs(y - target) > 5)).toBe(true);
+    }
+    await waitFor(() => expect(canvas.queryByRole("link", { name: /วอร์ด 5A/ })).toBeNull());
+
+    // Collapsed, a menu taller than the panel still scrolls to its last icon.
+    await userEvent.keyboard("{Control>}b{/Control}");
+    await waitFor(() => expect(get(canvasElement, "sidebar-container").offsetWidth).toBe(64));
+    const content = get(canvasElement, "sidebar-content");
+    content.style.maxHeight = "400px";
+    expect(getComputedStyle(content).overflowY).toBe("auto");
+    content.scrollTop = content.scrollHeight;
+    const last = canvas.getByRole("link", { name: "ช่วยเหลือ" }).getBoundingClientRect();
+    expect(last.bottom).toBeLessThanOrEqual(content.getBoundingClientRect().bottom + 1);
+    content.style.maxHeight = "";
+    content.scrollTop = 0;
+    await userEvent.keyboard("{Control>}b{/Control}");
+    await waitFor(() => expect(get(canvasElement, "sidebar-container").offsetWidth).toBe(280));
+  },
+};
+
+/** Figma `credit-card`: the bar is the share of credit left, and the setting is optional. */
+export const CreditCard: Story = {
+  render: () => (
+    <div className="grid w-[246px] gap-4">
+      <SidebarV2CreditCard balance={6500} total={10000} setting={{ label: "แนะนำ ICD อัตโนมัติ", defaultChecked: true }} data-testid="setting" />
+      <SidebarV2CreditCard balance={1200} total={10000} data-testid="plain" />
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const card = canvas.getByTestId("setting");
+    const style = getComputedStyle(card);
+    expect(card.offsetWidth).toBe(246);
+    // The 0.5px border is drawn as 1px on a 1x screen, so measure inside it.
+    expect(card.clientHeight).toBe(84);
+    const probe = document.createElement("i");
+    probe.style.boxShadow = "var(--cds-shadow-md)";
+    document.body.append(probe);
+    expect(style.boxShadow).toContain(getComputedStyle(probe).boxShadow);
+    probe.remove();
+    expect([style.padding, style.borderRadius, style.rowGap]).toEqual(["12px", "12px", "8px"]);
+    expect(style.backgroundColor).toBe(token("--cds-on-surface-default"));
+    expect(style.borderTopColor).toBe(token("--cds-border-default"));
+    const bar = within(card).getByRole("progressbar", { name: "เครดิตคงเหลือ" });
+    expect(bar).toHaveAttribute("aria-valuetext", "6,500/10,000");
+    await waitFor(() => expect(get(bar, "progress-indicator").offsetWidth / get(bar, "progress-track").offsetWidth).toBeCloseTo(0.65, 2));
+    // The whole row toggles the setting.
+    const setting = within(card).getByRole("switch", { name: "แนะนำ ICD อัตโนมัติ" });
+    await userEvent.click(within(card).getByText("แนะนำ ICD อัตโนมัติ"));
+    expect(setting).toHaveAttribute("aria-checked", "false");
+    await userEvent.click(setting);
+    expect(setting).toHaveAttribute("aria-checked", "true");
+    expect(within(canvas.getByTestId("plain")).queryByRole("switch")).toBeNull();
   },
 };
 

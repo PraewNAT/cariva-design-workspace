@@ -47,12 +47,26 @@ const rowClassName = cn(
   "[&>span:first-of-type]:min-w-0 [&>span:first-of-type]:flex-1 [&>span:first-of-type]:truncate"
 );
 
+/**
+ * Collapsing moves with the panel (200ms linear, as in shadcn): icons keep their place, rows narrow
+ * around them, and what has no room fades out. Nothing is re-centred or unmounted halfway.
+ */
+const rowCollapseClassName = cn(
+  "transition-[width] duration-200 ease-linear group-data-[collapsible=icon]:size-9!",
+  "[&>span:first-of-type]:transition-opacity [&>span:first-of-type]:duration-200 [&>span:first-of-type]:ease-linear group-data-[collapsible=icon]:[&>span:first-of-type]:text-clip group-data-[collapsible=icon]:[&>span:first-of-type]:opacity-0"
+);
+
 function SidebarV2Provider({
+  className,
   style,
   ...props
 }: React.ComponentProps<typeof SidebarProvider>) {
   return (
     <SidebarProvider
+      className={cn(
+        "motion-reduce:[&_[data-slot=sidebar-container]]:transition-none motion-reduce:[&_[data-slot=sidebar-gap]]:transition-none",
+        className
+      )}
       style={
         {
           "--sidebar-width": SIDEBAR_V2_WIDTH,
@@ -85,11 +99,39 @@ function SidebarV2({
       {/* The mobile sheet keeps its own 16px padding, so the panel covers it instead of sitting inside. */}
       <div
         data-slot="sidebar-v2"
-        className="in-data-[mobile=true]:absolute in-data-[mobile=true]:inset-0 flex size-full min-h-0 flex-col gap-3 bg-[var(--cds-on-surface-subtle)] p-4 group-data-[collapsible=icon]:items-center group-data-[collapsible=icon]:px-3"
+        // The shared shell stops scrolling while collapsed, which would put the last icons of a long menu out of reach.
+        className="[&_[data-slot=sidebar-content]]:overflow-x-hidden group-data-[collapsible=icon]:[&_[data-slot=sidebar-content]]:overflow-y-auto in-data-[mobile=true]:absolute in-data-[mobile=true]:inset-0 flex size-full min-h-0 flex-col gap-3 overflow-hidden bg-[var(--cds-on-surface-subtle)] p-4 transition-[padding] duration-200 ease-linear group-data-[collapsible=icon]:px-3 motion-reduce:transition-none motion-reduce:**:transition-none!"
       >
         {children}
       </div>
     </Sidebar>
+  );
+}
+
+/**
+ * Content with no room while collapsed: its height and opacity shrink away with the panel. It keeps the
+ * expanded width so nothing wraps on the way, and leaves the tab order once hidden. `className` may
+ * cancel the parent's gap, e.g. `group-data-[collapsible=icon]:-mb-3`.
+ */
+function SidebarV2Collapsible({
+  className,
+  children,
+  ...props
+}: React.ComponentProps<"div">) {
+  return (
+    <div
+      data-slot="sidebar-v2-collapsible"
+      className={cn(
+        "grid grid-rows-[1fr] transition-[grid-template-rows,margin,opacity,visibility] duration-200 ease-linear group-data-[collapsible=icon]:invisible group-data-[collapsible=icon]:grid-rows-[0fr] group-data-[collapsible=icon]:opacity-0",
+        className
+      )}
+      {...props}
+    >
+      {/* The 12px, as wide as the gap around it, keeps focus rings and a card's shadow inside the clipped box. */}
+      <div className="-m-3 min-h-0 min-w-[calc(var(--sidebar-width)-0.5rem-1px)] overflow-hidden p-3 in-data-[mobile=true]:min-w-0">
+        {children}
+      </div>
+    </div>
   );
 }
 
@@ -100,7 +142,7 @@ function SidebarV2GroupLabel({
   return (
     <SidebarGroupLabel
       className={cn(
-        "mb-0.5 h-auto rounded-none px-2 leading-[18px] text-[var(--cds-content-placeholder)] group-data-[collapsible=icon]:hidden",
+        "mb-0.5 h-4.5 rounded-none px-2 leading-[18px] whitespace-nowrap text-[var(--cds-content-placeholder)] group-data-[collapsible=icon]:pointer-events-none group-data-[collapsible=icon]:-mt-5",
         className
       )}
       {...props}
@@ -137,7 +179,8 @@ function SidebarV2MenuButton({
     <SidebarMenuButton
       className={cn(
         rowClassName,
-        "h-9 group-data-[collapsible=icon]:size-9!",
+        "h-9",
+        rowCollapseClassName,
         className
       )}
       disabled={disabled}
@@ -171,7 +214,8 @@ function SidebarV2MenuSwitch({
       className={cn(
         "relative flex h-9 w-full cursor-pointer items-center overflow-hidden text-left",
         rowClassName,
-        "has-focus-visible:ring-2 group-data-[collapsible=icon]:size-9 group-data-[collapsible=icon]:has-data-checked:[&>svg:first-child]:text-[var(--cds-brand-primary-content-default)]",
+        rowCollapseClassName,
+        "has-focus-visible:ring-2 group-data-[collapsible=icon]:has-data-checked:[&>svg:first-child]:text-[var(--cds-brand-primary-content-default)]",
         disabled &&
           "pointer-events-none text-[var(--cds-content-disabled)] [&_svg]:text-[var(--cds-content-disabled)]",
         className
@@ -182,7 +226,7 @@ function SidebarV2MenuSwitch({
         size="sm"
         disabled={disabled}
         // The row draws the focus ring, as in Figma `nav-item`.
-        className="focus-visible:outline-none group-data-[collapsible=icon]:absolute group-data-[collapsible=icon]:inset-0 group-data-[collapsible=icon]:opacity-0"
+        className="transition-[background-color,opacity] focus-visible:outline-none group-data-[collapsible=icon]:absolute group-data-[collapsible=icon]:transition-none group-data-[collapsible=icon]:inset-0 group-data-[collapsible=icon]:opacity-0"
         {...props}
       />
     </label>
@@ -211,7 +255,7 @@ function SidebarV2MenuCount({
     <span
       data-slot="sidebar-v2-menu-count"
       className={cn(
-        "shrink-0 text-xs leading-4 font-normal text-[var(--cds-content-secondary)] tabular-nums group-disabled/menu-button:text-[var(--cds-content-disabled)] group-aria-disabled/menu-button:text-[var(--cds-content-disabled)]",
+        "shrink-0 text-xs leading-4 font-normal text-[var(--cds-content-secondary)] tabular-nums transition-opacity duration-200 ease-linear group-data-[collapsible=icon]:opacity-0 group-disabled/menu-button:text-[var(--cds-content-disabled)] group-aria-disabled/menu-button:text-[var(--cds-content-disabled)]",
         className
       )}
       {...props}
@@ -219,16 +263,26 @@ function SidebarV2MenuCount({
   );
 }
 
-function SidebarV2MenuSub({ className, ...props }: React.ComponentProps<"ul">) {
+/** Keep it mounted and pass `open`, so opening and closing slides; closed rows leave the tab order. */
+function SidebarV2MenuSub({
+  open = true,
+  className,
+  ...props
+}: React.ComponentProps<"ul"> & { open?: boolean }) {
   return (
-    <ul
-      data-slot="sidebar-v2-menu-sub"
-      className={cn(
-        "mt-0.5 ml-4 flex min-w-0 flex-col group-data-[collapsible=icon]:hidden",
-        className
-      )}
-      {...props}
-    />
+    <div
+      data-closed={open ? undefined : ""}
+      className="mt-0.5 grid grid-rows-[1fr] data-closed:invisible data-closed:mt-0 data-closed:grid-rows-[0fr] data-closed:opacity-0 transition-[grid-template-rows,margin,opacity,visibility] duration-200 ease-linear group-data-[collapsible=icon]:invisible group-data-[collapsible=icon]:mt-0 group-data-[collapsible=icon]:grid-rows-[0fr] group-data-[collapsible=icon]:opacity-0"
+    >
+      <ul
+        data-slot="sidebar-v2-menu-sub"
+        className={cn(
+          "ml-4 flex min-h-0 min-w-0 flex-col overflow-hidden",
+          className
+        )}
+        {...props}
+      />
+    </div>
   );
 }
 
@@ -278,6 +332,7 @@ function SidebarV2MenuSubButton({
 
 export {
   SidebarV2,
+  SidebarV2Collapsible,
   SidebarV2GroupLabel,
   SidebarV2Menu,
   SidebarV2MenuButton,
