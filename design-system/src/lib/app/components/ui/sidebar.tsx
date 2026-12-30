@@ -193,6 +193,7 @@ function Sidebar({
             } as React.CSSProperties
           }
           side={side}
+          flush
         >
           <SheetHeader className="sr-only">
             <SheetTitle>Sidebar</SheetTitle>

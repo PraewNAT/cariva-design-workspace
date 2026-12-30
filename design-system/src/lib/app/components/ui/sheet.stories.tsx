@@ -86,7 +86,7 @@ BottomSearch.play = async ({ canvas, canvasElement, userEvent }) => {
 export const MobileThai: Story = { render: () => <BottomExample search long />, globals: { viewport: { value: "mobile1", isRotated: false } } };
 export const PlainHeader: Story = { render: () => <BottomExample plain /> };
 export const OtherSides: Story = {
-  render: () => <div className="flex flex-wrap gap-4">{(["top", "right", "left"] as const).map(side => <Sheet key={side}><SheetTrigger render={<Button variant="outline" />}>{side}</SheetTrigger><SheetContent side={side}><SheetHeader><SheetTitle>{side}</SheetTitle><SheetDescription>รูปแบบด้านเดิม</SheetDescription></SheetHeader><SheetFooter><SheetClose render={<Button />}>ปิด</SheetClose></SheetFooter></SheetContent></Sheet>)}</div>,
+  render: () => <div className="flex flex-wrap gap-4">{(["top", "right", "left"] as const).map(side => <Sheet key={side}><SheetTrigger render={<Button variant="outline" />}>{side}</SheetTrigger><SheetContent side={side}><SheetHeader><SheetTitle>{side}</SheetTitle><SheetDescription>แผงลอยห่างขอบจอ</SheetDescription></SheetHeader><SheetFooter><SheetClose render={<Button />}>ปิด</SheetClose></SheetFooter></SheetContent></Sheet>)}</div>,
   play: async ({ canvas, canvasElement, userEvent }) => {
     const body = within(canvasElement.ownerDocument.body);
     for (const side of ["top", "right", "left"]) {
@@ -105,7 +105,7 @@ export const MobileSidebarRegression: Story = {
   render: () => <SidebarProvider className="min-h-96"><Sidebar><SidebarContent><Button>เมนูทดสอบ</Button></SidebarContent></Sidebar><SidebarTrigger /></SidebarProvider>,
 };
 
-/** Figma `sheet` (Drawer page): right / left / top — padding 16, gap 16, title 14/20 Medium. */
+/** Figma `sheet`: right / left / top. Floats 12 from the screen edge (8 on phones), radius 24, padding 16, gap 16. */
 export const Sides: Story = {
   render: () => (
     <Sheet>
@@ -131,6 +131,14 @@ export const Sides: Story = {
     const cs = getComputedStyle(dialog);
     await expect(cs.paddingTop).toBe("16px");
     await expect(cs.rowGap).toBe("16px");
+    await expect(cs.borderRadius).toBe("24px");
+    // 12 from the edge above phone width, once the slide-in has finished.
+    await waitFor(() => {
+      const box = dialog.getBoundingClientRect();
+      const view = canvasElement.ownerDocument.documentElement;
+      const gap = view.clientWidth >= 640 ? 12 : 8;
+      expect([Math.round(box.top), Math.round(view.clientWidth - box.right)]).toEqual([gap, gap]);
+    });
     await expect(cs.backgroundColor).toBe("rgb(255, 255, 255)");
     const title = within(dialog).getByText("แก้ไขโปรไฟล์");
     await expect([getComputedStyle(title).fontSize, getComputedStyle(title).lineHeight, getComputedStyle(title).fontWeight]).toEqual(["14px", "20px", "500"]);
@@ -139,4 +147,10 @@ export const Sides: Story = {
     await expect([Math.round(r.width), Math.round(r.height)]).toEqual([32, 32]);
     await userEvent.keyboard("{Escape}");
   },
+};
+
+/** On a phone the panel fills the screen except 8px on every side. */
+export const SidesOnPhone: Story = {
+  ...Sides,
+  globals: { viewport: { value: "mobile390", isRotated: false } },
 };

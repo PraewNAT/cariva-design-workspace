@@ -1,4 +1,5 @@
 import figma from "@figma/code-connect";
+import { Badge } from "../src/lib/app/components/ui/badge";
 import { Tag, TagColor } from "../src/lib/app/components/ui/tag";
 
 // Generated from the Figma component sets listed in docs/components/FIGMA-NAMING.md
@@ -25,10 +26,26 @@ figma.connect(
   "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=3936-5879",
   {
     props: {
+      size: figma.enum("size", { "default": "default", "lg": "lg", "sm": "sm" }),
       color: figma.enum("color", { "orange": "orange", "primary": "primary", "pink": "pink", "purple": "purple", "emerald": "emerald", "amber": "amber", "cyan": "cyan", "sky": "sky" }),
     },
-    example: ({ color }) => (
-      <TagColor color={color}>Label</TagColor>
+    example: ({ size, color }) => (
+      <TagColor size={size} color={color}>Label</TagColor>
+    ),
+  },
+);
+
+// Figma `tag-legacy` (the retired count tag): Dev Mode points to its replacement, Badge.
+figma.connect(
+  Badge,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7606-1109",
+  {
+    props: {
+      size: figma.enum("size", { "default": "default", "lg": "lg", "sm": "sm" }),
+      count: figma.string("badgeContent"),
+    },
+    example: ({ size, count }) => (
+      <Badge variant="standard" size={size}>{count}</Badge>
     ),
   },
 );

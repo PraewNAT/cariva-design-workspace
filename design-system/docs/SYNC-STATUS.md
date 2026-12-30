@@ -3,9 +3,9 @@
 สร้างโดย `npm run sync:status` อย่าแก้ไฟล์นี้เอง
 
 - **Figma:** Cariva Core Design System (XgxprkSY5mGbzIIwlmscCt) · snapshot เมื่อ **2026-11-30T09:40:00Z**
-- **Component ใน Figma ที่อ่าน:** 165 · ผูก Code Connect แล้ว **160**
-- **Code Connect:** 180 รายการ (178 ใน Core · 2 ในไฟล์อื่น ยังไม่ได้ snapshot)
-- **ผล:** 🔴 0 ใช้ไม่ได้ · 🟠 10 ควรเช็ก · ⚪ 7 ข้อมูล
+- **Component ใน Figma ที่อ่าน:** 169 · ผูก Code Connect แล้ว **164**
+- **Code Connect:** 186 รายการ (184 ใน Core · 2 ในไฟล์อื่น ยังไม่ได้ snapshot)
+- **ผล:** 🔴 0 ใช้ไม่ได้ · 🟠 12 ควรเช็ก · ⚪ 7 ข้อมูล
 
 ## วิธีอ่าน
 
@@ -32,6 +32,8 @@ property `state` (hover, pressed, focused) ไม่นับว่าขาด 
 | 🟠 ควรเช็ก | Tabs | `tabs-standard-trigger` | `4724:141435` | Property "Label text" is not camelCase like the code props |
 | 🟠 ควรเช็ก | Tabs | `tabs-standard-trigger` | `4724:141435` | Property "Show badge" is not camelCase like the code props |
 | 🟠 ควรเช็ก | Tabs | `tabs-folder` | `4725:21088` | Property "Tabs" is not camelCase like the code props |
+| 🟠 ควรเช็ก | Tabs | `tabs-folder-panel` | `7675:850` | Property "Tabs" is not camelCase like the code props |
+| 🟠 ควรเช็ก | Tabs | `tabs-folder-panel` | `7675:850` | Property "Content" is not camelCase like the code props |
 | ⚪ ข้อมูล | Breadcrumb | `Component Base` | `4457:38314` | No Code Connect map (component "Component Base") |
 | ⚪ ข้อมูล | Keyboard | `G-Board Alphabetic / English` | `4497:56192` | No Code Connect map (component "G-Board Alphabetic / English") |
 | ⚪ ข้อมูล | Keyboard | `G-Board Alphabetic / English` | `4497:56194` | No Code Connect map (component "G-Board Alphabetic / English") |

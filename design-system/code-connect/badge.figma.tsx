@@ -11,11 +11,12 @@ figma.connect(
     props: {
       variant: figma.enum("variant", { "dot": "dot", "standard": "standard" }),
       color: figma.enum("color", { "primary": "primary", "error": "error", "success": "success", "warning": "warning", "info": "info", "default": "default" }),
+      size: figma.enum("size", { "sm": "sm", "default": "default", "lg": "lg" }),
       glow: figma.boolean("glow"),
       content: figma.string("badgeContent"),
     },
-    example: ({ variant, color, glow, content }) => (
-      <Badge variant={variant} color={color} glow={glow}>{content}</Badge>
+    example: ({ variant, size, color, glow, content }) => (
+      <Badge variant={variant} size={size} color={color} glow={glow}>{content}</Badge>
     ),
   },
 );

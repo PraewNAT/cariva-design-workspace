@@ -3,8 +3,11 @@ import { useRender } from "@base-ui/react/use-render";
 import { cn } from "cn";
 import * as React from "react";
 
+import { ChevronDownRounded } from "@/lib/app/components/app/icons";
+import { Button } from "@/lib/app/components/ui/button";
 import {
   Sidebar,
+  SidebarContent,
   SidebarGroupLabel,
   SidebarMenu,
   SidebarMenuButton,
@@ -22,8 +25,8 @@ import {
 /**
  * Figma page "Sidebar V.2" (docs/components/SIDEBAR-V2-FIGMA.md). Only the look is new: open/collapse,
  * the Cmd/Ctrl+B shortcut, the mobile sheet and tooltips all come from `ui/sidebar`, so use
- * `useSidebar`, `SidebarTrigger`, `SidebarHeader`, `SidebarContent`, `SidebarFooter`, `SidebarGroup`
- * and `SidebarMenuItem` from there.
+ * `useSidebar`, `SidebarTrigger`, `SidebarHeader`, `SidebarFooter`, `SidebarGroup` and
+ * `SidebarMenuItem` from there.
  *
  * V.1 stays untouched while its screens are migrated one by one. Once nothing uses V.1 the DS manager
  * removes it and these parts take over the plain `Sidebar*` names.
@@ -64,6 +67,8 @@ function SidebarV2Provider({
   return (
     <SidebarProvider
       className={cn(
+        // `variant="floating"` leaves 12px between the panel and the screen edge, so the page starts 12px later.
+        "[&_[data-variant=floating][data-state=expanded]>[data-slot=sidebar-gap]]:w-[calc(var(--sidebar-width)+0.75rem)] [&_[data-variant=floating][data-collapsible=icon]>[data-slot=sidebar-gap]]:w-[calc(var(--sidebar-width-icon)+0.75rem)]",
         "motion-reduce:[&_[data-slot=sidebar-container]]:transition-none motion-reduce:[&_[data-slot=sidebar-gap]]:transition-none",
         className
       )}
@@ -79,19 +84,45 @@ function SidebarV2Provider({
   );
 }
 
-/** Figma `sidebar-v2`: `collapsed` is the provider's `open` state with `collapsible="icon"`. */
+/**
+ * Figma `sidebar-v2` `variant=floating`: 12 from the top, bottom and outer edge, radius 24, a full border
+ * and `shadow/md`. The panel keeps its 280 / 64 width. The important marks beat the shared shell's own
+ * floating look.
+ */
+const floatingClassName = cn(
+  "w-[calc(var(--sidebar-width)+0.75rem)] p-3 data-[side=left]:pr-0 data-[side=right]:pl-0 group-data-[collapsible=icon]:w-[calc(var(--sidebar-width-icon)+0.75rem)]",
+  "data-[side=left]:group-data-[collapsible=offcanvas]:left-[calc((var(--sidebar-width)+1.5rem)*-1)] data-[side=right]:group-data-[collapsible=offcanvas]:right-[calc((var(--sidebar-width)+1.5rem)*-1)]",
+  "[&>[data-slot=sidebar-inner]]:rounded-[24px]! [&>[data-slot=sidebar-inner]]:shadow-[var(--cds-shadow-md)]! [&>[data-slot=sidebar-inner]]:ring-0!"
+);
+
+/** Whether the menu was ever scrolled. Lives above the mobile sheet, which unmounts each time it closes. */
+const MenuScrolledContext = React.createContext<
+  [boolean, React.Dispatch<React.SetStateAction<boolean>>] | null
+>(null);
+
+/**
+ * Figma `sidebar-v2`: `collapsed` is the provider's `open` state with `collapsible="icon"`. `variant` is
+ * `sidebar` (against the screen edge) or `floating`; phones always get the sheet.
+ */
 function SidebarV2({
   collapsible = "icon",
+  variant = "sidebar",
   className,
   children,
   ...props
-}: React.ComponentProps<typeof Sidebar>) {
+}: Omit<React.ComponentProps<typeof Sidebar>, "variant"> & {
+  variant?: "sidebar" | "floating";
+}) {
+  const { isMobile } = useSidebar();
+  const menuScrolled = React.useState(false);
   return (
     <Sidebar
       collapsible={collapsible}
+      variant={variant}
       className={cn(
         "border-[var(--cds-border-default)]",
         collapsible === "none" && "border-r",
+        variant === "floating" && collapsible !== "none" && !isMobile && floatingClassName,
         className
       )}
       {...props}
@@ -100,11 +131,110 @@ function SidebarV2({
       <div
         data-slot="sidebar-v2"
         // The shared shell stops scrolling while collapsed, which would put the last icons of a long menu out of reach.
-        className="[&_[data-slot=sidebar-content]]:overflow-x-hidden group-data-[collapsible=icon]:[&_[data-slot=sidebar-content]]:overflow-y-auto in-data-[mobile=true]:absolute in-data-[mobile=true]:inset-0 flex size-full min-h-0 flex-col gap-3 overflow-hidden bg-[var(--cds-on-surface-subtle)] p-4 transition-[padding] duration-200 ease-linear group-data-[collapsible=icon]:px-3 motion-reduce:transition-none motion-reduce:**:transition-none!"
+        className="[&_[data-slot=sidebar-content]]:overflow-x-hidden group-data-[collapsible=icon]:[&_[data-slot=sidebar-content]]:overflow-y-auto in-data-[mobile=true]:absolute in-data-[mobile=true]:inset-0 flex size-full min-h-0 flex-col gap-3 overflow-hidden bg-[var(--cds-bg-white)] p-4 group-data-[variant=floating]:relative group-data-[variant=floating]:rounded-[24px] group-data-[variant=floating]:after:pointer-events-none group-data-[variant=floating]:after:absolute group-data-[variant=floating]:after:inset-0 group-data-[variant=floating]:after:rounded-[inherit] group-data-[variant=floating]:after:border group-data-[variant=floating]:after:border-[var(--cds-border-default)] transition-[padding] duration-200 ease-linear group-data-[collapsible=icon]:px-3 motion-reduce:transition-none motion-reduce:**:transition-none!"
       >
-        {children}
+        <MenuScrolledContext value={menuScrolled}>{children}</MenuScrolledContext>
       </div>
     </Sidebar>
+  );
+}
+
+/** Less than this left to scroll counts as the end of the menu. */
+const MENU_END_OFFSET = 24;
+
+/** Moving the menu this far means the reader knows it scrolls. */
+const MENU_SCROLLED_OFFSET = 4;
+
+/**
+ * The scrolling menu area. When rows are hidden below, a button says so until the first scroll or press,
+ * then it is gone until the page loads again; a thin fade stays at the edge while anything is below.
+ */
+function SidebarV2Content({
+  moreLabel = "ดูเมนูเพิ่ม",
+  className,
+  ...props
+}: React.ComponentProps<typeof SidebarContent> & { moreLabel?: string }) {
+  const listRef = React.useRef<HTMLDivElement>(null);
+  const [more, setMore] = React.useState(false);
+  const ownScrolled = React.useState(false);
+  const [scrolled, setScrolled] = React.use(MenuScrolledContext) ?? ownScrolled;
+  const hint = more && !scrolled;
+
+  React.useEffect(() => {
+    const list = listRef.current;
+    if (!list) return;
+    const update = () => {
+      setMore(list.scrollHeight - list.clientHeight - list.scrollTop > MENU_END_OFFSET);
+      if (list.scrollTop > MENU_SCROLLED_OFFSET) setScrolled(true);
+    };
+    // The menu grows and shrinks as sub menus open, so its groups are watched too.
+    const resize = new ResizeObserver(update);
+    const observe = () => {
+      resize.disconnect();
+      resize.observe(list);
+      for (const child of list.children) resize.observe(child);
+    };
+    // Groups can arrive later, e.g. once the user's permissions load.
+    const children = new MutationObserver(observe);
+    children.observe(list, { childList: true });
+    observe();
+    list.addEventListener("scroll", update, { passive: true });
+    return () => {
+      resize.disconnect();
+      children.disconnect();
+      list.removeEventListener("scroll", update);
+    };
+  }, [setScrolled]);
+
+  const showMore = () => {
+    const list = listRef.current;
+    if (!list) return;
+    // The button is about to leave; keep keyboard focus in the menu.
+    list.focus({ preventScroll: true });
+    list.scrollBy({
+      // One screen at a time, keeping the last rows in view for context.
+      top: list.clientHeight * 0.75,
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
+  };
+
+  return (
+    <div className="relative flex min-h-0 w-full flex-1 flex-col">
+      <SidebarContent
+        ref={listRef}
+        tabIndex={-1}
+        className={cn("w-full scroll-pb-14 gap-3 outline-hidden", className)}
+        {...props}
+      />
+      <div
+        aria-hidden
+        data-slot="sidebar-v2-fade"
+        data-more={more}
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-10 bg-linear-to-t from-[var(--cds-bg-white)] to-transparent opacity-0 transition-opacity duration-300 ease-out data-[more=true]:opacity-100"
+      />
+      {/* Beside the list, not inside it, so the list never clips the button's shadow. */}
+      <div
+        data-slot="sidebar-v2-more"
+        data-hint={hint}
+        inert={!hint}
+        className="pointer-events-none absolute inset-x-0 -bottom-1 z-20 flex translate-y-2 scale-95 justify-center opacity-0 transition-[opacity,translate,scale] duration-200 ease-in data-[hint=true]:translate-y-0 data-[hint=true]:scale-100 data-[hint=true]:opacity-100 data-[hint=true]:duration-300 data-[hint=true]:ease-out motion-reduce:translate-y-0 motion-reduce:scale-100"
+      >
+        <Button
+          variant="elevated"
+          color="primary"
+          size="sm"
+          aria-label={moreLabel}
+          className={cn(
+            "shadow-[var(--cds-shadow-md)] group-data-[collapsible=icon]:px-2",
+            hint && "pointer-events-auto"
+          )}
+          onClick={showMore}
+        >
+          <span className="group-data-[collapsible=icon]:hidden">{moreLabel}</span>
+          <ChevronDownRounded />
+        </Button>
+      </div>
+    </div>
   );
 }
 
@@ -333,6 +463,7 @@ function SidebarV2MenuSubButton({
 export {
   SidebarV2,
   SidebarV2Collapsible,
+  SidebarV2Content,
   SidebarV2GroupLabel,
   SidebarV2Menu,
   SidebarV2MenuButton,

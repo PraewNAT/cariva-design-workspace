@@ -1,4 +1,10 @@
-[data-slot="tabs-scroll"] { overflow-x: auto; }
+/* No scrollbar: it would sit on the content below. The fade and the selected tab scrolling into view replace it. */
+[data-slot="tabs-scroll"] { overflow-x: auto; scrollbar-width: none; }
+[data-slot="tabs-scroll"]::-webkit-scrollbar { display: none; }
+/* Fade the side that hides more tabs, so a cut-off label or count reads as "scroll for more". */
+[data-slot="tabs-scroll"]:is([data-more-start],[data-more-end]) { --fade-start:0px; --fade-end:0px; mask-image:linear-gradient(to right,transparent,black var(--fade-start),black calc(100% - var(--fade-end)),transparent); }
+[data-slot="tabs-scroll"][data-more-start] { --fade-start:32px; }
+[data-slot="tabs-scroll"][data-more-end] { --fade-end:32px; }
 .cds-tabs-list { color: var(--cds-content-secondary); }
 .cds-tab { color: var(--cds-content-secondary); background: transparent; }
 .cds-tab:focus-visible { outline: 2px solid var(--cds-border-system); outline-offset: -2px; z-index: 3; }
@@ -18,17 +24,45 @@
 .cds-tabs-list[data-variant="standard"] > .cds-tab[data-active]::after { opacity:1; }
 .cds-tabs-list[data-variant="standard"][data-size="sm"] > .cds-tab { height:32px; padding:0 8px; gap:4px; font-size:12px; line-height:16px; }
 .cds-tabs-list[data-size="sm"][data-variant="standard"] [data-slot="tabs-icon"] > * { width:16px; height:16px; }
-[data-slot="tabs-scroll"][data-variant="folder"] { padding:0 32px 32px 0; margin:0 -32px -32px 0; }
-.cds-tabs-list[data-variant="folder"] { background:var(--cds-on-surface-subtle); border-radius:16px 16px 0 0; }
-.cds-tabs-list[data-variant="folder"] > .cds-tab { height:56px; padding:16px 24px; border-radius:16px 16px 0 0; }
-.cds-tabs-list[data-variant="folder"] > .cds-tab::after { content:""; position:absolute; left:calc(100% - 1px); bottom:0; width:30px; height:45.5px; mask-image:url('./assets/tabs/folder-curve.svg'); mask-size:100% 100%; background:transparent; pointer-events:none; }
-.cds-tabs-list[data-variant="folder"] > .cds-tab:hover { background:var(--cds-on-surface-action-hover); z-index:1; }
-.cds-tabs-list[data-variant="folder"] > .cds-tab:hover::after { background:var(--cds-on-surface-action-hover); }
-.cds-tabs-list[data-variant="folder"] > .cds-tab[data-active] { color:var(--cds-content-primary); background:var(--cds-on-surface-default); box-shadow:var(--cds-shadow-2xl); z-index:2; }
-.cds-tabs-list[data-variant="folder"] > .cds-tab[data-active]::after { background:var(--cds-on-surface-default); }
-.cds-tab[data-active] [data-slot="tabs-badge"] [data-slot="badge"] { background:var(--cds-brand-primary-on-surface-default); color:var(--cds-brand-primary-content-on-fill); }
+/* Folder (Figma tabs-folder-trigger): sm 32 / default 40 / lg 48. It never scrolls: tabs.tsx sets data-compact
+   (icons dropped), data-overflow (the rest is in the menu) and data-tight (even one tab must truncate). */
+[data-slot="tabs-more"] { display:none; }
+[data-slot="tabs-folder"][data-overflow] > [data-slot="tabs-more"] { display:inline-flex; z-index:0; }
+[data-slot="tabs-folder"] > [data-slot="tabs-list"] { z-index:1; }
+[data-slot="tabs-folder"][data-compact] .cds-tab[role="tab"]:has([data-slot="tabs-label"]) [data-slot="tabs-icon"] { display:none; }
+[data-slot="tabs-folder"] .cds-tab[data-in-menu] { display:none; }
+[data-slot="tabs-folder"][data-tight] > [data-slot="tabs-list"], [data-slot="tabs-folder"][data-tight] .cds-tab[role="tab"] { min-width:0; flex-shrink:1; }
+/* Folder panel (code only; TabsList `panel`): the content next to the list continues the selected tab, with the
+   tab's radius and shadow. The row lies over it and is cut at its lower edge, so no shadow crosses the joint.
+   Set --tabs-panel-pad on TabsContent to change the padding, for example 0px for a full-width table. */
+[data-slot="tabs"][data-orientation="horizontal"]:has(> [data-slot="tabs-folder"][data-panel] ~ [data-slot="tabs-content"]) { gap:0; }
+[data-slot="tabs"][data-orientation="horizontal"] > [data-slot="tabs-folder"][data-panel]:has(~ [data-slot="tabs-content"]) { z-index:1; clip-path:inset(-24px -24px 0 -24px); }
+[data-slot="tabs"][data-orientation="horizontal"] > [data-slot="tabs-folder"][data-panel] ~ [data-slot="tabs-content"] { --panel-r:12px; position:relative; padding:var(--tabs-panel-pad,16px); border-radius:var(--panel-r); background:var(--cds-on-surface-default); filter:drop-shadow(0 0 2px color-mix(in srgb,var(--cds-content-secondary) 10%,transparent)) drop-shadow(0 1px 8px color-mix(in srgb,var(--cds-content-secondary) 14%,transparent)); }
+[data-slot="tabs"][data-orientation="horizontal"] > [data-slot="tabs-folder"][data-panel][data-size="sm"] ~ [data-slot="tabs-content"] { --panel-r:8px; }
+[data-slot="tabs"][data-orientation="horizontal"] > [data-slot="tabs-folder"][data-panel][data-size="lg"] ~ [data-slot="tabs-content"] { --panel-r:16px; padding:var(--tabs-panel-pad,24px); }
+/* The first tab in the row runs straight down into the panel, so that corner is square. */
+[data-slot="tabs"][data-orientation="horizontal"] > [data-slot="tabs-folder"][data-panel]:not(:has(.cds-tab:not([data-in-menu]) ~ .cds-tab[data-active])) ~ [data-slot="tabs-content"] { border-top-left-radius:0; }
+.cds-tabs-list[data-variant="folder"] { --tab-h:40px; --tab-r:12px; --tab-pl:16px; --tab-gap:4px; --tab-icon:20px; --hover-y:4px; --hover-pad:4px; --curve-w:30px; --curve-seam:3px; --curve-in:20px; gap:4px; }
+.cds-tabs-list[data-variant="folder"][data-size="sm"] { --tab-h:32px; --tab-r:8px; --tab-pl:12px; --tab-icon:16px; --hover-y:2px; --curve-w:24px; --curve-seam:1px; --curve-in:16px; }
+.cds-tabs-list[data-variant="folder"][data-size="lg"] { --tab-h:48px; --tab-r:16px; --tab-gap:8px; --tab-icon:24px; --hover-y:6px; --hover-pad:6px; --curve-w:36px; --curve-in:24px; }
+.cds-tabs-list[data-variant="folder"] > .cds-tab { height:var(--tab-h); padding:0 8px 0 var(--tab-pl); gap:var(--tab-gap); }
+.cds-tabs-list[data-variant="folder"][data-size="sm"] > .cds-tab { font-size:12px; line-height:16px; }
+.cds-tabs-list[data-variant="folder"][data-size="lg"] > .cds-tab { font-size:16px; line-height:24px; }
+.cds-tabs-list[data-variant="folder"] [data-slot="tabs-icon"] { color:var(--cds-content-secondary); }
+.cds-tabs-list[data-variant="folder"] [data-slot="tabs-icon"] > * { width:var(--tab-icon); height:var(--tab-icon); }
+/* Stacking inside the list: hover pill, then the selected shape (later in the DOM), then the labels. */
+.cds-tabs-list[data-variant="folder"] > .cds-tab { z-index:auto; }
+.cds-tabs-list[data-variant="folder"] > .cds-tab:focus-visible { z-index:3; }
+.cds-tabs-list[data-variant="folder"] > .cds-tab::before { content:""; position:absolute; z-index:-1; inset:var(--hover-y) 0; border-radius:9999px; background:var(--cds-on-surface-action-hover); opacity:0; transition:opacity 150ms ease; pointer-events:none; }
+/* Hover pill around a count: the same space above, below and to the right of it (4 in sm and default, 6 in lg). 8 is the tab's right padding. */
+.cds-tabs-list[data-variant="folder"] > .cds-tab:has(> [data-slot="tabs-badge"])::before { right:calc(8px - var(--hover-pad)); }
+.cds-tabs-list[data-variant="folder"] > .cds-tab:hover:not([data-active],[data-disabled],[aria-disabled="true"])::before,
+.cds-tabs-list[data-variant="folder"] > .cds-tab[data-popup-open]::before { opacity:1; }
+.cds-tabs-list[data-variant="folder"] > .cds-tab[data-active] { color:var(--cds-content-primary); }
+.cds-tab[data-active] [data-slot="tabs-badge"] [data-slot="badge"] { background:var(--cds-brand-primary-on-surface-default); color:var(--cds-brand-primary-content-on-fill); box-shadow:var(--cds-glossy-fill); }
 .cds-tab[data-disabled], .cds-tab[aria-disabled="true"] { color:var(--cds-content-disabled)!important; background:var(--cds-on-surface-action-disabled)!important; cursor:not-allowed; }
 .cds-tab[data-disabled]::after { opacity:0!important; }
+.cds-tabs-list[data-variant="folder"] > .cds-tab:is([data-disabled],[aria-disabled="true"]) { background:transparent!important; }
 [data-slot="tabs"][data-orientation="vertical"] .cds-tabs-list { flex-direction:column; align-items:stretch; }
 [data-slot="tabs"][data-orientation="vertical"] .cds-tab { justify-content:flex-start; }
 [data-slot="tabs"][data-orientation="vertical"] .cds-tabs-list[data-variant="standard"] > .cds-tab::after { inset:0 0 0 auto; height:auto; width:2px; }
@@ -45,12 +79,23 @@
 .cds-tabs-list[data-variant="standard"] > .cds-tabs-indicator { top:auto; bottom:0; height:2px; transform:translateX(var(--active-tab-left)); background:var(--cds-brand-primary-on-surface-default); }
 .cds-tabs-list[data-variant="standard"] > .cds-tab::after { content:none; }
 [data-slot="tabs"][data-orientation="vertical"] .cds-tabs-list[data-variant="standard"] > .cds-tabs-indicator { top:0; bottom:auto; left:auto; right:0; width:2px; height:var(--active-tab-height); transform:translateY(var(--active-tab-top)); }
+/* Folder: surface, both curves and shadow are one shape, so they always move together. The shadow is
+   glossy/tab-selected, drawn as a filter so it follows the curves. */
+.cds-tabs-list[data-variant="folder"] > .cds-tabs-indicator { z-index:-1; background:var(--cds-on-surface-default); border-radius:var(--tab-r) 0 0 0; filter:drop-shadow(0 0 2px color-mix(in srgb,var(--cds-content-secondary) 10%,transparent)) drop-shadow(0 1px 8px color-mix(in srgb,var(--cds-content-secondary) 14%,transparent)); }
+.cds-tabs-list[data-variant="folder"] > .cds-tabs-indicator::before,
+.cds-tabs-list[data-variant="folder"] > .cds-tabs-indicator::after { content:""; position:absolute; top:0; height:100%; background:var(--cds-on-surface-default); }
+.cds-tabs-list[data-variant="folder"] > .cds-tabs-indicator::after { left:calc(100% - var(--curve-seam)); width:var(--curve-w); mask:url('./assets/tabs/folder-curve.svg') 0 0 / 100% 100% no-repeat; }
+.cds-tabs-list[data-variant="folder"] > .cds-tabs-indicator::before { left:calc(var(--curve-in) * -1); width:calc(var(--curve-in) + var(--tab-r)); mask:url('./assets/tabs/folder-curve-left.svg') 0 0 / var(--curve-w) 100% no-repeat, linear-gradient(black 0 0) right / calc(var(--curve-in) + var(--tab-r) - var(--curve-w) + 1px) 100% no-repeat; transition:opacity 350ms cubic-bezier(.4,0,.2,1); }
+/* Figma leftCurve: only a selected tab with another tab before it in the row curves on the left. */
+.cds-tabs-list[data-variant="folder"]:not(:has(> .cds-tab:not([data-in-menu]) ~ .cds-tab[data-active])) > .cds-tabs-indicator::before { opacity:0; }
+
 /* Keyboard selection stays immediate, including automatic activation. */
 .cds-tabs-list:has(:focus-visible) > .cds-tabs-indicator,
+.cds-tabs-list:has(:focus-visible) > .cds-tabs-indicator::before,
 .cds-tabs-list:has(:focus-visible) > .cds-tab,
 .cds-tabs-list:has(:focus-visible) > .cds-tab::after { transition:none; }
 @media (prefers-reduced-motion:reduce) {
-  .cds-tabs-indicator, .cds-tab, .cds-tab::after { transition:none; }
+  .cds-tabs-indicator, .cds-tabs-list > .cds-tabs-indicator::before, .cds-tab, .cds-tab::after, .cds-tabs-list > .cds-tab::before { transition:none; }
 }
 
 /* Keep the underline above the hovered tab surface. */

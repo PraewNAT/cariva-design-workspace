@@ -2,15 +2,15 @@
   "board": "frames.mock-dashboard",
   "scale": 1,
   "sourceHash": "62ef8093d540d874",
-  "takenAt": "2026-12-01T08:12:08.025Z",
+  "takenAt": "2026-12-30T16:29:05.042Z",
   "frames": {
     "dashboard-loading": {
       "file": "dashboard-loading.webp",
       "story": "products-mock-dashboard-prototypes-overview--loading",
       "w": 1280,
       "h": 800,
-      "pixelHash": "cd7aeaf325206404",
-      "takenAt": "2026-12-01T08:11:53.867Z",
+      "pixelHash": "7508ae7ad00855e8",
+      "takenAt": "2026-12-30T16:28:51.031Z",
       "controls": {}
     },
     "dashboard-loading-mobile": {
@@ -18,8 +18,8 @@
       "story": "products-mock-dashboard-prototypes-overview--loading",
       "w": 320,
       "h": 1120,
-      "pixelHash": "82680a2b46fc1cef",
-      "takenAt": "2026-12-01T08:11:55.156Z",
+      "pixelHash": "9d06874f3367c428",
+      "takenAt": "2026-12-30T16:28:52.243Z",
       "controls": {}
     },
     "dashboard-ready": {
@@ -27,8 +27,8 @@
       "story": "products-mock-dashboard-prototypes-overview--ready",
       "w": 1280,
       "h": 1504,
-      "pixelHash": "50dd470d97680822",
-      "takenAt": "2026-12-01T08:11:56.897Z",
+      "pixelHash": "efa153a87479b330",
+      "takenAt": "2026-12-30T16:28:53.816Z",
       "controls": {
         "7 วัน": [
           962,
@@ -49,8 +49,8 @@
       "story": "products-mock-dashboard-prototypes-overview--ready",
       "w": 320,
       "h": 3164,
-      "pixelHash": "1a2fa022bee1fa3f",
-      "takenAt": "2026-12-01T08:11:58.533Z",
+      "pixelHash": "e71dace7c5ccfa76",
+      "takenAt": "2026-12-30T16:28:55.326Z",
       "controls": {}
     },
     "dashboard-week": {
@@ -58,8 +58,8 @@
       "story": "products-mock-dashboard-prototypes-overview--week-view",
       "w": 1280,
       "h": 800,
-      "pixelHash": "c0e7faed02b9ff68",
-      "takenAt": "2026-12-01T08:12:00.097Z",
+      "pixelHash": "74bf1c8f8553eebb",
+      "takenAt": "2026-12-30T16:28:56.834Z",
       "controls": {
         "วันนี้": [
           894,
@@ -74,8 +74,8 @@
       "story": "products-mock-dashboard-prototypes-overview--week-view",
       "w": 320,
       "h": 1120,
-      "pixelHash": "5f9ffeef018041d8",
-      "takenAt": "2026-12-01T08:12:01.599Z",
+      "pixelHash": "06e2384277050470",
+      "takenAt": "2026-12-30T16:28:58.304Z",
       "controls": {}
     },
     "dashboard-er-queue": {
@@ -83,8 +83,8 @@
       "story": "products-mock-dashboard-prototypes-overview--er-queue",
       "w": 1280,
       "h": 1504,
-      "pixelHash": "f928d37ceffb06af",
-      "takenAt": "2026-12-01T08:12:03.211Z",
+      "pixelHash": "9ad9ae40940215c2",
+      "takenAt": "2026-12-30T16:28:59.856Z",
       "controls": {
         "ทันตกรรม": [
           336,
@@ -99,8 +99,8 @@
       "story": "products-mock-dashboard-prototypes-overview--er-queue",
       "w": 320,
       "h": 1840,
-      "pixelHash": "ab77f8e32b4b6545",
-      "takenAt": "2026-12-01T08:12:04.721Z",
+      "pixelHash": "3343ec377065059a",
+      "takenAt": "2026-12-30T16:29:01.310Z",
       "controls": {}
     },
     "dashboard-empty-queue": {
@@ -108,8 +108,8 @@
       "story": "products-mock-dashboard-prototypes-overview--empty-queue",
       "w": 1280,
       "h": 1504,
-      "pixelHash": "6f0513e8bc59db62",
-      "takenAt": "2026-12-01T08:12:06.350Z",
+      "pixelHash": "798d303eb0b30166",
+      "takenAt": "2026-12-30T16:29:02.839Z",
       "controls": {
         "ทั้งหมด": [
           104,
@@ -124,8 +124,8 @@
       "story": "products-mock-dashboard-prototypes-overview--empty-queue",
       "w": 320,
       "h": 1712,
-      "pixelHash": "356908fac2aafb31",
-      "takenAt": "2026-12-01T08:12:07.960Z",
+      "pixelHash": "bd82cf2e13b42650",
+      "takenAt": "2026-12-30T16:29:04.892Z",
       "controls": {}
     }
   }

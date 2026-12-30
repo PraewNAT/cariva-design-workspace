@@ -19,7 +19,7 @@ figma.connect(
   AppSidebarV2,
   "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7516-544",
   {
-    variant: { "collapsed": "false" },
+    variant: { "collapsed": "false", "variant": "sidebar" },
     example: () => (
       <SidebarV2Provider>
         <AppSidebarV2
@@ -41,10 +41,56 @@ figma.connect(
   AppSidebarV2,
   "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7516-544",
   {
-    variant: { "collapsed": "true" },
+    variant: { "collapsed": "true", "variant": "sidebar" },
     example: () => (
       <SidebarV2Provider defaultOpen={false}>
         <AppSidebarV2
+          sections={[
+            {
+              label: "Header 01",
+              items: [
+                { label: "Menu", icon: <GridViewRounded />, href: "/", active: true },
+              ],
+            },
+          ]}
+        />
+      </SidebarV2Provider>
+    ),
+  },
+);
+
+figma.connect(
+  AppSidebarV2,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7516-544",
+  {
+    variant: { "collapsed": "false", "variant": "floating" },
+    example: () => (
+      <SidebarV2Provider>
+        <AppSidebarV2
+          variant="floating"
+          sections={[
+            {
+              label: "Header 01",
+              items: [
+                { label: "Menu", icon: <GridViewRounded />, href: "/", active: true },
+              ],
+            },
+          ]}
+        />
+      </SidebarV2Provider>
+    ),
+  },
+);
+
+figma.connect(
+  AppSidebarV2,
+  "https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=7516-544",
+  {
+    variant: { "collapsed": "true", "variant": "floating" },
+    example: () => (
+      <SidebarV2Provider defaultOpen={false}>
+        <AppSidebarV2
+          variant="floating"
           sections={[
             {
               label: "Header 01",

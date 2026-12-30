@@ -51,11 +51,11 @@ export const Filled: Story = {
       (tags[0] as HTMLElement).offsetHeight,
       (tags[5] as HTMLElement).offsetHeight,
       (tags[10] as HTMLElement).offsetHeight,
-    ]).toEqual([20, 24, 36]);
+    ]).toEqual([20, 24, 28]);
     expect(getComputedStyle(tags[0]).paddingLeft).toBe("8px");
     expect(getComputedStyle(tags[10]).paddingLeft).toBe("12px");
     expect(rgb(tags[5])).toBe("rgb(23, 137, 250)");
-    expect(rgb(tags[6])).toBe("rgb(241, 245, 249)");
+    expect(rgb(tags[6])).toBe("rgb(226, 232, 240)");
     expect(rgb(tags[7])).toBe("rgb(220, 38, 38)");
     expect(rgb(tags[8])).toBe("rgb(4, 120, 87)");
     expect(rgb(tags[9])).toBe("rgb(217, 119, 6)");
@@ -70,7 +70,7 @@ export const Filled: Story = {
   },
 };
 
-/** Figma `tag` variant=outlined (default color only): transparent with a 1px `border/default` ring. */
+/** Figma `tag` variant=outlined (default color only): a light fill with the raised edge and no border. */
 export const Outlined: Story = {
   render: () => (
     <div className="flex items-center gap-3">
@@ -83,13 +83,14 @@ export const Outlined: Story = {
   ),
   play: async ({ canvasElement }) => {
     const t = canvasElement.querySelector('[data-slot="tag"]') as HTMLElement;
-    expect(rgb(t)).toBe("rgba(0, 0, 0, 0)");
-    expect(getComputedStyle(t).boxShadow).toContain("226, 232, 240");
+    expect(rgb(t)).toBe("rgb(248, 250, 252)");
+    expect(getComputedStyle(t).boxShadow).not.toContain("226, 232, 240");
+    expect(getComputedStyle(t).boxShadow).toContain("inset");
     expect(getComputedStyle(t).color).toBe("rgb(15, 23, 42)");
   },
 };
 
-/** Figma `tag` content=count: round counters 20 / 24 / 32. */
+/** Retired in Figma (`tag-legacy`): use `Badge variant="standard"`. Kept for screens that still use it. */
 export const Count: Story = {
   render: () => (
     <div className="flex flex-col gap-3">
@@ -142,21 +143,26 @@ export const WithIcons: Story = {
   },
 };
 
-/** Figma `tag-color`: eight accent families, height 20, `A02` fill and `A05` text. */
+/** Figma `tag-color`: eight accent families in 20 / 24 / 28, `A02` fill, `A05` text and a border fading downwards. */
 export const ColorTags: Story = {
   render: () => (
-    <div className="flex flex-wrap items-center gap-3">
-      {(Object.keys(tagColors) as (keyof typeof tagColors)[]).map((c) => (
-        <TagColor key={c} color={c} startIcon={<CheckRounded />}>
-          Label
-        </TagColor>
+    <div className="flex flex-col gap-4">
+      {sizes.map((size) => (
+        <div key={size} className="flex flex-wrap items-center gap-3">
+          {(Object.keys(tagColors) as (keyof typeof tagColors)[]).map((c) => (
+            <TagColor key={c} size={size} color={c} startIcon={<CheckRounded />}>
+              Label
+            </TagColor>
+          ))}
+        </div>
       ))}
     </div>
   ),
   play: async ({ canvasElement }) => {
     const tags = canvasElement.querySelectorAll('[data-slot="tag-color"]');
-    expect(tags.length).toBe(8);
-    expect((tags[0] as HTMLElement).offsetHeight).toBe(20);
+    expect(tags.length).toBe(24);
+    expect([0, 8, 16].map((i) => (tags[i] as HTMLElement).offsetHeight)).toEqual([20, 24, 28]);
+    expect(getComputedStyle(tags[1], "::before").backgroundImage).toContain("linear-gradient");
     expect(rgb(tags[0])).toBe("rgb(216, 240, 255)");
     expect(rgb(tags[1])).toBe("rgb(224, 242, 254)");
     expect(getComputedStyle(tags[1]).color).toBe("rgb(3, 105, 161)");

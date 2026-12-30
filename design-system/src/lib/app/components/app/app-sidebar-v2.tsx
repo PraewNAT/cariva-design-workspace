@@ -3,7 +3,6 @@ import * as React from "react";
 import { ChevronDownRounded } from "@/lib/app/components/app/icons";
 import { Button } from "@/lib/app/components/ui/button";
 import {
-  SidebarContent,
   SidebarFooter,
   SidebarGroup,
   SidebarHeader,
@@ -14,6 +13,7 @@ import {
 import {
   SidebarV2,
   SidebarV2Collapsible,
+  SidebarV2Content,
   SidebarV2GroupLabel,
   SidebarV2Menu,
   SidebarV2MenuButton,
@@ -127,6 +127,7 @@ function AppSidebarV2({
   logoMark = <img src={carivaMark} alt="Cariva" className="size-7" />,
   logoText = <img src={carivaWordmark} alt="" className="h-7 w-auto max-w-none" />,
   sections,
+  moreLabel,
   preferences,
   card,
   action,
@@ -139,6 +140,8 @@ function AppSidebarV2({
   /** Name beside the symbol. It fades out while collapsed. */
   logoText?: React.ReactNode;
   sections: AppSidebarV2Section[];
+  /** Text of the button that shows until the first scroll when menus are hidden below. */
+  moreLabel?: string;
   /** Language and theme switches. Hidden while collapsed. */
   preferences?: React.ReactNode;
   /** Product content above the main button, such as `SidebarV2CreditCard`. Hidden while collapsed. */
@@ -178,7 +181,7 @@ function AppSidebarV2({
           />
         ) : null}
       </SidebarHeader>
-      <SidebarContent className="w-full gap-3">
+      <SidebarV2Content moreLabel={moreLabel}>
         {sections.map((section, i) => (
           <React.Fragment key={section.label ?? i}>
             {i > 0 ? <SidebarV2Separator /> : null}
@@ -234,7 +237,7 @@ function AppSidebarV2({
             </SidebarGroup>
           </React.Fragment>
         ))}
-      </SidebarContent>
+      </SidebarV2Content>
       {preferences || card || action || account ? (
         <SidebarFooter className="w-full gap-3 p-0">
           {preferences ? (

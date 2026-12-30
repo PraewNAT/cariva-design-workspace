@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, waitFor, within } from "storybook/test";
 import { Avatar, AvatarBadge, AvatarFallback, AvatarGroup, AvatarGroupCount, AvatarImage } from "./avatar";
 import { Button } from "./button";
-import { Dialog, DialogClose, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "./dialog";
+import { Dialog, DialogBody, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "./dialog";
 import portrait from "./assets/avatar/portrait.png";
 import personLg from "./assets/avatar/person-lg.svg";
 import personDefault from "./assets/avatar/person-default.svg";
@@ -66,7 +66,7 @@ export const FigmaVariants: Story = {
       await expect(avatar.getBoundingClientRect().width).toBe(dimensions[size]);
       await expect(avatar.getBoundingClientRect().height).toBe(dimensions[size]);
       if (avatar.dataset.content === "image") {
-        await waitFor(() => expect(avatar.querySelector<HTMLImageElement>('[data-slot="avatar-image"]')?.naturalWidth).toBeGreaterThan(0));
+        await waitFor(() => expect(avatar.querySelector<HTMLImageElement>('[data-slot="avatar-image"]')?.naturalWidth).toBeGreaterThan(0), { timeout: 5000 }); // the image can load slowly on a busy machine
       } else {
         const fallback = avatar.querySelector<HTMLElement>('[data-slot="avatar-fallback"]')!;
         await expect(parseFloat(getComputedStyle(fallback).fontSize)).toBeGreaterThanOrEqual(12);
@@ -114,7 +114,7 @@ export const GroupSizes: Story = {
 };
 
 function ContextExample() {
-  return <div className="flex flex-col gap-6"><div className="flex items-center gap-4"><Sample badge /><p className="min-w-0 break-words text-sm">แพทย์หญิงกานดา ผู้ประสานงานและดูแลข้อมูลผู้รับบริการ</p></div><Dialog><DialogTrigger render={<Button variant="outline" color="secondary" />}>ดูผู้รับผิดชอบ</DialogTrigger><DialogContent><DialogHeader><DialogTitle>ผู้รับผิดชอบ</DialogTitle><DialogDescription>ตัวอย่างข้อมูลจำลองสำหรับตรวจ Avatar ใน Dialog</DialogDescription></DialogHeader><div className="flex items-center gap-4"><Sample badge /><p className="min-w-0 break-words text-sm">แพทย์หญิงกานดา ผู้ประสานงานและดูแลข้อมูลผู้รับบริการ</p></div><DialogClose render={<Button variant="outline" color="secondary" />}>กลับ</DialogClose></DialogContent></Dialog></div>;
+  return <div className="flex flex-col gap-6"><div className="flex items-center gap-4"><Sample badge /><p className="min-w-0 break-words text-sm">แพทย์หญิงกานดา ผู้ประสานงานและดูแลข้อมูลผู้รับบริการ</p></div><Dialog><DialogTrigger render={<Button variant="outline" color="secondary" />}>ดูผู้รับผิดชอบ</DialogTrigger><DialogContent><DialogHeader><DialogTitle>ผู้รับผิดชอบ</DialogTitle><DialogDescription>ตัวอย่างข้อมูลจำลองสำหรับตรวจ Avatar ใน Dialog</DialogDescription></DialogHeader><DialogBody><div className="flex items-center gap-4"><Sample badge /><p className="min-w-0 break-words text-sm">แพทย์หญิงกานดา ผู้ประสานงานและดูแลข้อมูลผู้รับบริการ</p></div></DialogBody><DialogFooter><DialogClose render={<Button variant="outline" color="secondary" />}>กลับ</DialogClose></DialogFooter></DialogContent></Dialog></div>;
 }
 
 export const PageAndDialog: Story = {

@@ -4,7 +4,7 @@ import { expect, waitFor, within } from "storybook/test";
 import { Combobox, ComboboxContent, ComboboxEmpty, ComboboxInput, ComboboxItem, ComboboxList } from "./combobox";
 import { Field, FieldError, FieldGroup, FieldLabel } from "./field";
 import { Button } from "./button";
-import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "./dialog";
+import { Dialog, DialogBody, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "./dialog";
 
 const groups = ["ตับ", "ไต", "เลือด"];
 type Size = "default" | "lg";
@@ -156,7 +156,7 @@ function DialogExample() {
       <DialogTrigger render={<Button variant="outline" color="secondary" />}>เปิดเลือกกลุ่ม</DialogTrigger>
       <DialogContent>
         <DialogHeader><DialogTitle>เลือกกลุ่มการตรวจ</DialogTitle><DialogDescription>ข้อมูลจำลองสำหรับตรวจ Combobox ใน Dialog</DialogDescription></DialogHeader>
-        <Example label="กลุ่มใน Dialog" />
+        <DialogBody><Example label="กลุ่มใน Dialog" /></DialogBody>
       </DialogContent>
     </Dialog>
   </div>;
