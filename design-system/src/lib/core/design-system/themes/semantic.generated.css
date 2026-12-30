@@ -255,5 +255,19 @@
   --cds-glow-warning: 0px 0px 4px 0px rgba(217, 119, 6, 0.36);
   --cds-glow-info: 0px 0px 4px 0px rgba(2, 132, 199, 0.36);
   --cds-glow-default: 0px 0px 4px 0px rgba(241, 245, 249, 0.36);
+  --cds-glossy-fill: inset 0px 4px 6px 0px rgba(255, 255, 255, 0.3), inset 0px 1px 2px 0px rgba(255, 255, 255, 0.3), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.1), 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+  --cds-glossy-fill-xs: inset 0px 1px 2px 0px rgba(255, 255, 255, 0.35), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.1), 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+  --cds-glossy-neutral: inset 0px 4px 7px 0px rgba(255, 255, 255, 0.7), inset 0px 0px 3px 0px rgba(255, 255, 255, 0.4), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.07), 0px 1px 2px 0px rgba(0, 0, 0, 0.08);
+  --cds-glossy-neutral-xs: inset 0px 2px 3px 0px rgba(255, 255, 255, 0.7), inset 0px 0px 1px 0px rgba(255, 255, 255, 0.4), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.07), 0px 1px 2px 0px rgba(0, 0, 0, 0.08);
+  --cds-glossy-tint: inset 0px 2px 2px 0px rgba(255, 255, 255, 0.35), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.06), 0px 1px 2px 0px rgba(0, 0, 0, 0.08);
+  --cds-glossy-raised-neutral: 0px 1px 2px 0px rgba(15, 23, 41, 0.05);
+  --cds-glossy-raised-neutral-hover: inset 0px 0px 10px 0px rgba(51, 65, 85, 0.1), inset 0px 0px 2px 0px rgba(51, 65, 85, 0.22), inset 0px -1px 1px 0px rgba(51, 65, 85, 0.18), 0px 1px 3px 0px rgba(0, 0, 0, 0.04);
+  --cds-glossy-raised-neutral-pressed: inset 0px 2px 5px 0px rgba(0, 0, 0, 0.12), inset 0px 0px 2px 0px rgba(0, 0, 0, 0.06);
+  --cds-glossy-raised-primary: inset 0px 8px 14px 0px rgba(255, 255, 255, 0.3), inset 0px 0px 8px 0px rgba(255, 255, 255, 0.22), inset 0px 1px 2px 0px rgba(255, 255, 255, 0.3), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.1), 0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+  --cds-glossy-raised-primary-hover: inset 0px 8px 14px 0px rgba(255, 255, 255, 0.3), inset 0px 0px 8px 0px rgba(255, 255, 255, 0.22), inset 0px 1px 2px 0px rgba(255, 255, 255, 0.3), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.1), 0px 4px 10px 0px rgba(23, 137, 250, 0.22), 0px 1px 3px 0px rgba(0, 0, 0, 0.08);
+  --cds-glossy-raised-primary-pressed: inset 0px 2px 6px 0px rgba(0, 0, 0, 0.28), inset 0px 0px 2px 0px rgba(0, 0, 0, 0.12);
+  --cds-glossy-elevated: inset 0px -2px 6px 0px rgba(0, 0, 0, 0.05), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.1), inset 0px 0px 2px 0px rgba(0, 0, 0, 0.07), 0px 1px 3px 0px rgba(0, 0, 0, 0.06);
+  --cds-glossy-elevated-hover: inset 0px -2px 6px 0px rgba(0, 0, 0, 0.05), inset 0px -1px 1px 0px rgba(0, 0, 0, 0.1), inset 0px 0px 2px 0px rgba(0, 0, 0, 0.07), 0px 4px 10px 0px rgba(51, 65, 85, 0.22), 0px 1px 3px 0px rgba(0, 0, 0, 0.08);
+  --cds-glossy-tab-selected: 0px 0px 2px 0px rgba(51, 65, 85, 0.1), 0px 1px 8px 0px rgba(51, 65, 85, 0.14);
   --decorative-gradient: radial-gradient(ellipse 50% 130% at 50% 50%, #19245000 0%, #1789fa 75%, #55ebff 100%);
 }

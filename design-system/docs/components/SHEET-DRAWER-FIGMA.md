@@ -1,5 +1,14 @@
 # Sheet (Figma Drawer page) — Figma specification
 
+## Update 30 December 2026: floating panel
+
+Current look. Where the older sections below differ, this section is right.
+
+- `right`, `left` and `top` float 12 from the screen edge, 8 below 640px. Radius 24 on every corner, 1px `border/default` on all four sides. On phones the panel fills the width except those 8.
+- `bottom` is still the Bottom Sheet and has not changed.
+- Motion, every side including Bottom Sheet and the mobile Sidebar: the panel slides in from fully outside the screen, 450ms in and 300ms out, `cubic-bezier(0.32, 0.72, 0, 1)`, and the backdrop fades with it. Reduced motion only fades. Figma does not define it.
+- `flush` (code only) keeps the panel against the edge with square corners. The mobile Sidebar uses it, so it looks as before.
+
 Read from Figma on 26 November 2026: [Drawer](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=4497-77575) (Cariva Core Design System file). The mobile Bottom Sheet (header with a decorative color) is in [SHEET-FIGMA.md](SHEET-FIGMA.md)
 
 ## Sets in Figma (renamed; original names backed up in plugin data `oldName_2026-11-26` / `oldNames_2026-11-26`)

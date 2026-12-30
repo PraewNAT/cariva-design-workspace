@@ -3,64 +3,68 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "cn";
 import * as React from "react";
 
+/** White to light grey with a 1px inside border at rest; the border gives way to an inner shade on hover and press. */
+const raisedNeutral =
+  "bg-linear-to-b from-[var(--cds-on-surface-default)] to-[var(--cds-on-surface-subtle)] shadow-[inset_0_0_0_1px_var(--cds-border-default),var(--cds-glossy-raised-neutral)] hover:bg-none hover:shadow-[var(--cds-glossy-raised-neutral-hover)] active:bg-none active:shadow-[var(--cds-glossy-raised-neutral-pressed)]";
+
 /**
- * Figma `chip` (docs/components/CHIP-FIGMA.md): a pill-shaped action chip.
- * size default = 32px (text 14/20), sm = 24px (text 12/16); variant filled / outlined /
- * surface; color default / primary. `thumbnail` (e.g. an Avatar) shows before the label and
- * `onDelete` adds the cancel button. Hover and pressed are CSS; pressed adds `shadow/sm`.
+ * Figma `chip` (docs/components/CHIP-FIGMA.md): a raised action chip, radius 12 in every product mode.
+ * size default = 32px (text 14/20), sm = 24px (text 12/16); color default / primary (selected).
+ * `thumbnail` (e.g. an Avatar) shows before the label and `onDelete` adds the cancel button. Hover and
+ * pressed are CSS.
  */
 const chipVariants = cva(
-  "group/chip inline-flex w-fit items-center rounded-full p-1 text-[var(--cds-content-primary)] transition-colors select-none has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[var(--cds-border-system)] active:shadow-[var(--cds-shadow-sm)] data-[disabled]:shadow-none data-[disabled]:cursor-not-allowed data-[disabled]:text-[var(--cds-content-disabled)]",
+  "group/chip inline-flex w-fit items-center rounded-[12px] p-1 text-[var(--cds-content-primary)] transition-[color,background-color,box-shadow] select-none has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[var(--cds-border-system)]",
   {
     variants: {
       size: { default: "h-8", sm: "h-6" },
-      variant: { filled: "", outlined: "ring-1 ring-inset", surface: "" },
+      /** @deprecated `outlined` and `surface` are retired in Figma (`chip-legacy`): use `filled`. */
+      variant: { filled: "", outlined: "", surface: "" },
       color: { default: "", primary: "" },
+      disabled: {
+        true: "cursor-not-allowed bg-[var(--cds-on-surface-action-disabled)] text-[var(--cds-content-disabled)]",
+        false: "",
+      },
     },
     compoundVariants: [
       {
-        variant: "filled",
+        variant: ["filled", "outlined"],
         color: "default",
-        class:
-          "bg-[var(--cds-on-surface-subtle)] hover:bg-[var(--cds-on-surface-action-hover)] active:bg-[var(--cds-on-surface-action-pressed)]",
+        disabled: false,
+        class: cn(raisedNeutral, "hover:bg-[var(--cds-neutral-on-surface-subtle)] active:bg-[var(--cds-neutral-on-surface-muted)]"),
       },
       {
         variant: "filled",
         color: "primary",
+        disabled: false,
         class:
-          "bg-[var(--cds-brand-primary-on-surface-default)] text-[var(--cds-brand-primary-content-on-fill)] hover:bg-[var(--cds-brand-primary-on-surface-hover)] active:bg-[var(--cds-brand-primary-on-surface-pressed)]",
-      },
-      {
-        variant: "outlined",
-        color: "default",
-        class:
-          "ring-[var(--cds-border-default)] hover:bg-[var(--cds-on-surface-action-hover)] active:bg-[var(--cds-on-surface-action-pressed)]",
+          "bg-[var(--cds-brand-primary-on-surface-default)] text-[var(--cds-brand-primary-content-on-fill)] shadow-[var(--cds-glossy-raised-primary)] hover:bg-[var(--cds-brand-primary-on-surface-hover)] hover:shadow-[var(--cds-glossy-raised-primary-hover)] active:bg-[var(--cds-brand-primary-on-surface-pressed)] active:shadow-[var(--cds-glossy-raised-primary-pressed)]",
       },
       {
         variant: "outlined",
         color: "primary",
-        class:
-          "text-[var(--cds-brand-primary-content-default)] ring-[var(--cds-brand-primary-border-default)] hover:bg-[var(--cds-brand-primary-on-surface-subtle)] active:bg-[var(--cds-brand-primary-on-surface-subtle)]",
+        disabled: false,
+        class: cn(raisedNeutral, "text-[var(--cds-brand-primary-content-default)] hover:bg-[var(--cds-brand-primary-on-surface-subtle)] active:bg-[var(--cds-brand-primary-on-surface-muted)] active:text-[var(--cds-brand-primary-content-strong)]"),
       },
       {
         variant: "surface",
-        color: "default",
+        disabled: false,
         class:
-          "bg-[var(--cds-on-surface-default)] hover:bg-[var(--cds-on-surface-action-hover)] active:bg-[var(--cds-on-surface-action-pressed)]",
+          "bg-[var(--cds-on-surface-default)] shadow-[var(--cds-glossy-elevated)] hover:shadow-[var(--cds-glossy-elevated-hover)] active:bg-[var(--cds-on-surface-action-pressed)] active:shadow-[var(--cds-glossy-raised-neutral-pressed)]",
       },
       {
         variant: "surface",
         color: "primary",
-        class:
-          "bg-[var(--cds-on-surface-default)] text-[var(--cds-brand-primary-content-default)] hover:bg-[var(--cds-brand-primary-on-surface-subtle)] active:bg-[var(--cds-brand-primary-on-surface-subtle)]",
+        disabled: false,
+        class: "text-[var(--cds-brand-primary-content-default)]",
       },
     ],
-    defaultVariants: { size: "default", variant: "filled", color: "default" },
+    defaultVariants: { size: "default", variant: "filled", color: "default", disabled: false },
   }
 );
 
 type ChipProps = Omit<React.ComponentProps<"span">, "color" | "children"> &
-  VariantProps<typeof chipVariants> & {
+  Omit<VariantProps<typeof chipVariants>, "disabled"> & {
     children: React.ReactNode;
     thumbnail?: React.ReactNode;
     /** Adds the delete (cancel) button. */
@@ -98,11 +102,7 @@ function Chip({
       data-color={color}
       data-disabled={disabled ? "" : undefined}
       className={cn(
-        chipVariants({ size, variant, color }),
-        disabled &&
-          (variant === "outlined"
-            ? "ring-[var(--cds-border-default)] hover:bg-transparent active:bg-transparent"
-            : "bg-[var(--cds-on-surface-action-disabled)] hover:bg-[var(--cds-on-surface-action-disabled)] active:bg-[var(--cds-on-surface-action-disabled)]"),
+        chipVariants({ size, variant, color, disabled: Boolean(disabled) }),
         className
       )}
       {...props}
@@ -123,7 +123,7 @@ function Chip({
         disabled={disabled}
         onClick={onClick}
         className={cn(
-          "flex items-center rounded-full px-1 font-medium outline-none disabled:cursor-not-allowed",
+          "flex items-center rounded-[8px] px-1 font-medium outline-none disabled:cursor-not-allowed",
           sm ? "h-4 text-xs leading-4" : "h-6 text-sm leading-5"
         )}
       >
@@ -142,7 +142,8 @@ function Chip({
             sm ? "size-4" : "size-6"
           )}
         >
-          <CancelFilled className={sm ? "size-3.5" : "size-5"} />
+          {/* Figma fades the icon, not its colour: 26% on neutral, 70% on primary, in every state. */}
+          <CancelFilled className={cn(sm ? "size-4" : "size-6", color === "primary" ? "opacity-70" : "opacity-26")} />
         </button>
       ) : null}
     </span>

@@ -23,7 +23,7 @@ const descCls = "text-sm leading-5 text-[var(--cds-content-secondary)]";
 
 function Tag({ children }: { children: React.ReactNode }) {
   return children ? (
-    <Badge variant="standard" color="success" className="w-fit px-2">
+    <Badge variant="standard" size="sm" color="success" className="w-fit px-2">
       {children}
     </Badge>
   ) : null;

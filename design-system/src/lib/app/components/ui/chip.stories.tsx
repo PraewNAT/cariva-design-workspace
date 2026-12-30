@@ -20,7 +20,7 @@ const meta = {
     docs: {
       description: {
         component:
-          "Chip ตาม Figma `chip` (เดิม crv-chip-action): variant filled/outlined/surface, color default/primary, size default/sm, thumbnail และ onDelete ยังไม่มีเงาตอน pressed ดู docs/components/CHIP-FIGMA.md",
+          "Chip ตาม Figma `chip` (เดิม crv-chip-action): ผิวนูน มุม 12 ทุกโหมด, color default/primary, size default/sm, thumbnail และ onDelete; variant outlined/surface เลิกใช้แล้ว (chip-legacy) ให้ใช้ filled ดู docs/components/CHIP-FIGMA.md",
       },
     },
   },
@@ -34,13 +34,13 @@ export const Default: Story = {
     const c = canvasElement.querySelector('[data-slot="chip"]') as HTMLElement;
     const r = c.getBoundingClientRect();
     await expect(Math.round(r.height)).toBe(32);
-    await expect(getComputedStyle(c).borderTopLeftRadius).not.toBe("0px");
-    await expect(getComputedStyle(c).backgroundColor).toBe(
-      "rgb(248, 250, 252)"
-    );
+    await expect(getComputedStyle(c).borderTopLeftRadius).toBe("12px");
+    await expect(getComputedStyle(c).backgroundImage).toContain("rgb(248, 250, 252)");
+    await expect(getComputedStyle(c).boxShadow).toContain("226, 232, 240");
   },
 };
 
+/** Only `filled` is current. `outlined` and `surface` are retired in Figma (`chip-legacy`) and kept for existing screens. */
 export const Variants: Story = {
   render: () => (
     <div className="flex flex-col gap-3">
@@ -66,7 +66,7 @@ export const Variants: Story = {
       "rgb(241, 245, 249)"
     );
     await expect(getComputedStyle(chips[4]).boxShadow).toContain(
-      "139, 216, 255"
+      "226, 232, 240"
     );
   },
 };
@@ -113,7 +113,27 @@ export const ThumbnailAndDelete: Story = {
   },
 };
 
-/** Figma: pressed adds shadow/sm (CSS :active, checked by hand); disabled keeps no shadow. */
+/** The delete icon stays quiet: 26% on neutral, 70% on primary (Figma `cancel` layer). */
+export const Deletable: Story = {
+  render: () => (
+    <div className="flex flex-col gap-3">
+      {(["default", "sm"] as const).map((size) => (
+        <div key={size} className="flex items-center gap-3">
+          <Chip size={size} onDelete={fn()}>Chip</Chip>
+          <Chip size={size} color="primary" onDelete={fn()}>Chip</Chip>
+          <Chip size={size} disabled onDelete={fn()}>Chip</Chip>
+        </div>
+      ))}
+    </div>
+  ),
+  play: async ({ canvasElement }) => {
+    const icons = [...canvasElement.querySelectorAll('[data-slot="chip-delete"] svg')];
+    await expect(icons.map((icon) => getComputedStyle(icon).opacity)).toEqual(["0.26", "0.7", "0.26", "0.26", "0.7", "0.26"]);
+    await expect(icons.map((icon) => icon.getBoundingClientRect().width)).toEqual([24, 24, 24, 16, 16, 16]);
+  },
+};
+
+/** Raised at rest (hover and pressed are CSS, checked by hand); disabled is flat. */
 export const PressedShadow: Story = {
   render: () => (
     <div className="flex gap-3">
@@ -125,7 +145,7 @@ export const PressedShadow: Story = {
     const [a, b] = canvasElement.querySelectorAll(
       '[data-slot="chip"]'
     ) as NodeListOf<HTMLElement>;
-    await expect(getComputedStyle(a).boxShadow).not.toContain("30, 58, 138");
-    await expect(getComputedStyle(b).boxShadow).not.toContain("30, 58, 138");
+    await expect(getComputedStyle(a).boxShadow).toContain("15, 23, 41");
+    await expect(getComputedStyle(b).boxShadow).toBe("none");
   },
 };

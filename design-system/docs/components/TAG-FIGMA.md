@@ -1,5 +1,19 @@
 # Tag — Figma specification
 
+## Update 30 December 2026: soft raised look, three sizes
+
+Current look. Where the older sections below differ, this section is right.
+
+| Part | Value |
+|---|---|
+| Sizes, `Tag` and `TagColor` | sm 20, default 24, lg 28 (lg was 36); lg text 14/20 |
+| Filled | same fills with a light top edge and a small shadow: `--cds-glossy-fill` / `--cds-glossy-fill-xs`; secondary fill is now `neutral/on-surface/default` |
+| Outlined | light fill `neutral/on-surface/subtle`, **no border** |
+| `TagColor` | `size` added (default 24); 1px border in the text colour, 20% at the top to 0% at the bottom |
+| `content="count"` | retired (`tag-legacy` 7606:1109). Use `Badge variant="standard"`. The code still accepts it |
+
+Existing `TagColor` uses (Mira recorder, Mock HosXP) were given `size="sm"`, so they keep height 20.
+
 Read from Figma on 26 November 2026: [Tag](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=3918-824) (Cariva Core Design System file). The user confirmed the names as proposed by Claude. This page already has a `Documentation Card` frame; prop names and numbers that were wrong against the real Figma were fixed (original text backed up in `docText_2026-11-26`)
 
 ## Sets in Figma (renamed; original names backed up in plugin data `oldName_2026-11-26`)

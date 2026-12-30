@@ -1,5 +1,17 @@
 # Badge · Figma → code
 
+## Update 30 December 2026: three sizes, soft raised look
+
+Current look. Where the older sections below differ, this section is right.
+
+| `size` | dot | standard | text |
+|---|---|---|---|
+| `sm` | 8 | 20 | 12/16 |
+| `default` | 10 | 24 | 12/16 |
+| `lg` | 12 | 28 | 14/20 |
+
+`size` applies to `dot` and `standard` and defaults to `default`, so a badge without `size` is now larger than before; the badges in ContentCard, TooltipWithAction, Standard and Pills tabs keep `sm`. Shadows are `--cds-glossy-*`; `glow` is added on top. `color="default"` uses `neutral/on-surface/subtle` in `standard` and `neutral/on-surface/default` in `dot`.
+
 > Figma documentation follow-up, 26 November 2026: [updated documentation](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-Core-Design-System?node-id=4716-57628). Earlier statements about Figma docs being pending describe the code-only audit pass. Documentation is now updated; runtime audit gaps remain unchanged. See FIGMA-DOCUMENTATION.md.
 
 
@@ -20,7 +32,7 @@ Source: [Badge page](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt/Cariva-
 
 The existing variants `default`, `secondary`, `destructive`, `outline`, `ghost`, `link` keep their existing recipe. Not passing a variant still gives the existing default text badge; it does not change to a dot like the Figma default. The new color axis does not change the colors of the legacy variants. Keeps `render`, forwarded props/events/ref and Base UI useRender/mergeProps. The name `color=default` means the sunken fill in dot/standard, while `variant=default` means the existing text badge.
 
-`dot` does not render children so that no text sits in the 8px circle. The caller must provide an accessible description, e.g. role img + aria-label, or aria-hidden if there is adjacent status text. Do not convey meaning by color alone. No focus/tabindex is added to an informational Badge; use `render={<a ... />}` when a link is needed and give it an accessible name from context.
+`dot` does not render children so that no text sits in the 8px circle. The caller must provide an accessible description, e.g. role img + aria-label, or aria-hidden if there is adjacent status text. Do not convey meaning by color alone. Badge only shows information and is not clickable: put the link or button on the item it belongs to, or use Chip when the label itself must be clickable.
 
 ## Visual specification
 
@@ -36,7 +48,8 @@ The existing variants `default`, `secondary`, `destructive`, `outline`, `ghost`,
 | success | status/success/on-surface/default | status/success/content/on-fill |
 | warning | status/warning/on-surface/default | status/warning/content/on-fill |
 | info | status/info/on-surface/default | status/info/content/on-fill |
-| default | on-surface/sunken | content/primary |
+| default, standard | neutral/on-surface/subtle + glossy/tint (same surface as Tag outlined, since 31 December 2026) | content/secondary |
+| default, dot | neutral/on-surface/default | none |
 
 Checked the actual bindings of all 6 standard colors: the generated context that shows the word success for every status was a wrong label from the tool. The real Figma binds status/error, success, warning, info correctly by role, so the existing semantic tokens are used and the variables and generated theme are not changed. It is not claimed that the color pairs pass AA just because tokens exist; primary/warning/info use white on-fill per Figma and the contrast is reported separately without override.
 
@@ -47,10 +60,9 @@ Checked the actual bindings of all 6 standard colors: the generated context that
 <Badge variant="standard" color="default">99+</Badge>
 <Badge variant="dot" color="error" role="img" aria-label="มีรายการแจ้งเตือนผิดพลาด" />
 <Badge variant="dot" color="success" aria-hidden="true" />
-<Badge variant="standard" color="success" render={<a href="/notifications" />}>3</Badge>
 ```
 
-The link is a composition example, not a route created in the repo. The link story uses a simulated local anchor and checks keyboard focus. (The Thai `aria-label` in the example above, `มีรายการแจ้งเตือนผิดพลาด`, is sample UI copy meaning "There is an error notification item".)
+(The Thai `aria-label` in the example above, `มีรายการแจ้งเตือนผิดพลาด`, is sample UI copy meaning "There is an error notification item".)
 
 ## Consumers and coverage
 

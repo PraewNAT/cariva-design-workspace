@@ -27,7 +27,7 @@ Scope: dot/count in all 6 colors, 0/1/12/99+/9999, legacy variants, page/portal,
 | — | Could not check | Every Product/font mode and automatic Figma pixel parity | Checked only this checkout | Check when scope is added |
 | — | Pass | dot 8px, standard 20px/min 20, typography 12/16 Medium 500, padding 4/2px; actual bindings match all 6 colors | Figma read-only, FigmaVariants, render measurements | Keep the agreed values |
 | — | Pass | Multi-digit counts expand, are not clipped, 0 is not hidden and 99+ is not truncated by itself; no text rendered inside the dot | CountContent, `badge.tsx:56` | The caller sets the count/label |
-| — | Pass | Page/portal geometry and typography match; Dialog returns focus and the link receives keyboard focus | PageAndDialog | No further fixes needed |
+| — | Pass | Page/portal geometry and typography match; Dialog returns focus and the link receives keyboard focus | PageAndDialog | No further fixes needed. 2026-12-30: the link example and its focus check were removed because Badge is not clickable |
 | — | Pass | Mobile 320px does not overflow, text ≥12px; legacy variants/Stepper/catalog regression passes | MobileThai, Default, LegacyVariants, Steps | No further fixes needed |
 | — | Pass | build/migration, tokens, Storybook build, coverage 39/39, diff check pass; lint has no errors | output logs; Fast Refresh warning from the existing exported badgeVariants | Do not split files outside the scope |
 

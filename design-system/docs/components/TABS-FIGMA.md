@@ -1,5 +1,24 @@
 # Tabs — Figma to code (Draft, 2026-11-26)
 
+## Update 30 December 2026: Folder redrawn, three sizes
+
+Current look. Where the older sections below differ, this section is right. Standard and Pills are unchanged.
+
+| `size` | height | padding left / right | gap | icon | text | radius | count |
+|---|---|---|---|---|---|---|---|
+| `sm` | 32 | 12 / 8 | 4 | 16 | 12/16 | 8 | 20 |
+| `default` | 40 (was 56) | 16 / 8 | 4 | 20 | 14/20 | 12 | 24 |
+| `lg` | 48 | 16 / 8 | 8 | 24 | 16/24 | 16 | 24 |
+
+- There is no tray fill. The count is a `badge` (Figma property `showBadge`, was `showTag`), selected `primary`, otherwise `default`, with the badge's own padding.
+- Standard and Pills: tabs wider than their container scroll sideways. The selected tab scrolls into view and the side that hides more tabs fades over 32px; there is no scrollbar (code only; Figma does not define it).
+- Folder never scrolls (31 December 2026, the user chose this over scrolling; the button is `tabs-folder-more` `7675:609` in Figma, turned on with `showMore`). By the width of its own container it first drops the icons (counts stay; a tab without a label keeps its icon), then moves the tabs that do not fit into a "เพิ่มเติม" menu that shows how many are in it. The selected tab always stays in the row, so one picked from the menu comes up in the last place and keeps it until another is picked from the menu. `moreLabel` on `TabsList` changes the menu's label. `stretch` and vertical lists have no menu.
+- Content panel (31 December 2026; Figma `tabs-folder-panel` `7675:850`, with `Tabs` and `Content` slots; `tabs-folder` `4725:21088` is the version without it): in a horizontal folder, the `TabsContent` next to `TabsList` is a white panel that continues the selected tab, with no gap. Radius 8 / 12 / 16 and padding 16 / 16 / 24 by size; same shadow as the tab. Its top left corner is square while the first tab is selected. Set `panel={false}` on `TabsList` when the content brings its own cards or table. Set `--tabs-panel-pad` on `TabsContent` to change the padding. Place it on `on-surface/subtle` or `sunken`; on white only the soft shadow shows its edge. `TabsContent` must be a direct sibling of `TabsList`.
+- The selected surface, both curves and the shadow are one shape that slides to the selected tab in 350ms, as Pills does. Keyboard selection and reduced motion skip it.
+- The selected tab is `on-surface/default` with a curve on the right, and one on the left too when it is not the first tab (Figma `leftCurve`; automatic in code).
+- Hover is a pill behind the label, centred: 28 high in `sm`, 32 in `default`, 36 in `lg`. Around a count it leaves the same space above, below and to the right (4 / 4 / 6). Changed in code and in the Figma `tabs-folder-trigger` hover variants on 31 December 2026. Without a count, code keeps 8 on the right; the Figma variant keeps 4 / 4 / 6.
+- The selected shadow is a CSS filter with the values of Figma `glossy/tab-selected`, so it follows the curves.
+
 Source: [Tabs page](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=3875-4437). Updated mapped [Figma documentation](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=4838-64978) in place using Document Template `4537:130394` / Blocks `4537:130684`. All 27 specimens remain linked instances; template block containers alone are detached. Main component property APIs and variant geometry are unchanged (five sets plus standalone Folder).
 
 | Family / source | Code recipe | Geometry |

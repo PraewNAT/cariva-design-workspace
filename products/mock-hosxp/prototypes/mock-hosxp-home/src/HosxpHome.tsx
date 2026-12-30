@@ -101,13 +101,13 @@ export function HosxpHome({ initialState = "idle", initialElapsedSeconds = 0, in
         <div className="hosxp-history-body">
           <CardProfile name="สมชาย ใจดี" identifier="HN 4123-1235" details={[{ label: "Age", value: "51 y 6 m" }, { label: "Sex", value: "Male" }]} />
           <div className="hosxp-vitals" aria-label="Vital signs">{vitals.map(([label, unit, value]) => <CardMetric key={label} label={label} unit={unit} value={value} status="normal" />)}</div>
-          <section className="hosxp-fact"><h3>Underlying Diseases</h3><div className="hosxp-tags"><TagColor color="purple">Heart Disease</TagColor><TagColor color="purple">Diabetes</TagColor></div></section>
-          <section className="hosxp-fact"><h3>Drug Allergy</h3><div className="hosxp-tags"><TagColor color="pink">Penicillin</TagColor><TagColor color="pink">NSAIDs</TagColor><TagColor color="pink">Sulfamethoxazole-Trimethoprim</TagColor></div></section>
+          <section className="hosxp-fact"><h3>Underlying Diseases</h3><div className="hosxp-tags"><TagColor size="sm" color="purple">Heart Disease</TagColor><TagColor size="sm" color="purple">Diabetes</TagColor></div></section>
+          <section className="hosxp-fact"><h3>Drug Allergy</h3><div className="hosxp-tags"><TagColor size="sm" color="pink">Penicillin</TagColor><TagColor size="sm" color="pink">NSAIDs</TagColor><TagColor size="sm" color="pink">Sulfamethoxazole-Trimethoprim</TagColor></div></section>
           <section className="hosxp-fact hosxp-complaint"><h3>CC (Chief Complaint by Nurse)</h3><p>Patient reports worsening shortness of breath and leg swelling over 3 days, with a 4 lb weight gain.<br />No chest pain or palpitations.</p></section>
         </div>
       </aside>}
       <section className="hosxp-session" aria-label="Recording session">
-        <div className="hosxp-session-header"><div className="hosxp-patient-title"><TagColor color="emerald">OPD</TagColor><h1>สมชาย ใจดี</h1><time dateTime="2026-09-12T12:12:12">12 Sep 2026 12:12:12</time></div><ButtonMic variant="dot" status="active" label={device} onClick={() => openModal("microphone")} /></div>
+        <div className="hosxp-session-header"><div className="hosxp-patient-title"><TagColor size="sm" color="emerald">OPD</TagColor><h1>สมชาย ใจดี</h1><time dateTime="2026-09-12T12:12:12">12 Sep 2026 12:12:12</time></div><ButtonMic variant="dot" status="active" label={device} onClick={() => openModal("microphone")} /></div>
         <div className="hosxp-actions"><Button variant="outline" color="secondary" size="sm" disabled={recording === "generating"} onClick={() => openModal("settings")}><RefreshCw aria-hidden />Mira AI Settings</Button>
           <div className="hosxp-record-actions">
             {recording === "idle" && <Button ref={startRef} variant="decorative" size="sm" onClick={() => { reset(); setRecording("recording"); }}><Mic aria-hidden />Start Record</Button>}

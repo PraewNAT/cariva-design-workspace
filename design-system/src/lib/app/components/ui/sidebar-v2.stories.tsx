@@ -35,9 +35,10 @@ import {
 } from "../app/icons";
 import { Avatar, AvatarFallback } from "./avatar";
 import { Button } from "./button";
-import { SidebarContent, SidebarGroup, SidebarMenuItem, SidebarTrigger } from "./sidebar";
+import { SidebarGroup, SidebarMenuItem, SidebarTrigger } from "./sidebar";
 import {
   SidebarV2,
+  SidebarV2Content,
   SidebarV2GroupLabel,
   SidebarV2Menu,
   SidebarV2MenuButton,
@@ -211,10 +212,12 @@ const manySections: AppSidebarV2Section[] = [
 function Example({
   defaultOpen,
   collapsible,
+  variant,
   items = sections,
 }: {
   defaultOpen?: boolean;
   collapsible?: "icon" | "none";
+  variant?: "sidebar" | "floating";
   items?: AppSidebarV2Section[];
 }) {
   return (
@@ -225,6 +228,7 @@ function Example({
       <AppSidebarV2
         className="h-full"
         collapsible={collapsible}
+        variant={variant}
         sections={items}
         preferences={
           <>
@@ -281,7 +285,7 @@ export const Default: Story = {
     const canvas = within(canvasElement);
     const panel = get(canvasElement, "sidebar-v2");
     expect(get(canvasElement, "sidebar-container").offsetWidth).toBe(280);
-    expect(getComputedStyle(panel).backgroundColor).toBe(token("--cds-on-surface-subtle"));
+    expect(getComputedStyle(panel).backgroundColor).toBe(token("--cds-bg-white"));
     expect(getComputedStyle(panel).padding).toBe("16px");
     expect(getComputedStyle(panel).rowGap).toBe("12px");
 
@@ -326,6 +330,28 @@ export const Collapsed: Story = {
     expect([add.offsetWidth, add.offsetHeight]).toEqual([40, 40]);
     expect(canvas.queryByRole("group", { name: "ภาษา" })).toBeNull();
   },
+};
+
+/** Figma `variant=floating`: 12 from the screen edge, radius 24, full border and shadow. The panel stays 280 / 64. */
+export const Floating: Story = {
+  render: () => <Example variant="floating" />,
+  play: async ({ canvasElement }) => {
+    const container = get(canvasElement, "sidebar-container");
+    const panel = get(canvasElement, "sidebar-inner");
+    const gap = get(canvasElement, "sidebar-gap");
+    const frame = container.getBoundingClientRect();
+    const box = panel.getBoundingClientRect();
+    expect([box.left - frame.left, box.top - frame.top, frame.bottom - box.bottom, frame.right - box.right]).toEqual([12, 12, 12, 0]);
+    expect([box.width, gap.offsetWidth]).toEqual([280, 292]);
+    expect(getComputedStyle(panel).borderRadius).toBe("24px");
+    expect(getComputedStyle(panel).boxShadow).toContain("30, 58, 138");
+    await userEvent.click(get(canvasElement, "sidebar-trigger"));
+    await waitFor(() => expect([panel.offsetWidth, gap.offsetWidth]).toEqual([64, 76]));
+  },
+};
+
+export const FloatingCollapsed: Story = {
+  render: () => <Example variant="floating" defaultOpen={false} />,
 };
 
 /** Collapse button, logo mark, shortcut, and an expandable row while collapsed. */
@@ -416,6 +442,75 @@ export const ManyMenus: Story = {
     content.scrollTop = 0;
     await userEvent.keyboard("{Control>}b{/Control}");
     await waitFor(() => expect(get(canvasElement, "sidebar-container").offsetWidth).toBe(280));
+  },
+};
+
+/**
+ * More menus than fit: a button says so until the first scroll or press, then stays away until the page
+ * loads again. Only a thin fade keeps showing that rows are left below.
+ */
+export const MoreMenus: Story = {
+  render: () => <Example items={manySections} />,
+  play: async ({ canvasElement }) => {
+    const more = get(canvasElement, "sidebar-v2-more");
+    const fade = get(canvasElement, "sidebar-v2-fade");
+    const list = get(canvasElement, "sidebar-content");
+    const settled = () =>
+      new Promise((resolve) => list.addEventListener("scrollend", resolve, { once: true }));
+    await waitFor(() => expect(more).toHaveAttribute("data-hint", "true"));
+
+    const pressed = settled();
+    await userEvent.click(within(more).getByRole("button", { name: "ดูเมนูเพิ่ม" }));
+    await pressed;
+    expect(list.scrollTop).toBeGreaterThan(4);
+    // Gone and out of the tab order, with focus kept in the menu.
+    await waitFor(() => expect(more).toHaveAttribute("data-hint", "false"));
+    expect(more).toHaveAttribute("inert");
+    expect(list).toHaveFocus();
+
+    // At the end nothing covers the last row.
+    const end = settled();
+    list.scrollTop = list.scrollHeight;
+    await end;
+    await waitFor(() => expect(fade).toHaveAttribute("data-more", "false"));
+
+    // Back at the top only the fade returns.
+    const back = settled();
+    list.scrollTop = 0;
+    await back;
+    await waitFor(() => expect(fade).toHaveAttribute("data-more", "true"));
+    expect(more).toHaveAttribute("data-hint", "false");
+  },
+};
+
+/** The same button in the floating sidebar, not pressed. */
+export const MoreMenusFloating: Story = {
+  render: () => <Example items={manySections} variant="floating" />,
+  play: async ({ canvasElement }) => {
+    await waitFor(() =>
+      expect(get(canvasElement, "sidebar-v2-more")).toHaveAttribute("data-hint", "true")
+    );
+  },
+};
+
+/** On phones the sheet unmounts when it closes; once scrolled, the button does not come back with it. */
+export const MoreMenusMobile: Story = {
+  globals: { viewport: { value: "mobile390" } },
+  render: () => <Example items={manySections} />,
+  play: async ({ canvasElement }) => {
+    const page = within(document.body);
+    const trigger = get(canvasElement, "sidebar-trigger");
+    await userEvent.click(trigger);
+    let dialog = await page.findByRole("dialog");
+    await waitFor(() => expect(get(dialog, "sidebar-v2-more")).toHaveAttribute("data-hint", "true"));
+    get(dialog, "sidebar-content").scrollTop = 40;
+    await waitFor(() => expect(get(dialog, "sidebar-v2-more")).toHaveAttribute("data-hint", "false"));
+    await userEvent.keyboard("{Escape}");
+    await waitFor(() => expect(page.queryByRole("dialog")).toBeNull());
+    await userEvent.click(trigger);
+    dialog = await page.findByRole("dialog");
+    await waitFor(() => expect(get(dialog, "sidebar-v2-fade")).toHaveAttribute("data-more", "true"));
+    expect(get(dialog, "sidebar-v2-more")).toHaveAttribute("data-hint", "false");
   },
 };
 
@@ -522,7 +617,7 @@ export const MenuStates: Story = {
   render: () => (
     <SidebarV2Provider className="min-h-0 w-auto">
       <SidebarV2 collapsible="none">
-        <SidebarContent>
+        <SidebarV2Content>
           <SidebarGroup className="p-0">
             <SidebarV2GroupLabel>สถานะของเมนู</SidebarV2GroupLabel>
             <SidebarV2Menu>
@@ -553,7 +648,7 @@ export const MenuStates: Story = {
               ))}
             </SidebarV2MenuSub>
           </SidebarGroup>
-        </SidebarContent>
+        </SidebarV2Content>
       </SidebarV2>
     </SidebarV2Provider>
   ),

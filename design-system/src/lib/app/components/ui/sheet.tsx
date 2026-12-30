@@ -37,7 +37,7 @@ function SheetOverlay({ className, ...props }: SheetPrimitive.Backdrop.Props) {
     <SheetPrimitive.Backdrop
       data-slot="sheet-overlay"
       className={cn(
-        "fixed inset-0 z-50 bg-[var(--cds-overlay-backdrop)] transition-opacity duration-150 data-ending-style:opacity-0 data-starting-style:opacity-0",
+        "fixed inset-0 z-50 bg-[var(--cds-overlay-backdrop)] transition-opacity duration-450 ease-[cubic-bezier(0.32,0.72,0,1)] data-ending-style:opacity-0 data-ending-style:duration-300 data-starting-style:opacity-0",
         className
       )}
       {...props}
@@ -50,10 +50,13 @@ function SheetContent({
   children,
   side = "right",
   showCloseButton = true,
+  flush = false,
   ...props
 }: SheetPrimitive.Popup.Props & {
   side?: "top" | "right" | "bottom" | "left";
   showCloseButton?: boolean;
+  /** Sits against the screen edge with square corners, as the mobile Sidebar does. No effect on `bottom`. */
+  flush?: boolean;
 }) {
   return (
     <SheetPortal>
@@ -62,7 +65,16 @@ function SheetContent({
         data-slot="sheet-content"
         data-side={side}
         className={cn(
-          "fixed z-50 flex flex-col bg-popover bg-clip-padding text-sm data-[side=left]:gap-4 data-[side=left]:border-[var(--cds-border-default)] data-[side=left]:bg-[var(--cds-on-surface-elevated)] data-[side=left]:p-4 data-[side=right]:gap-4 data-[side=right]:border-[var(--cds-border-default)] data-[side=right]:bg-[var(--cds-on-surface-elevated)] data-[side=right]:p-4 data-[side=top]:gap-4 data-[side=top]:border-[var(--cds-border-default)] data-[side=top]:bg-[var(--cds-on-surface-elevated)] data-[side=top]:p-4 text-popover-foreground shadow-lg transition duration-200 ease-in-out data-ending-style:opacity-0 data-starting-style:opacity-0 data-[side=bottom]:inset-x-0 data-[side=bottom]:bottom-0 data-[side=bottom]:h-auto data-[side=bottom]:max-h-[calc(100dvh-24px)] data-[side=bottom]:overflow-hidden data-[side=bottom]:rounded-t-[24px] data-[side=bottom]:font-[family-name:var(--font-ui)] data-[side=bottom]:text-base data-[side=bottom]:leading-6 data-[side=bottom]:data-ending-style:translate-y-[2.5rem] data-[side=bottom]:data-starting-style:translate-y-[2.5rem] data-[side=left]:inset-y-0 data-[side=left]:left-0 data-[side=left]:h-full data-[side=left]:w-3/4 data-[side=left]:border-r data-[side=left]:data-ending-style:translate-x-[-2.5rem] data-[side=left]:data-starting-style:translate-x-[-2.5rem] data-[side=right]:inset-y-0 data-[side=right]:right-0 data-[side=right]:h-full data-[side=right]:w-3/4 data-[side=right]:border-l data-[side=right]:data-ending-style:translate-x-[2.5rem] data-[side=right]:data-starting-style:translate-x-[2.5rem] data-[side=top]:inset-x-0 data-[side=top]:top-0 data-[side=top]:h-auto data-[side=top]:border-b data-[side=top]:data-ending-style:translate-y-[-2.5rem] data-[side=top]:data-starting-style:translate-y-[-2.5rem] data-[side=left]:sm:max-w-[400px] data-[side=right]:sm:max-w-[400px]",
+          "fixed z-50 flex flex-col bg-popover bg-clip-padding text-sm text-popover-foreground shadow-lg",
+          // Slides in from fully outside the screen, fast then settling; closing is shorter. Reduced motion only fades.
+          "transition-[translate,opacity] duration-450 ease-[cubic-bezier(0.32,0.72,0,1)] will-change-[translate] data-ending-style:duration-300 motion-reduce:translate-none! motion-reduce:data-ending-style:opacity-0 motion-reduce:data-starting-style:opacity-0",
+          "data-[side=bottom]:inset-x-0 data-[side=bottom]:bottom-0 data-[side=bottom]:h-auto data-[side=bottom]:max-h-[calc(100dvh-24px)] data-[side=bottom]:overflow-hidden data-[side=bottom]:rounded-t-[24px] data-[side=bottom]:font-[family-name:var(--font-ui)] data-[side=bottom]:text-base data-[side=bottom]:leading-6 data-[side=bottom]:data-ending-style:translate-y-full data-[side=bottom]:data-starting-style:translate-y-full",
+          side !== "bottom" && "gap-4 border-[var(--cds-border-default)] bg-[var(--cds-on-surface-elevated)] p-4",
+          // A floating panel: 8 from the screen edge on phones, 12 above that, radius 24.
+          side !== "bottom" && !flush && "overflow-hidden rounded-[24px] border",
+          !flush && "data-[side=left]:inset-y-2 data-[side=left]:left-2 data-[side=left]:w-[calc(100%-1rem)] data-[side=right]:inset-y-2 data-[side=right]:right-2 data-[side=right]:w-[calc(100%-1rem)] data-[side=top]:inset-x-2 data-[side=top]:top-2 data-[side=top]:max-h-[calc(100dvh-1rem)] sm:data-[side=left]:inset-y-3 sm:data-[side=left]:left-3 sm:data-[side=right]:inset-y-3 sm:data-[side=right]:right-3 sm:data-[side=top]:inset-x-3 sm:data-[side=top]:top-3 sm:data-[side=top]:max-h-[calc(100dvh-1.5rem)]",
+          flush && "data-[side=left]:inset-y-0 data-[side=left]:left-0 data-[side=left]:w-3/4 data-[side=left]:border-r data-[side=right]:inset-y-0 data-[side=right]:right-0 data-[side=right]:w-3/4 data-[side=right]:border-l data-[side=top]:inset-x-0 data-[side=top]:top-0 data-[side=top]:border-b",
+          "data-[side=left]:data-ending-style:translate-x-[calc(-100%-1rem)] data-[side=left]:data-starting-style:translate-x-[calc(-100%-1rem)] data-[side=right]:data-ending-style:translate-x-[calc(100%+1rem)] data-[side=right]:data-starting-style:translate-x-[calc(100%+1rem)] data-[side=top]:data-ending-style:translate-y-[calc(-100%-1rem)] data-[side=top]:data-starting-style:translate-y-[calc(-100%-1rem)] sm:data-[side=left]:max-w-[400px] sm:data-[side=right]:max-w-[400px]",
           className
         )}
         {...props}

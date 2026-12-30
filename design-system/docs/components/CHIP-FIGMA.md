@@ -1,5 +1,13 @@
 # Chip — Figma specification
 
+## Update 30 December 2026: raised look, radius 12
+
+Current look. Where the older sections below differ, this section is right.
+
+- One variant in Figma: `filled`. `outlined` and `surface` moved to `chip-legacy` (7607:1434); the code still accepts them, marked deprecated, with the raised look.
+- Radius 12 in every mode and both sizes (was a capsule).
+- Default: gradient from white to `neutral/on-surface/subtle` with a `border/default` ring, `--cds-glossy-raised-neutral` (`-hover`, `-pressed`). Primary: `--cds-glossy-raised-primary` (`-hover`, `-pressed`). Disabled: flat, no shadow.
+
 Read from Figma on 26 November 2026: [Chip](https://www.figma.com/design/XgxprkSY5mGbzIIwlmscCt?node-id=4459-62744) (Cariva Core Design System file); every colour in the set is bound to a variable in the file (392 places, no old library, no raw colours)
 
 ## Sets in Figma (renamed; the original names are backed up in plugin data `oldName_2026-11-26` / `oldNames_2026-11-26`)
@@ -44,7 +52,7 @@ The existing DS had no Chip (Badge is a display-only label that cannot be presse
 | Fill for filled default / primary / disabled, outlined primary border | matches (measured in story) |
 | Delete button 24×24 | matches (measured in story) |
 | hover / pressed colours, icon colour, thumbnail 24/20, sm delete button 16 | set per Figma, **not measured** |
-| Delete icon | uses the Material "cancel" shape, the same stroke as Figma (the path was not copied from Figma) |
+| Delete icon | uses the Material "cancel" shape, the same stroke as Figma (the path was not copied from Figma); fills the 24 / 16px button and fades to 26% (`default`) or 70% (`primary`) in every state |
 
 **Decided together with the user:** when pressed, use the `shadow/sm` shadow from token `--cds-shadow-sm` (added 26 Nov 2026, not yet measured while really pressed); disabled has no shadow; `surface` is a white fill with no border per Figma (the user has not yet confirmed that this is intentional)
 
